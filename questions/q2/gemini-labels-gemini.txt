@@ -1,0 +1,18 @@
+Based on the provided data for Strategy games (*Rise of Kingdoms* and *Whiteout Survival*), the best-performing hooks do not actually feature traditional strategy gameplay. Instead, they rely on **casual, exaggerated, or misleading gameplay moments (Bait and Switch)** to grab viewer attention. 
+
+Here are the specific types of gameplay moments that are highly effective in these hooks:
+
+**1. Gameplay Fails (Puzzle/Survival)**
+*   **How it works:** Showing a fake puzzle or survival scenario where the player makes a mistake, resulting in a rapid loss (e.g., population dropping to zero) and a prominent "FAILED" screen.
+*   **Why it works:** It uses "Shock Value" and the "Zeigarnik Effect" (the human tendency to remember incomplete or interrupted tasks). The comical failure lowers the viewer's guard and creates an itch to see the puzzle solved correctly. *(Seen in Rise of Kingdoms-1)*
+
+**2. Urgent Problem-Solving & Rescue Mechanics**
+*   **How it works:** Opening with an immediate, action-oriented problem that needs solving, such as using a vehicle to quickly cut ice and rescue trapped, freezing survivors.
+*   **Why it works:** It triggers "Empathy" and "Urgency." Viewers are instantly hooked by the clear problem-solution dynamic and the immediate visual reward of saving characters. *(Seen in Whiteout Survival-1)*
+
+**3. "Oddly Satisfying" Resource Generation (ASMR/Idle Mechanics)**
+*   **How it works:** Showcasing a highly exaggerated, frictionless loop of resource gathering—such as a circular saw rapidly and continuously slicing a giant log into neat, growing piles of wood.
+*   **Why it works:** It leans heavily on "ASMR/Oddly Satisfying" visuals and "Instant Gratification." This appeals to players who enjoy progression and seeing "numbers go up," acting as a highly visual dopamine hit. *(Seen in Whiteout Survival-2)*
+
+**Key Takeaway:** 
+For strategy games, the most effective hook gameplay moments are **hyper-casual, easy-to-understand, and instantly rewarding** (or comically punishing). They are designed to cast a wide net and capture a broad audience before transitioning into the game's actual base-building or feature announcements.

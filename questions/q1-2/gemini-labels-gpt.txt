@@ -1,0 +1,24 @@
+The video is a mobile game ad for **Royal Match** built around a **“fail” puzzle scenario**.
+
+### What happens, step by step
+
+- **00:00–00:05:**  
+  The ad opens immediately on a danger scene. **King Robert** is trapped at the top of the screen while **rocks are piling up above him**, creating pressure and urgency.  
+  At the bottom of the screen, there is a **match-3 puzzle board** filled with colored pieces, and a **hand cursor** starts making moves.
+
+- **00:05–00:23:**  
+  The hand continues swapping tiles on the match-3 board, apparently trying to solve the situation and save the king.  
+  The gameplay suggests that matching tiles below is supposed to affect the hazard above.  
+  However, the moves are **wrong or ineffective**, and the danger keeps escalating instead of being resolved.
+
+- **Failure moment:**  
+  The **rocks fall/crush the king**, and the ad clearly shows a **“FAIL”** result.  
+  This is meant to feel frustrating, as if the player made obvious mistakes.
+
+- **00:24–00:29:**  
+  The ad cuts to an **end card**.  
+  It shows the **Royal Match logo**, **King Robert**, and a **grid of different puzzle/game scenarios** to imply variety in gameplay.  
+  A green **“Play Now!”** button appears and pulses slightly as the call to action.
+
+### Overall
+It’s a **cartoon-style gameplay ad** that uses a **badly played rescue puzzle** to make viewers think, **“I could do better than that.”**

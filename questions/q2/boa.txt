@@ -1,0 +1,47 @@
+# Gameplay Moments That Perform Best in Hooks for Strategy Games
+
+Based on analysis of the three strategy game ad creatives, **failure-state gameplay moments** consistently emerge as the most effective hook mechanic for the strategy genre.
+
+## The Dominant Pattern: "Fail-First" Hooks
+
+All three ads open with some form of gameplay failure or crisis, establishing this as the go-to hook strategy:
+
+| Ad | Hook Gameplay Moment | Mechanic |
+|---|---|---|
+| **Rise of Kingdoms** | City population plummeting to 13, ending in a "FAILED" screen | Catastrophic loss / total failure |
+| **Whiteout Survival 1** | Character attempts to rescue frozen survivors but physically can't move the ice block through the opening | Puzzle failure / mechanical inadequacy |
+| **Whiteout Survival 2** | Satisfying resource processing followed by a bridge collapse that destroys gathered resources | Setup → unexpected loss |
+
+## Why Failure Moments Work Specifically for Strategy Games
+
+### 1. **They Activate the "Can You Solve This?" Impulse**
+Strategy players are inherently problem-solvers. Showing a failure immediately triggers the viewer's desire to mentally engage: *"I would have done that differently."* This is far more activating than showing successful gameplay, which is passive to watch.
+
+### 2. **They Leverage Loss Aversion**
+All three ads use the psychological principle of loss aversion — showing something being lost (population, survivors, resources) creates stronger emotional engagement than showing equivalent gains. The stakes feel real within seconds.
+
+### 3. **They Create a Curiosity Gap**
+The failure creates an unresolved tension: *How do you fix this?* This compels viewers to keep watching past the hook to see the solution, which is critical for ad retention.
+
+## The Optimal Hook Formula
+
+The data suggests a specific **three-beat structure** that works best:
+
+1. **Establish stakes visually** (people dying, resources at risk, survivors freezing) — *0-1 seconds*
+2. **Show the attempt and failure** (population hits zero, rope snaps, bridge breaks) — *1-3 seconds*
+3. **Emotional punctuation** (dramatic sound effect, deadpan humor, distress cue) — *3-5 seconds*
+
+## Key Differentiator: Emotional Flavor of the Failure
+
+The most polished execution (Rise of Kingdoms) pairs the failure with **deadpan humor** ("Well, everyone's dead"), which undercuts the tension and makes the ad feel self-aware rather than frustrating. The Whiteout Survival ads lean more on **urgency and discomfort** (freezing people, cries for help). Both work, but the humor-laced failure may have broader appeal as it reduces the risk of negative emotional association with the brand.
+
+## Recommendation
+
+For strategy game hooks, **lead with a visually clear, emotionally charged failure state** — ideally one that implies the viewer could do better. The failure should be:
+
+- **Immediately comprehensible** (no context needed — things are clearly going wrong)
+- **Consequential** (people dying, resources lost — not minor setbacks)
+- **Brief** (2-5 seconds maximum before transitioning to the solution/progression)
+- **Optionally humorous** to maintain a positive brand tone while still leveraging loss aversion
+
+This "fail-to-win" hook outperforms pure gameplay showcases or cinematic openings because it simultaneously engages the strategic mindset of the target audience while creating the emotional urgency needed to stop the scroll.

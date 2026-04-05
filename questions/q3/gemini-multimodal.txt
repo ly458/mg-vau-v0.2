@@ -1,0 +1,4 @@
+The start and end timestamps for gameplay are:
+- **happy-color-1**: 00:00 - 00:27.
+- **match-factory-1**: 00:00 - 00:26, 00:28 - 00:54.
+- **royal-match-1**: 00:00 - 00:23.

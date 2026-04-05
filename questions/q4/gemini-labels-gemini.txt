@@ -1,0 +1,16 @@
+Based on the provided data, the emotions targeted across these ads can be divided into two main categories: high-tension emotions used in the puzzle games (**Match Factory** and **Royal Match**) and positive/calming emotions used in the coloring game (**Happy Color**), with "Curiosity" bridging a gap between them. 
+
+Here is the breakdown of the common emotions targeted:
+
+**1. Anxiety, Urgency, and Tension (Shared by Match Factory & Royal Match)**
+*   **Anxiety & Urgency:** Both ads heavily utilize these in their hooks. They place characters in immediate danger (crushed by heavy objects or falling rocks) and use fast-paced, urgent music to create a high-stakes environment.
+*   **Tension:** The overarching tone of both ads is designed to make the viewer feel the pressure of the impending "doom" or time limit. 
+
+**2. Frustration (Shared by Match Factory & Royal Match)**
+*   Both of these ads utilize the "Fail Ad" format. By showing an unseen player making obvious mistakes or failing to save the character, the ads intentionally target **Frustration**. This triggers a cognitive itch and a "Savior Complex," motivating the viewer to download the game just to prove they can do it better.
+
+**3. Curiosity (Shared by Happy Color & Royal Match)**
+*   Both of these ads use **Curiosity** in their initial hooks. For *Happy Color*, it's the curiosity of seeing how the black-and-white drawing will transform. For *Royal Match*, it's the curiosity of how the puzzle mechanics will affect the trapped King.
+
+**4. Satisfaction and Relaxation (Unique to Happy Color)**
+*   In stark contrast to the anxiety-inducing puzzle ads, *Happy Color* exclusively targets **Satisfaction** and **Relaxation**. It achieves this through the "Visual Transformation" from blank lines to vibrant colors, tapping into instant gratification and a sense of accomplishment.

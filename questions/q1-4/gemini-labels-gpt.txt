@@ -1,0 +1,24 @@
+The video is a mobile game ad for **Tennis Clash**.
+
+### What happens, in order:
+
+1. **Opening stadium shot (00:00–00:07)**  
+   The ad begins with a cinematic view of a tennis stadium, first from above and then from a broadcast-style angle. This immediately sets up a high-energy, professional tennis atmosphere.
+
+2. **Gameplay rally (00:07–00:26)**  
+   The camera shifts into gameplay, showing a third-person view of a tennis match. Two players rally back and forth in a long, intense exchange.  
+   - The court, ball, rackets, and stadium are clearly visible.  
+   - A mobile control UI, including a virtual joystick, appears on screen, indicating this is actual game footage.  
+   - Sound effects include racket hits, player grunts, and crowd reactions, building tension as the rally continues.
+
+3. **Missed shot / fail moment (00:26–00:27)**  
+   The controlled player fails to return the ball. A large **“FAIL”** graphic appears on screen, emphasizing the mistake and frustration of losing the point.
+
+4. **End card / character reveal (00:27–00:32)**  
+   The ad cuts to a promotional end card for **Tennis Clash**. It reveals **Tommy Paul** as a **new playable legend/character**.  
+   - On-screen text includes: **“Tennis Clash,” “Legends Champions,” “Tommy Paul,”** and **“New Legend Available.”**  
+   - App download buttons for the **App Store** and **Google Play** are shown.  
+   - Branding for the game and related logos appears.
+
+### Overall:
+It’s a sports game ad that first shows exciting tennis gameplay, then ends with a deliberate failure to challenge the viewer, followed by a reveal that real-life tennis player **Tommy Paul** is now featured in the game.

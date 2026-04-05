@@ -1,0 +1,19 @@
+## Gameplay Duration Across the Three Ads
+
+| Ad | Gameplay Duration | Ad Length | Percentage |
+|---|---|---|---|
+| **Happy Color** | ~22 seconds | 29 seconds | ~76% |
+| **Match Factory** | ~42 seconds | 59 seconds | ~71% |
+| **Royal Match** | ~23 seconds | 29 seconds | ~79% |
+
+### Details
+
+- **Happy Color**: Gameplay is shown in two segments — from 0:00–0:11 and 0:14–0:25 — totaling approximately **22 seconds**. The gameplay demonstrates the core color-by-number mechanic across two different illustrations.
+
+- **Match Factory**: Gameplay spans two segments — from 0:05–0:26 and 0:32–0:53 — totaling approximately **42 seconds**. Both segments show the match-three sorting puzzle in different peril scenarios.
+
+- **Royal Match**: Gameplay runs nearly continuously from 0:00–0:21, totaling approximately **23 seconds**. It shows a single continuous match-3 puzzle scenario.
+
+### Key Takeaway
+
+All three ads dedicate **more than 70% of their total runtime to gameplay footage**, making direct gameplay demonstration the dominant content strategy across all creatives. This is a common best practice for mobile game ads — letting the core mechanic speak for itself. Match Factory, being the longest ad at 59 seconds, shows the most raw gameplay time (42 seconds), while Royal Match has the highest gameplay-to-total-runtime ratio at ~79%.

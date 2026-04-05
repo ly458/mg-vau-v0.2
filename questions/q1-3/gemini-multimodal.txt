@@ -1,0 +1,10 @@
+This video showcases a mobile puzzle game where the player must save a cartoon bear from being crushed by a large number of falling silver balls. 
+
+**First Attempt (0:00 - 0:28):**
+The scene is set in a grey stone structure. A bear stands on a platform, desperately holding a metal lid like a shield to hold back a massive pile of silver balls emerging from a pipe. Below the bear is a large grid filled with red, blue, green, and yellow blocks. A large yellow arrow points downwards, indicating where the balls need to go. A white hand cursor clicks on groups of identically colored blocks, causing them to disappear. As the blocks are removed, the silver balls begin to spill down into the newly created empty spaces. Despite the player's efforts, they are unable to clear a path quickly enough. The balls pile up, eventually overwhelming the platform and crushing the bear. A large "FAIL" stamp appears on the screen.
+
+**Second Attempt (0:28 - 0:54):**
+The setting changes to a reddish-brown brick structure with a different layout. The bear is again holding back the balls with a shield. The hand cursor resumes clicking on the colored blocks below. This time, as blocks are cleared, the balls flow down a designated path on the right side. However, the player fails to clear enough blocks to create a large enough space for all the balls. The balls quickly pile up, overflowing the path and burying the bear once more. The screen edges turn red, and another "FAIL" stamp appears.
+
+**Outro (0:54 - end):**
+The video concludes by displaying the game's title, "Toon Blast!". Below the title is a grid of six smaller images showing various other puzzle scenarios from the game. At the bottom of the screen is a large "PLAY!" button, which the white hand cursor clicks.

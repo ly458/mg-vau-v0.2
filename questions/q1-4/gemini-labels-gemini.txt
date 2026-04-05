@@ -1,0 +1,13 @@
+Based on the provided labels, here is a chronological description of exactly what happens in the video ad:
+
+**00:00 - 00:07: Cinematic Intro**
+The video opens with a cinematic, top-down view of a tennis match taking place inside a large stadium. The camera quickly transitions to a sports broadcast angle to establish the competitive atmosphere. 
+
+**00:07 - 00:26: Intense Gameplay Rally**
+The camera angle shifts to a third-person perspective right behind one of the 3D animated players, showcasing continuous core gameplay. A semi-transparent virtual joystick UI is visible on the screen, indicating mobile controls. The players engage in a long, high-stakes rally. The camera smoothly tracks the highlighted tennis ball back and forth across the court. Tension builds in the audio with realistic sounds of the racket hitting the ball, player grunts, and a swelling crowd ambiance. 
+
+**00:26 - 00:27: The "Fail" State**
+Despite the long back-and-forth, the player misses a crucial shot. The crowd groans in disappointment, and a large "FAIL" text graphic abruptly appears on screen, designed to frustrate and challenge the viewer.
+
+**00:27 - 00:32: Character Reveal and End Card**
+The visual abruptly shifts from the realistic stadium colors to a stylized, vibrant purple gradient background accompanied by upbeat electronic music. The ad transitions into an end card that reveals real-life professional tennis player Tommy Paul as a new playable "Legend." On-screen text displays "Tennis Clash," "Legends Champions," "Tommy Paul," and "New Legend Available" alongside the Winners Alliance logo. Finally, "Download on the App Store" and "Get it on Google Play" call-to-action buttons appear and remain on screen until the video concludes.

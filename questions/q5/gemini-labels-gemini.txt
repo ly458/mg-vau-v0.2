@@ -1,0 +1,31 @@
+Based on the provided Gemini-generated labels, while both video ads are for the game "Whiteout Survival," they utilize completely different marketing angles, gameplay styles, and psychological tactics to attract players. 
+
+Here is a comparison of the key differences between the two video ads:
+
+### 1. The Hook: Urgency vs. ASMR Satisfaction
+*   **Video 1 (Urgency/Action):** Starts with a high-stakes scenario of a character on a snowmobile cutting trapped people out of a frozen lake. It relies on **empathy, curiosity, and urgency** to grab the viewer's attention (Problem-Solution tactic).
+*   **Video 2 (ASMR/Oddly Satisfying):** Starts with a giant log being continuously sliced into a pile of wood. It relies on **visual satisfaction, instant gratification, and the "ASMR" effect** to hook the viewer, with no immediate sense of danger.
+
+### 2. Core Gameplay Loop Shown
+*   **Video 1 (Survival & Defense):** Showcases an action-oriented progression loop. The player rescues survivors -> expands a base -> **defends against enemy attackers** -> upgrades to massive vehicles (drill machines) for larger rescues.
+*   **Video 2 (Arcade-Idle Management):** Showcases an entirely casual, economy-driven loop. The player gathers resources -> cooks food -> serves workers -> **collects massive stacks of money** -> uses money to unlock absurd new areas (like a giant penguin). 
+
+### 3. Visual Style and Perspective
+*   **Video 1:** Uses a **top-down perspective** where the camera smoothly follows the fast-paced action. It focuses on survival tropes (campfires, furnaces, snowmobiles) and includes combat elements (red enemies vs. blue workers).
+*   **Video 2:** Uses a **fixed isometric perspective** typical of tycoon/idle games. It heavily relies on **exaggerated proportions** (giant logs, giant fish, towering stacks of money) to emphasize the arcade nature of the ad. 
+
+### 4. Audio & Emotional Tone
+*   **Video 1:** The tone is **exciting, urgent, and tense**. The audio reflects this with continuous, energetic music paired with engine noises, ice cracking, and combat gunfire. 
+*   **Video 2:** The tone is **playful, casual, and amusing**. The audio is rhythmic and focuses heavily on rewarding sound effects, specifically cash register sounds and satisfying wood-cutting noises.
+
+### 5. Player Motivation & Psychological Tactics
+*   **Video 1:** Targets players motivated by **nurturing, power, and achievement**. It uses the Endowment Effect (protecting the people you saved) and Escapism.
+*   **Video 2:** Targets players motivated by **completion, resource management, and seeing "numbers go up."** It uses visual escalation and the "Reward Loop" (the dopamine hit of gathering massive stacks of cash).
+
+### 6. Ad Authenticity / Format
+*   Both ads are categorized as not representing the actual core gameplay (which is a 4X strategy game), but they fake different genres:
+    *   **Video 1** is labeled as **"Exaggerated Gameplay,"** simplifying the game into a dynamic, puzzle-like rescue and base-defense game.
+    *   **Video 2** is explicitly labeled as **"Misleading Gameplay"** and an **"Arcade Idle representation,"** hijacking the mechanics of popular hyper-casual tycoon/restaurant management games.
+
+**Summary:**
+**Video 1** tries to acquire users by selling a thrilling, heroic survival and base-defense experience. **Video 2** attempts to acquire users by selling a relaxing, highly rewarding, and quirky idle-management experience.

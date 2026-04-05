@@ -1,0 +1,23 @@
+# Royal Match Ad – Detailed Description
+
+## Opening (0:00–0:05)
+The ad launches immediately into a tense puzzle scenario. At the top of the screen, **King Robert**—the game's cartoon mascot dressed in purple robes and a crown—is trapped in a dangerous chamber. Rocks and boulders are piling up above him, threatening to crush him. Below this scene sits a **match-3 puzzle board** filled with colorful tiles (including crown-shaped pieces in blue, red, yellow, and other colors). A **hand cursor** appears and begins swiping tiles, signaling that "someone" is playing the game in real time. The tension is immediate: save the king by solving the puzzle before the rocks reach him.
+
+## Gameplay Sequence (0:05–0:20)
+The hand cursor continues making moves on the match-3 board—swapping adjacent tiles to form lines of three or more, which pop and clear with **satisfying sound effects**. Each match is supposed to affect the physical scenario above (clearing obstacles, removing barriers, stopping the rocks). However, the moves being made are **deliberately suboptimal**—the "player" misses obvious, better combinations and fails to clear the critical pieces in time.
+
+Meanwhile, **rocks keep falling and piling up** around King Robert with rumbling sound effects. Wooden barriers and spikes are visible in the danger zone. The orchestral background music is **fast-paced and urgent**, escalating the pressure. The screen is split clearly: the bottom half shows the match-3 board, and the top half shows the king's increasingly dire situation, visually linking every move (or mistake) to his fate.
+
+## The Fail (0:20–0:23)
+The rocks finally **crush King Robert**. A bold **"FAIL"** message appears on screen, accompanied by a dramatic failure sound. The king's predicament ends in defeat. This is the emotional climax—designed to be **frustrating** for the viewer, who likely spotted the correct moves the "player" should have made. The implicit message: *"You could have done better."*
+
+## End Card (0:24–0:29)
+The screen cuts to a promotional end card. It displays:
+- The **"ROYAL MATCH!"** logo prominently at the top
+- A **grid of thumbnail images** showcasing various other mini-game scenarios and puzzle types available in the game, emphasizing gameplay variety
+- **King Robert** appearing again in a cheerful, inviting context
+- A large, pulsing **green "Play Now!" button** as the call to action
+- An enthusiastic **voiceover** encourages the viewer to download
+
+## Overall Technique
+This is a classic **"Fail Ad"** — a widely used mobile game advertising format. By showing an intentionally bad player fumbling an easy puzzle and letting the beloved king character die, it exploits the viewer's desire to **correct the mistake** and prove they're smarter. The combination of urgency, frustration, and a clear call to action is engineered to maximize downloads.

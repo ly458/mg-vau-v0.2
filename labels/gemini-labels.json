@@ -1,0 +1,1863 @@
+[
+  {
+    "creative_group_id": "gardenscapes-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Shock value",
+          "Gross-out",
+          "Problem introduction"
+        ],
+        "hook_description": "A tight close-up of a woman's face with severe frostbite or sores on her lips being treated with ointment, which then zooms out to reveal her and a baby freezing in the snow next to a ruined wall.",
+        "hook_emotion_tags": [
+          "Disgust",
+          "Pity",
+          "Shock"
+        ],
+        "hook_endtime_offset": "00:04",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Empathy gap",
+          "Negativity bias"
+        ]
+      },
+      "audio": {
+        "music_mood": "Melancholic and urgent initially, shifting to a playful tone during puzzles, and ending with a dramatic failure sound.",
+        "music_impact": "The audio enhances the emotional distress of the characters initially, then shifts to a satisfying problem-solving tone, and finally emphasizes the abrupt failure to frustrate the viewer.",
+        "audio_style_tags": [
+          "Sound effects heavy",
+          "Emotional soundtrack"
+        ],
+        "audio_style_notes": "Utilizes crying baby sounds, howling freezing wind, satisfying coin clinking during puzzles, and a loud, dramatic buzzer for the failure state.",
+        "background_music_genre": "Orchestral/Dramatic"
+      },
+      "content": {
+        "concept_tags": [
+          "Save the character",
+          "Pin pulling puzzle",
+          "Renovation/Fixing"
+        ],
+        "scene_breakdown": "1. Freezing mother and baby. 2. Choosing a shelter. 3. Pin puzzle to earn coins. 4. Using coins to fix a ruined room. 5. Failing to fix the room properly. 6. End card.",
+        "cultural_reference": "Relies on universal themes of survival, motherhood, and shelter.",
+        "persuasion_tactics": [
+          "Damsel in distress",
+          "Urgency",
+          "Showcasing failure"
+        ],
+        "concept_description": "The ad revolves around rescuing a freezing mother and child by solving mini-games to earn resources to fix their shelter, ultimately showing a failure state to provoke the viewer to do better.",
+        "positioning_strategy": [
+          "Problem-solving game",
+          "Casual puzzle"
+        ],
+        "narrative_description": "A mother and baby are freezing outside. The player chooses to take them to a house. To fix the house, the player must solve pin-pulling puzzles to earn coins. The player successfully earns coins and starts fixing the room but makes a wrong choice, leading to a disastrous failure.",
+        "player_motivation_tags": [
+          "Altruism",
+          "Problem Solving",
+          "Completion"
+        ],
+        "ad_psychological_tactics": [
+          "Zeigarnik effect",
+          "Savior complex"
+        ],
+        "player_motivation_explained": "Players are motivated by the desire to save the vulnerable characters from the cold and to correct the obvious mistakes made by the player in the ad.",
+        "persuasion_tactics_rationale": "Showing a frustrating failure at the end makes the viewer believe they are smarter and can easily beat the level, driving them to download the game.",
+        "positioning_strategy_rationale": "Positions the game as an engaging mix of narrative rescue missions and casual puzzle-solving mechanics.",
+        "ad_psychological_tactics_rationale": "The failure at the end leaves an unresolved tension (Zeigarnik effect) that the viewer feels compelled to fix by playing the game themselves."
+      },
+      "visuals": {
+        "primary_color": "Cool blues and whites for snow (#FFFFFF, #ADD8E6), warm yellows for coins (#FFD700)",
+        "notable_objects": "Ointment tube, frying pan, baby carriage, coins, pins, broken furniture, ceiling fan.",
+        "overall_aesthetic": "3D cartoon style with slightly exaggerated expressions and dramatic lighting to emphasize the cold.",
+        "visual_style_tags": [
+          "3D Animation",
+          "Cartoonish",
+          "Dramatic"
+        ],
+        "notable_characters": "A mother with red hair wearing a green dress, and a baby wrapped in pink.",
+        "visual_style_notes": "The camera zooms out from a tight close-up to establish the scene. Transitions between narrative scenes and puzzle overlays are smooth. Pacing accelerates towards the final failure.",
+        "notable_object_display": "Interactive objects like pins and upgradeable furniture are highlighted or have UI elements (coin costs) attached to draw the viewer's eye."
+      },
+      "emotions": {
+        "tone_of_voice": "Urgent, dramatic, interactive",
+        "emotional_tone_description": "Starts with distress and pity for the freezing characters, moves to hope and satisfaction during puzzle solving, and ends with shock and frustration upon failure.",
+        "overarching_emotional_tone": [
+          "Distress",
+          "Frustration"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A green 'Play Now!' button appears at 00:55 at the bottom of the screen.",
+        "overlaying_text": "Level numbers (Level 79, Level 80, etc.) under thumbnails, and 'Choose the next level' above the CTA.",
+        "branding_elements": [
+          "Gardenscapes logo"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "About 30 seconds of gameplay shown, longest segment is the room fixing from 00:38 to 00:54.",
+        "core_gameplay_notes": "Features a pin-pulling puzzle to guide coins into a bowl while avoiding obstacles, followed by using collected coins to select and upgrade parts of a ruined room.",
+        "gameplay_moment_type": [
+          "Puzzle solving",
+          "Resource management",
+          "Fail state"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Video Ad"
+        ],
+        "ad_structure_rationale": "The narrative hook grabs attention immediately, the gameplay shows simple mechanics, and the failure creates a strong emotional reaction and call to action.",
+        "ad_structure_description": "Hook -> Narrative setup -> Mini-game puzzle -> Meta-game progression -> Failure -> End Card.",
+        "ad_type": [
+          "Misleading ad"
+        ],
+        "ad_type_description": "Uses trending hyper-casual mechanics (pin pulling, save the character) to advertise a game that is primarily a match-3 puzzle game."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:04",
+          "starttime_offset": "00:00",
+          "chapter_description": "Close-up hook of treating sores, zooming out to reveal the freezing mother and baby."
+        },
+        {
+          "endtime_offset": "00:12",
+          "starttime_offset": "00:04",
+          "chapter_description": "The player is presented with a choice between a jacket and a house, and selects the house."
+        },
+        {
+          "endtime_offset": "00:25",
+          "starttime_offset": "00:12",
+          "chapter_description": "A pin-pulling puzzle is solved to earn coins, which are then used to unlock a mansion."
+        },
+        {
+          "endtime_offset": "00:38",
+          "starttime_offset": "00:25",
+          "chapter_description": "Inside the ruined mansion, another pin-pulling puzzle is solved to gather more coins."
+        },
+        {
+          "endtime_offset": "00:55",
+          "starttime_offset": "00:38",
+          "chapter_description": "The player spends coins to fix the window and fireplace, but fails when trying to fix the ceiling fan, resulting in a game over."
+        },
+        {
+          "endtime_offset": "00:59",
+          "starttime_offset": "00:55",
+          "chapter_description": "End card displaying the Gardenscapes logo, a level selection grid, and a 'Play Now!' call to action."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "happy-color-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Showcase Gameplay",
+          "Satisfying Visuals"
+        ],
+        "hook_description": "The ad begins with a black-and-white line drawing of a building. A hand cursor appears and taps on numbered sections of the roof, instantly filling them with vibrant pink color.",
+        "hook_emotion_tags": [
+          "Curiosity",
+          "Satisfaction"
+        ],
+        "hook_endtime_offset": "00:03",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Instant Gratification",
+          "Zeigarnik Effect"
+        ]
+      },
+      "audio": {
+        "music_mood": "Relaxing, Upbeat",
+        "music_impact": "The gentle, rhythmic background music creates a calming and enjoyable atmosphere, complementing the satisfying nature of the coloring gameplay.",
+        "audio_style_tags": [
+          "Instrumental",
+          "Sound Effects"
+        ],
+        "audio_style_notes": "The audio features a soft, melodic instrumental track. Distinct, satisfying 'pop' or 'click' sound effects accompany each tap as sections are colored in, enhancing the tactile feel of the gameplay.",
+        "background_music_genre": "Ambient/Casual"
+      },
+      "content": {
+        "concept_tags": [
+          "Color by Number",
+          "Relaxation",
+          "Art & Design"
+        ],
+        "scene_breakdown": "1. Coloring the roof of a building. 2. Coloring the stairs of the building. 3. The building is fully colored and transitions to a new scene. 4. Coloring leaves in a nature scene. 5. Coloring a modern, spherical building. 6. The spherical building scene is fully colored and transitions to a final image of a lotus flower with a 'Play Now' button.",
+        "cultural_reference": "None specific, though the architecture and nature scenes are universally recognizable.",
+        "persuasion_tactics": [
+          "Demonstration",
+          "Ease of Use"
+        ],
+        "concept_description": "The ad demonstrates the core gameplay loop of a color-by-number app, showing how simple taps transform intricate black-and-white drawings into vibrant, completed artworks.",
+        "positioning_strategy": [
+          "Relaxing Gameplay",
+          "Creative Outlet"
+        ],
+        "narrative_description": "The ad follows a simple progression: showing the process of coloring individual elements, revealing the completed image, and then moving to a new, different type of image to show variety.",
+        "player_motivation_tags": [
+          "Completion",
+          "Relaxation",
+          "Creativity"
+        ],
+        "ad_psychological_tactics": [
+          "Visual Transformation",
+          "Progress Principle"
+        ],
+        "player_motivation_explained": "The ad appeals to the desire for completion by showing sections being filled in and entire pictures being finished. It addresses relaxation through the calming music and simple, repetitive actions. It touches on creativity by showing the creation of colorful art.",
+        "persuasion_tactics_rationale": "Demonstrating the gameplay directly shows how easy and satisfying the app is to use. The quick progression from empty to full color provides instant gratification, encouraging viewers to want to experience it themselves.",
+        "positioning_strategy_rationale": "Positioning the app as a relaxing and creative activity appeals to users looking for a low-stress, enjoyable way to pass the time and create something beautiful.",
+        "ad_psychological_tactics_rationale": "The visual transformation from black-and-white to color is inherently satisfying. The progress principle is utilized by showing the step-by-step completion of the artwork, making the viewer want to see the final result."
+      },
+      "visuals": {
+        "primary_color": "Various vibrant colors against a white background. Key colors include Pink (#FF69B4), Blue (#00BFFF), and Green (#32CD32).",
+        "notable_objects": "Building, Stairs, Leaves, Spherical Building, Lotus Flower.",
+        "overall_aesthetic": "Clean, colorful, and illustrative.",
+        "visual_style_tags": [
+          "2D Animation",
+          "Line Art",
+          "Vibrant Colors"
+        ],
+        "notable_characters": "None, only a hand cursor.",
+        "visual_style_notes": "The camera remains static on the artwork while the hand cursor moves around to select and color sections. The pacing is steady, matching the relaxing tone. Transitions between completed artworks are smooth fades or quick cuts.",
+        "notable_object_display": "Objects are displayed centrally, starting as black-and-white outlines with numbers, and are progressively filled with solid, bright colors."
+      },
+      "emotions": {
+        "tone_of_voice": "Calm, Inviting",
+        "emotional_tone_description": "The ad maintains a consistently relaxing and satisfying emotional tone, building a sense of accomplishment as each image is completed.",
+        "overarching_emotional_tone": [
+          "Relaxed",
+          "Satisfied"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A large, orange 'Play Now' button appears at the very end of the ad (00:28).",
+        "overlaying_text": "None, other than the numbers on the artwork and the CTA.",
+        "branding_elements": [
+          "Happy Color Logo (top right corner throughout)"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay is shown for almost the entire duration (00:00 - 00:27). The longest continuous segment is the first building scene (00:00 - 00:12).",
+        "core_gameplay_notes": "The core gameplay involves selecting a color from a palette at the bottom (indicated by numbers) and tapping the corresponding numbered sections on the black-and-white drawing to fill them with that color.",
+        "gameplay_moment_type": [
+          "Core Loop",
+          "Progression"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Gameplay Video"
+        ],
+        "ad_structure_rationale": "The structure is effective because it immediately shows the user what the app is and how it works. By showing multiple different images being colored, it highlights the variety of content available in the app.",
+        "ad_structure_description": "The ad is structured as a series of gameplay demonstrations, showing the process of coloring different types of images (architecture, nature, modern design), culminating in a final completed image and a call to action.",
+        "ad_type": [
+          "App Install"
+        ],
+        "ad_type_description": "This is a standard app install ad designed to showcase the core features and appeal of the game to drive downloads."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:12",
+          "starttime_offset": "00:00",
+          "chapter_description": "A hand cursor colors in the roof and stairs of a traditional-style building, followed by a reveal of the fully colored scene."
+        },
+        {
+          "endtime_offset": "00:26",
+          "starttime_offset": "00:13",
+          "chapter_description": "The scene changes to nature, where leaves are colored in, and then transitions to a modern spherical building being colored blue."
+        },
+        {
+          "endtime_offset": "00:30",
+          "starttime_offset": "00:27",
+          "chapter_description": "The final scene shows a completed, vibrant lotus flower with the 'Happy Color' logo and a 'Play Now' call-to-action button."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "kingshot-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Split Screen",
+          "Streamer Reaction",
+          "Urgency"
+        ],
+        "hook_description": "The ad starts with a split-screen showing a streamer reacting with urgency to an in-game attack, immediately drawing the viewer into the action of a tower defense game.",
+        "hook_emotion_tags": [
+          "Excitement",
+          "Urgency",
+          "Surprise"
+        ],
+        "hook_endtime_offset": "00:05",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "FOMO",
+          "Social Proof"
+        ]
+      },
+      "audio": {
+        "music_mood": "Energetic and fast-paced",
+        "music_impact": "The music heightens the sense of urgency and excitement, matching the streamer's energetic commentary and the fast-paced gameplay.",
+        "audio_style_tags": [
+          "Voiceover",
+          "Sound Effects",
+          "Upbeat Music"
+        ],
+        "audio_style_notes": "The audio features a prominent, enthusiastic voiceover from the streamer, accompanied by in-game sound effects like shooting and coin collection, and an upbeat background track.",
+        "background_music_genre": "Electronic/Action"
+      },
+      "content": {
+        "concept_tags": [
+          "Tower Defense",
+          "Streamer Reaction",
+          "Gameplay Showcase"
+        ],
+        "scene_breakdown": "1. Streamer reacts to an attack and starts building defenses. 2. A boss enemy appears and is defeated. 3. Streamer introduces the game by name, highlighting its features and download count. 4. End card with CTA.",
+        "cultural_reference": "Streamer and Let's Play gaming culture",
+        "persuasion_tactics": [
+          "Social Proof",
+          "Authority",
+          "Scarcity"
+        ],
+        "concept_description": "The ad uses a fake streamer reaction format to showcase the exciting, fast-paced gameplay of a tower defense game, followed by a direct pitch highlighting its popularity and lack of fake ads.",
+        "positioning_strategy": [
+          "Anti-Fake Ads",
+          "Popularity",
+          "Action-Packed"
+        ],
+        "narrative_description": "The narrative follows a player overcoming an in-game challenge through quick thinking, which then transitions into a recommendation for the viewer to try the game themselves.",
+        "player_motivation_tags": [
+          "Challenge",
+          "Achievement",
+          "Strategy"
+        ],
+        "ad_psychological_tactics": [
+          "Bandwagon Effect",
+          "Relatability"
+        ],
+        "player_motivation_explained": "The ad appeals to players who enjoy strategic challenges and the satisfaction of overcoming difficult enemies and building up defenses.",
+        "persuasion_tactics_rationale": "Using a streamer provides social proof and makes the ad feel more organic. Mentioning '1 million downloads' and 'no fake ads' builds trust and addresses common mobile gamer pain points.",
+        "positioning_strategy_rationale": "Positioning the game as a popular, authentic experience without fake ads directly targets a major frustration in the mobile gaming market.",
+        "ad_psychological_tactics_rationale": "The bandwagon effect is triggered by the 1 million downloads claim, while the streamer format makes the content feel relatable and less like a traditional ad."
+      },
+      "visuals": {
+        "primary_color": "Green (#4CAF50) for the grass, Blue (#2196F3) for player units, Red (#F44336) for enemies.",
+        "notable_objects": "Castle, defensive towers, coins, red enemy units, giant boss enemy, streamer's face, smartphone.",
+        "overall_aesthetic": "Cartoonish, colorful, 3D top-down perspective.",
+        "visual_style_tags": [
+          "3D Graphics",
+          "Top-Down View",
+          "Split Screen",
+          "Text Overlays"
+        ],
+        "notable_characters": "The streamer, the King character, various enemy units.",
+        "visual_style_notes": "The ad uses a split-screen layout to keep the streamer visible while maximizing the gameplay area. Dynamic text overlays emphasize the streamer's words. The camera is fixed in a top-down isometric view.",
+        "notable_object_display": "The central castle is the focal point, with enemies swarming from the top. Coins pop out when enemies are defeated, providing visual reward."
+      },
+      "emotions": {
+        "tone_of_voice": "Enthusiastic, urgent, persuasive.",
+        "emotional_tone_description": "The ad starts with high energy and slight panic during the gameplay, then shifts to a confident and persuasive tone during the pitch.",
+        "overarching_emotional_tone": [
+          "Excited",
+          "Engaged"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "'DOWNLOAD NOW' text appears at the end.",
+        "overlaying_text": "Dynamic captions throughout the video matching the voiceover. At the end, 'Kingshot', 'TAP', 'DOWNLOAD', 'NOW'.",
+        "branding_elements": [
+          "Game Logo",
+          "App Icon"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay is shown continuously from 00:00 to 00:48.",
+        "core_gameplay_notes": "The core gameplay involves collecting coins to build and upgrade defensive towers around a central base to fend off waves of enemies, including large bosses.",
+        "gameplay_moment_type": [
+          "Combat",
+          "Base Building",
+          "Boss Fight"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "UGC-style",
+          "Gameplay Video"
+        ],
+        "ad_structure_rationale": "The UGC style hooks viewers by mimicking organic content they already consume, while the direct pitch at the end capitalizes on the engagement built during the gameplay.",
+        "ad_structure_description": "Hook -> Escalation -> Resolution -> Pitch -> CTA.",
+        "ad_type": [
+          "User Generated Content Simulation"
+        ],
+        "ad_type_description": "The ad simulates a live stream or Let's Play video, featuring a person playing and reacting to the game in real-time."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:18",
+          "starttime_offset": "00:00",
+          "chapter_description": "Streamer reacts to an incoming attack and frantically builds initial defenses."
+        },
+        {
+          "endtime_offset": "00:39",
+          "starttime_offset": "00:18",
+          "chapter_description": "A large boss enemy appears, increasing the challenge. The streamer builds more towers and successfully defeats it."
+        },
+        {
+          "endtime_offset": "00:48",
+          "starttime_offset": "00:39",
+          "chapter_description": "The streamer transitions to pitching the game, mentioning its name, download count, and lack of fake ads."
+        },
+        {
+          "endtime_offset": "00:52",
+          "starttime_offset": "00:48",
+          "chapter_description": "End card with the game's logo, icon, and a call to action to download."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "match-factory-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Character in distress",
+          "Sudden action"
+        ],
+        "hook_description": "A red character is suddenly crushed by a massive pile of objects falling from above, forcing them to hold up a wooden plank to survive.",
+        "hook_emotion_tags": [
+          "Surprise",
+          "Anxiety",
+          "Urgency"
+        ],
+        "hook_endtime_offset": "00:03",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Zeigarnik Effect",
+          "Empathy"
+        ]
+      },
+      "audio": {
+        "music_mood": "Tense, fast-paced, urgent",
+        "music_impact": "The music heightens the sense of urgency and panic as the character struggles to hold up the heavy loads.",
+        "audio_style_tags": [
+          "Sound effects",
+          "Upbeat",
+          "Tense"
+        ],
+        "audio_style_notes": "Features cartoonish sound effects for objects falling, the character grunting and screaming, and popping sounds when objects are matched.",
+        "background_music_genre": "Casual gaming, orchestral tension"
+      },
+      "content": {
+        "concept_tags": [
+          "Match-3D",
+          "Puzzle",
+          "Save the character",
+          "Fail ad"
+        ],
+        "scene_breakdown": "1. Character crushed by objects, player tries to match them to save him but fails. 2. Character holds back a flood of silver balls while player matches objects below, but fails again. 3. Sad character with a call to action to try the game.",
+        "cultural_reference": "The white glove cursor resembles classic cartoon gloves like Mickey Mouse.",
+        "persuasion_tactics": [
+          "Challenge",
+          "Emotional Appeal"
+        ],
+        "concept_description": "The ad presents a high-stakes puzzle scenario where the player must quickly match 3D objects to relieve pressure and save a struggling character from being crushed.",
+        "positioning_strategy": [
+          "Problem-solving",
+          "Skill-based"
+        ],
+        "narrative_description": "A worker character is repeatedly put into dangerous situations involving heavy, falling objects. An unseen player attempts to save him by solving match-3 puzzles but fails, leading to the character's demise and a plea for the viewer to do better.",
+        "player_motivation_tags": [
+          "Mastery",
+          "Escapism"
+        ],
+        "ad_psychological_tactics": [
+          "Frustration",
+          "Savior Complex"
+        ],
+        "player_motivation_explained": "Players are motivated by the desire to succeed where the ad failed (Mastery) and the urge to save the distressed character (Savior Complex).",
+        "persuasion_tactics_rationale": "Showing a 'Fail' state frustrates the viewer, making them believe they can easily do better, thus prompting them to download the game.",
+        "positioning_strategy_rationale": "Positions the game as a fast-paced puzzle that requires quick thinking and observation skills under pressure.",
+        "ad_psychological_tactics_rationale": "The intentional failure creates an 'itch' that the viewer wants to scratch by playing the game and winning."
+      },
+      "visuals": {
+        "primary_color": "Blue (#0000FF), Red (#FF0000), Yellow (#FFFF00)",
+        "notable_objects": "3D toys, balls, pumpkins, tires, hammers, rubber ducks, watermelons, silver balls, wooden boxes",
+        "overall_aesthetic": "3D cartoon, colorful, cluttered",
+        "visual_style_tags": [
+          "3D Animation",
+          "Bright",
+          "Physics-based"
+        ],
+        "notable_characters": "A red, blob-like worker character wearing blue overalls and a yellow hard hat.",
+        "visual_style_notes": "The camera is static, focusing on the puzzle area. The physics engine is highlighted by the realistic tumbling and piling of the 3D objects.",
+        "notable_object_display": "Objects are piled up chaotically, requiring the player to visually sort through them to find matches."
+      },
+      "emotions": {
+        "tone_of_voice": "Urgent, frantic, pathetic",
+        "emotional_tone_description": "Starts with sudden panic, transitions into frantic problem-solving, ends with failure and a sad, pathetic plea for help.",
+        "overarching_emotional_tone": [
+          "Anxious",
+          "Frustrated",
+          "Empathetic"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A green 'Play' button appears at 00:55.",
+        "overlaying_text": "'Try it yourself!' appears at 00:55.",
+        "branding_elements": [
+          "Match Factory logo"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay is shown from 00:03 to 00:27 and 00:32 to 00:53. Longest segment is 24 seconds.",
+        "core_gameplay_notes": "The core gameplay involves finding and tapping three identical 3D objects from a cluttered pile to clear them from the board.",
+        "gameplay_moment_type": [
+          "Fail state",
+          "Time pressure"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Video",
+          "Playable-like"
+        ],
+        "ad_structure_rationale": "The two-part failure structure reinforces the difficulty and the need for the player's help, culminating in a direct emotional appeal.",
+        "ad_structure_description": "Two consecutive gameplay failure scenarios followed by an emotional end card with a call to action.",
+        "ad_type": [
+          "Fake gameplay",
+          "Fail ad"
+        ],
+        "ad_type_description": "The ad shows a high-stakes, physics-based puzzle scenario that likely differs from the actual core gameplay, using intentional failure to drive engagement."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:27",
+          "starttime_offset": "00:00",
+          "chapter_description": "First puzzle scenario: The character is crushed by a pile of toys. The player tries to match objects to lighten the load but fails."
+        },
+        {
+          "endtime_offset": "00:54",
+          "starttime_offset": "00:28",
+          "chapter_description": "Second puzzle scenario: The character holds back a flood of silver balls while the player matches objects below, but fails again."
+        },
+        {
+          "endtime_offset": "01:00",
+          "starttime_offset": "00:55",
+          "chapter_description": "End card: The character cries in the dark, with the game logo, 'Try it yourself!' text, and a 'Play' button."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "monopoly-go-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Direct Address",
+          "Text Overlay",
+          "Reaction Format"
+        ],
+        "hook_description": "A content creator looks directly at the camera, expressing excitement about reacting to a Monopoly GO! reality show, with text overlay explaining the premise.",
+        "hook_emotion_tags": [
+          "Excitement",
+          "Curiosity"
+        ],
+        "hook_endtime_offset": "00:03",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "FOMO",
+          "Social Proof"
+        ]
+      },
+      "audio": {
+        "music_mood": "Dramatic and tense",
+        "music_impact": "Enhances the reality TV parody feel, making the betrayal and drama feel exaggerated and humorous.",
+        "audio_style_tags": [
+          "Voiceover",
+          "Dramatic Music",
+          "Sound Effects"
+        ],
+        "audio_style_notes": "Features clear commentary from the creator mixed with dramatic reality TV style background music and sound effects during the 'fight' scene.",
+        "background_music_genre": "Reality TV Drama / Cinematic"
+      },
+      "content": {
+        "concept_tags": [
+          "Reaction Video",
+          "Live Action Skit",
+          "Reality TV Parody"
+        ],
+        "scene_breakdown": "1. Creator intro. 2. Split-screen reaction to a dramatic reality show scene about trading stickers. 3. The scene escalates into a physical altercation over betrayal. 4. Animated end card.",
+        "cultural_reference": "Reality TV shows like Survivor or The Bachelor, specifically the tropes of secret alliances and dramatic betrayals.",
+        "persuasion_tactics": [
+          "Humor",
+          "Relatability",
+          "Social Proof"
+        ],
+        "concept_description": "The ad uses a fake 'reaction video' format where a creator watches a live-action reality show parody based on Monopoly GO! gameplay mechanics like sticker trading and stealing.",
+        "positioning_strategy": [
+          "Entertainment-First",
+          "Social Gameplay"
+        ],
+        "narrative_description": "A creator introduces a crazy video. The video shows reality show contestants discussing sticker trades. One reveals she made alliances with everyone, leading to a dramatic confrontation, which the creator reacts to with amusement.",
+        "player_motivation_tags": [
+          "Social Connection",
+          "Competition",
+          "Collection"
+        ],
+        "ad_psychological_tactics": [
+          "Humor",
+          "Narrative Transportation"
+        ],
+        "player_motivation_explained": "The ad highlights the social and competitive aspects of the game (trading stickers, alliances, backstabbing) by exaggerating them in a reality TV setting.",
+        "persuasion_tactics_rationale": "Using a reaction format makes the ad feel like organic content, while the humor of the reality show parody keeps the viewer entertained and masks the promotional nature.",
+        "positioning_strategy_rationale": "Positions the game as highly social and dramatic, appealing to players who enjoy interaction, competition, and collecting.",
+        "ad_psychological_tactics_rationale": "The humor and familiar reality TV tropes draw the viewer in, making the game's mechanics memorable through exaggerated narrative."
+      },
+      "visuals": {
+        "primary_color": "Warm tropical tones (greens, browns) in the skit, bright red (#FF0000) and green (#00FF00) in the end card.",
+        "notable_objects": [
+          "Gaming Headset",
+          "Microphone",
+          "Monopoly Board",
+          "Dice",
+          "Monopoly Man"
+        ],
+        "overall_aesthetic": "UGC Reaction mixed with high-production reality TV parody.",
+        "visual_style_tags": [
+          "Split Screen",
+          "Live Action",
+          "3D Animation"
+        ],
+        "notable_characters": [
+          "Content Creator",
+          "Reality Show Contestants",
+          "Monopoly Man"
+        ],
+        "visual_style_notes": "Uses a split-screen layout typical of reaction videos. The bottom half uses reality TV camera work (close-ups, dramatic zooms). Transitions to a clean 3D animated end card.",
+        "notable_object_display": "The creator is framed centrally in the top half. The reality show characters are shown in dramatic close-ups. The end card features the Monopoly Man and board prominently."
+      },
+      "emotions": {
+        "tone_of_voice": "Energetic, dramatic, and humorous.",
+        "emotional_tone_description": "Starts with excitement, builds tension through the reality show drama, peaks with a humorous confrontation, and ends on a cheerful, inviting note.",
+        "overarching_emotional_tone": [
+          "Humorous",
+          "Dramatic"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "'PLAY NOW' button appears at 00:24 on the end card.",
+        "overlaying_text": "'Reacting to MONOPOLY GO!'s reality show, Tycoon Island because someone has to' (00:00-00:03). Various subtitles for the creator's commentary throughout.",
+        "branding_elements": [
+          "Monopoly GO! Logo",
+          "Monopoly Man Character",
+          "Scottie the Dog"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "0 seconds. No actual gameplay UI is shown.",
+        "core_gameplay_notes": "The ad discusses gameplay mechanics (trading stickers, tycoons) but does not show the actual game interface.",
+        "gameplay_moment_type": [
+          "None"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "UGC",
+          "Live Action",
+          "Reaction"
+        ],
+        "ad_structure_rationale": "The reaction format hooks viewers who are used to this type of content on social media, while the high-quality skit delivers the game's value proposition in an entertaining way.",
+        "ad_structure_description": "Hook -> Split-screen reaction to narrative skit -> Climax of skit -> Animated End Card with CTA.",
+        "ad_type": [
+          "Video Ad"
+        ],
+        "ad_type_description": "A mixed-media video ad combining live-action UGC style with a scripted live-action parody and a 3D animated end screen."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:03",
+          "starttime_offset": "00:00",
+          "chapter_description": "Creator Intro: The creator introduces the video he is about to react to, setting up the premise."
+        },
+        {
+          "endtime_offset": "00:23",
+          "starttime_offset": "00:03",
+          "chapter_description": "The Reality Show Reaction: The creator reacts to a dramatic reality TV parody where contestants argue over Monopoly GO! sticker trades and secret alliances."
+        },
+        {
+          "endtime_offset": "00:28",
+          "starttime_offset": "00:23",
+          "chapter_description": "End Card: The video transitions to a 3D animated Monopoly GO! board with the logo and a 'PLAY NOW' call to action."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "monopoly-go-2",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Direct Address",
+          "Text Overlay",
+          "Curiosity Gap",
+          "Reaction Format"
+        ],
+        "hook_description": "A content creator wearing headphones speaks directly to the camera, introducing a fake reality TV show based on the game, while text overlays mention a 'Major Controversy' to build intrigue.",
+        "hook_emotion_tags": [
+          "Curiosity",
+          "Intrigue",
+          "Surprise"
+        ],
+        "hook_endtime_offset": "00:03",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "FOMO",
+          "Social Proof",
+          "Information Gap Theory"
+        ]
+      },
+      "audio": {
+        "music_mood": "Dramatic and suspenseful during the reality show segment, transitioning to an upbeat, playful, and recognizable brand theme at the end.",
+        "music_impact": "The dramatic music perfectly mimics reality TV tropes, enhancing the comedic effect of the parody and making the punchline land better.",
+        "audio_style_tags": [
+          "Voiceover",
+          "Dramatic Music",
+          "Sound Effects",
+          "Dialogue"
+        ],
+        "audio_style_notes": "Clear, expressive dialogue from both the creator and the actors. Features stereotypical reality TV stingers, dramatic pauses, and background suspense music.",
+        "background_music_genre": "Reality TV Drama / Orchestral Suspense / Playful Orchestral"
+      },
+      "content": {
+        "concept_tags": [
+          "Parody",
+          "Reality TV",
+          "Content Creator Reaction",
+          "Humor",
+          "Social Drama"
+        ],
+        "scene_breakdown": "1. Creator introduces the concept. 2. Cut to fake reality show 'Tycoon Island'. 3. Contestant Christina confesses to making secret alliances. 4. Creator reacts with disbelief. 5. Montage of Christina telling multiple people they are her 'number one ally'. 6. Creator laughs at the impending drama. 7. Animated end card.",
+        "cultural_reference": "Parodies popular reality TV competition and dating shows like Survivor, Big Brother, or Love Island.",
+        "persuasion_tactics": [
+          "Humor",
+          "Storytelling",
+          "Relatability"
+        ],
+        "concept_description": "The ad uses a fake reality TV show format, framed as a reaction video by a content creator, to humorously illustrate the backstabbing, alliance-building, and social dynamics present in Monopoly Go!.",
+        "positioning_strategy": [
+          "Social Gameplay",
+          "Competitive Fun",
+          "Friendship Testing"
+        ],
+        "narrative_description": "A player (represented as a reality show contestant) makes secret alliances with everyone in the game. A montage reveals her deception, and the reactor anticipates the dramatic fallout, highlighting the game's core social mechanics.",
+        "player_motivation_tags": [
+          "Social Connection",
+          "Competition",
+          "Schadenfreude",
+          "Strategic Manipulation"
+        ],
+        "ad_psychological_tactics": [
+          "Humor Effect",
+          "Narrative Transportation",
+          "Halo Effect (using creator format)"
+        ],
+        "player_motivation_explained": "Appeals to players who enjoy social manipulation, competition, and the dramatic fun of betraying friends or building alliances in a multiplayer game setting.",
+        "persuasion_tactics_rationale": "Humor and a highly relatable, native format (a reaction video to reality TV drama) make the ad highly engaging, shareable, and less like a traditional commercial.",
+        "positioning_strategy_rationale": "Positions the game not just as a board game, but as a source of dramatic, fun, and emotionally engaging social interactions among friends.",
+        "ad_psychological_tactics_rationale": "The humor makes the ad memorable, while the narrative draws the viewer into the 'drama' of the game, making them want to experience those social dynamics themselves."
+      },
+      "visuals": {
+        "primary_color": "Various vibrant colors in the live-action, with notable use of Monopoly red (#E3182B) in the branding and end card.",
+        "notable_objects": "Headphones, microphone, smartphone, Monopoly board, dice, treasure chest.",
+        "overall_aesthetic": "A mix of UGC/Reaction video style and high-production reality TV parody, ending with polished 3D animation.",
+        "visual_style_tags": [
+          "Split Screen",
+          "Live Action",
+          "Picture-in-Picture",
+          "3D Animation"
+        ],
+        "notable_characters": "Content creator (reactor), Christina (reality show contestant), various other diverse contestants, Mr. Monopoly (animated), Scottie the dog (animated).",
+        "visual_style_notes": "Uses a picture-in-picture format typical of reaction videos. The reality show footage uses dramatic zooms, quick cuts, and close-ups to mimic the genre's style.",
+        "notable_object_display": "The creator's setup is prominent at the bottom, while the 'show' takes up the main screen. The end card features a fully realized 3D Monopoly board."
+      },
+      "emotions": {
+        "tone_of_voice": "Humorous, dramatic, conversational, and engaging.",
+        "emotional_tone_description": "Starts with curiosity, builds into comedic drama through the montage of betrayal, and ends on a lighthearted, playful note with the creator's laughter and the animated end card.",
+        "overarching_emotional_tone": [
+          "Humorous",
+          "Dramatic",
+          "Entertaining"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A red 'PLAY NOW' button appears at 00:23 and remains until the end.",
+        "overlaying_text": "No additional overlaying text besides the CTA and logo.",
+        "branding_elements": [
+          "Monopoly Go! Logo",
+          "Mr. Monopoly Character",
+          "Scottie the Dog",
+          "3D Monopoly Board",
+          "Scopely Logo"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "0 seconds of actual UI gameplay. The end card shows a 3D board representation for 5 seconds.",
+        "core_gameplay_notes": "No actual mobile UI gameplay is shown. The live-action concept of alliances and betrayal implies the social mechanics of the game (like bank heists or targeting friends).",
+        "gameplay_moment_type": [
+          "None",
+          "Cinematic Representation"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "UGC-style",
+          "Live Action Parody",
+          "Reaction Video"
+        ],
+        "ad_structure_rationale": "The reaction format is highly native to short-form video platforms like TikTok, Reels, and Shorts, instantly grabbing attention and feeling organic to the user's feed.",
+        "ad_structure_description": "Hook (Creator intro) -> Setup (Reality show premise) -> Punchline (Montage of betrayal) -> Reaction (Creator laughs) -> CTA (End card).",
+        "ad_type": [
+          "Reaction Video",
+          "Narrative Skit"
+        ],
+        "ad_type_description": "A live-action skit framed as a content creator reacting to a fictional reality show based on the game's social dynamics."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:03",
+          "starttime_offset": "00:00",
+          "chapter_description": "A content creator introduces a fake reality show called 'Tycoon Island' based on Monopoly Go!."
+        },
+        {
+          "endtime_offset": "00:11",
+          "starttime_offset": "00:03",
+          "chapter_description": "The reality show begins with a contestant named Christina confessing to making secret alliances, prompting a reaction from the creator."
+        },
+        {
+          "endtime_offset": "00:18",
+          "starttime_offset": "00:11",
+          "chapter_description": "A dramatic montage shows Christina telling four different contestants that they are her 'number one ally'."
+        },
+        {
+          "endtime_offset": "00:22",
+          "starttime_offset": "00:18",
+          "chapter_description": "The creator laughs at the situation, wondering how she will handle the inevitable drama."
+        },
+        {
+          "endtime_offset": "00:28",
+          "starttime_offset": "00:22",
+          "chapter_description": "The video transitions to a 3D animated end card featuring Mr. Monopoly, a dog, the game board, and a 'PLAY NOW' call to action."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "monopoly-go-3",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Celebrity Endorsement",
+          "High-Energy Introduction",
+          "Familiar IP Utilization"
+        ],
+        "hook_description": "Mr. Monopoly drives a car into a vibrant, life-sized 3D Monopoly world, immediately introducing celebrities Chris Pratt and Keke Palmer as they experience the extreme highs (getting rich) and lows (going bankrupt) of the game.",
+        "hook_emotion_tags": [
+          "Excitement",
+          "Surprise",
+          "Curiosity"
+        ],
+        "hook_endtime_offset": "00:05",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Social Proof",
+          "Nostalgia",
+          "Pattern Interrupt"
+        ]
+      },
+      "audio": {
+        "music_mood": "Upbeat, energetic, playful, and fast-paced.",
+        "music_impact": "The driving music dictates the fast pace of the ad, heightening the sense of competition and enhancing the comedic timing of the character interactions.",
+        "audio_style_tags": [
+          "Upbeat Instrumental",
+          "Sound Effects Heavy",
+          "Celebrity Voiceover"
+        ],
+        "audio_style_notes": "The audio design heavily features iconic Monopoly sound effects like cash registers ringing and coins clinking, layered over a driving pop/dance instrumental track. Energetic voice acting from the celebrities and Mr. Monopoly adds personality.",
+        "background_music_genre": "Pop/Dance Instrumental"
+      },
+      "content": {
+        "concept_tags": [
+          "Celebrity Rivalry",
+          "Mixed Media Reality",
+          "Social Competition",
+          "Game Mechanics in Real Life"
+        ],
+        "scene_breakdown": "Intro to the Monopoly world -> Chris gets rich while Keke goes bankrupt -> Pressing GO on the phone -> Chris takes the lead -> Chris gets locked in Jail -> Both open a Community Chest -> Keke collects rent and takes the lead -> A friendly truce -> End card -> Post-credits comedic tag.",
+        "cultural_reference": "The classic Monopoly board game, actors Chris Pratt and Keke Palmer.",
+        "persuasion_tactics": [
+          "Authority/Celebrity Endorsement",
+          "Social Proof",
+          "Scarcity/Competition"
+        ],
+        "concept_description": "The ad translates the mobile game experience into a larger-than-life, real-world competitive adventure between two well-known celebrities, highlighting the social dynamics, rivalries, and emotional highs and lows of playing with friends.",
+        "positioning_strategy": [
+          "Social Multiplayer Experience",
+          "Fun Rivalry",
+          "Modern Take on a Classic"
+        ],
+        "narrative_description": "Chris Pratt and Keke Palmer are engaged in a fierce but friendly rivalry within a life-sized Monopoly world. They physically experience various game mechanics like going to jail, paying rent, and opening community chests, culminating in a humorous realization about the game's true nature of bankrupting friends.",
+        "player_motivation_tags": [
+          "Social Connection",
+          "Competition",
+          "Achievement",
+          "Escapism"
+        ],
+        "ad_psychological_tactics": [
+          "FOMO (Fear Of Missing Out)",
+          "Social Comparison",
+          "Humor"
+        ],
+        "player_motivation_explained": "The ad appeals to the desire to interact with friends in a playful, competitive manner. It showcases the satisfaction of winning, collecting wealth, and the humorous frustration of setbacks, tapping into core social gaming motivations.",
+        "persuasion_tactics_rationale": "Using recognizable celebrities instantly grabs attention and builds trust. Showcasing their genuine-feeling emotional reactions makes the gameplay look highly engaging and desirable to emulate.",
+        "positioning_strategy_rationale": "By focusing on the interaction between two people, the ad positions the game as a highly social activity, moving it beyond a solitary mobile experience and emphasizing the fun of playing against people you know.",
+        "ad_psychological_tactics_rationale": "Seeing celebrities having fun and competing triggers the viewer's desire to join in and experience those same emotions with their own friends, leveraging FOMO and social comparison."
+      },
+      "visuals": {
+        "primary_color": "Bright Green (#00FF00), Gold (#FFD700), Sky Blue (#87CEEB)",
+        "notable_objects": "Giant Monopoly board spaces, oversized dice, giant Scottie dog token, Top hats, Community Chest, Jail bars, smartphones.",
+        "overall_aesthetic": "Vibrant, larger-than-life, cartoonish realism, featuring highly polished CGI seamlessly blended with live-action footage.",
+        "visual_style_tags": [
+          "Mixed Media",
+          "CGI Integration",
+          "Bright and Colorful",
+          "Fast-paced Editing"
+        ],
+        "notable_characters": "Mr. Monopoly (CGI), Chris Pratt (Live Action), Keke Palmer (Live Action).",
+        "visual_style_notes": "The ad uses dynamic camera angles, quick cuts, and seamless integration of CGI elements into live-action footage. On-screen graphics like leaderboards and pop-ups are used to mimic the game's UI within the real-world setting.",
+        "notable_object_display": "Game objects are oversized to emphasize the concept of the characters living inside the board game. Smartphones are shown briefly to connect the fantasy world back to the actual mobile game product."
+      },
+      "emotions": {
+        "tone_of_voice": "Enthusiastic, playful, competitive, and humorous.",
+        "emotional_tone_description": "The ad starts with high excitement, moves through moments of competitive tension and comedic frustration (like being in jail), and ends on a playful, friendly note with a humorous twist.",
+        "overarching_emotional_tone": [
+          "Fun",
+          "Exciting",
+          "Humorous",
+          "Competitive"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A 'DOWNLOAD NOW' button appears at 00:40.",
+        "overlaying_text": "The text 'FRIENDSHIP PAYS' appears at 00:39.",
+        "branding_elements": [
+          "MONOPOLY GO! Logo",
+          "Mr. Monopoly Character"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay UI is shown very briefly for about 2 seconds total, with the longest continuous segment being 1 second.",
+        "core_gameplay_notes": "The ad focuses on the feeling and mechanics of the game represented in real life rather than showing actual screen recordings. It briefly shows a finger pressing the 'GO' button and a glimpse of the Community Chest screen.",
+        "gameplay_moment_type": [
+          "UI Interaction",
+          "Event Trigger"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Live Action",
+          "3D Animation",
+          "Celebrity Endorsement"
+        ],
+        "ad_structure_rationale": "The narrative structure keeps viewers engaged through a mini-story, while the celebrities provide a strong initial hook. The real-life representation makes the abstract mobile game mechanics feel tangible, exciting, and highly social.",
+        "ad_structure_description": "Hook -> Introduction of the rivalry -> Series of game events translated to real life (Jail, Chest, Rent) -> Climax/Resolution -> Call to Action -> Comedic tag.",
+        "ad_type": [
+          "Brand Awareness",
+          "User Acquisition"
+        ],
+        "ad_type_description": "A high-budget, narrative-driven commercial designed to build brand affinity and drive downloads through star power, high production value, and emphasizing the social aspects of the game."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:05",
+          "starttime_offset": "00:00",
+          "chapter_description": "Introduction to the vibrant Monopoly Go world and the introduction of the celebrity players, Chris Pratt and Keke Palmer."
+        },
+        {
+          "endtime_offset": "00:15",
+          "starttime_offset": "00:05",
+          "chapter_description": "The game begins with a press of the 'GO' button, and Chris takes an early lead on the leaderboard."
+        },
+        {
+          "endtime_offset": "00:23",
+          "starttime_offset": "00:15",
+          "chapter_description": "Chris lands in Jail and is shown behind bars while Keke taunts him from outside."
+        },
+        {
+          "endtime_offset": "00:33",
+          "starttime_offset": "00:23",
+          "chapter_description": "Both players cooperate to open the Community Chest and celebrate their shared reward."
+        },
+        {
+          "endtime_offset": "00:38",
+          "starttime_offset": "00:33",
+          "chapter_description": "Keke collects rent from Chris, causing a massive drop of money and allowing her to take the lead."
+        },
+        {
+          "endtime_offset": "00:45",
+          "starttime_offset": "00:38",
+          "chapter_description": "The players call a truce, leading into the end card with the CTA, followed by a final comedic scene of Chris covered in Monopoly money."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "rise-of-kingdoms-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Gameplay Fail",
+          "Bait and Switch"
+        ],
+        "hook_description": "The ad opens with a top-down view of a settlement being engulfed by green toxic gas. The population counter drops rapidly to zero, and a 'FAILED' banner appears with a 'RESTART' button, accompanied by a dramatic and humorous voiceover.",
+        "hook_emotion_tags": [
+          "Amusement",
+          "Frustration"
+        ],
+        "hook_endtime_offset": "00:02",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Zeigarnik Effect",
+          "Shock Value"
+        ]
+      },
+      "audio": {
+        "music_mood": "Starts dramatic and comical, then shifts to epic and triumphant.",
+        "music_impact": "The audio contrasts the initial failure with the grand reveal of the crossplay feature, keeping the viewer engaged through the transition.",
+        "audio_style_tags": [
+          "Voiceover",
+          "Sound Effects",
+          "Orchestral"
+        ],
+        "audio_style_notes": "Features a dramatic 'Noooo' voiceover followed by a deadpan 'Well, everyone's dead.' The transition uses a swoosh sound effect, leading into epic orchestral music for the feature announcement.",
+        "background_music_genre": "Orchestral"
+      },
+      "content": {
+        "concept_tags": [
+          "Cross-platform",
+          "Feature Announcement",
+          "Bait and Switch"
+        ],
+        "scene_breakdown": "1. A settlement is destroyed by toxic gas, resulting in a 'FAILED' screen. 2. A character falls out of a mobile phone screen and runs towards a large monitor. 3. The 'CROSSPLAY NOW AVAILABLE' text appears alongside multiple devices showing the game.",
+        "cultural_reference": "None",
+        "persuasion_tactics": [
+          "Feature Highlight",
+          "Humor"
+        ],
+        "concept_description": "The ad uses a humorous, fake gameplay failure to capture attention before transitioning into a high-quality cinematic that announces the game's new crossplay feature across mobile, tablet, and PC.",
+        "positioning_strategy": [
+          "Multi-platform Accessibility",
+          "High-quality Graphics"
+        ],
+        "narrative_description": "A villager fails to survive in a mobile game scenario, escapes the confines of the phone screen, and discovers the game is now available on larger, more immersive screens.",
+        "player_motivation_tags": [
+          "Immersion",
+          "Convenience"
+        ],
+        "ad_psychological_tactics": [
+          "Bait and Switch",
+          "Visual Contrast"
+        ],
+        "player_motivation_explained": "The ad appeals to players' desire for convenience and immersion by showing that they can play the same game seamlessly across different devices with varying screen sizes.",
+        "persuasion_tactics_rationale": "The initial humor lowers the viewer's guard, making them more receptive to the subsequent feature announcement, which is presented as a significant upgrade.",
+        "positioning_strategy_rationale": "Highlighting crossplay positions the game as versatile and accessible, appealing to both mobile gamers and PC gamers.",
+        "ad_psychological_tactics_rationale": "The bait and switch tactic uses a popular ad trend (fake fail) to hook viewers, then contrasts it with high-quality 3D visuals to impress them."
+      },
+      "visuals": {
+        "primary_color": "Brown (#A52A2A), Green (#008000), Red (#FF0000)",
+        "notable_objects": [
+          "Smartphone",
+          "Tablet",
+          "PC Monitor",
+          "Search Bar"
+        ],
+        "overall_aesthetic": "Starts as a 2D isometric mobile game, transitions to a polished 3D cinematic.",
+        "visual_style_tags": [
+          "2D Animation",
+          "3D Animation",
+          "Cinematic"
+        ],
+        "notable_characters": "A bearded villager character.",
+        "visual_style_notes": "The ad features a stark visual contrast between the low-fidelity opening scene and the high-fidelity 3D cinematic. The camera follows the character as he transitions between the two worlds.",
+        "notable_object_display": "The smartphone, tablet, and PC monitor are displayed side-by-side at the end to visually reinforce the crossplay message."
+      },
+      "emotions": {
+        "tone_of_voice": "Humorous, Epic",
+        "emotional_tone_description": "The ad takes the viewer on a quick journey from comical failure to epic discovery.",
+        "overarching_emotional_tone": [
+          "Humorous",
+          "Exciting"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A 'RESTART' button appears at 00:01 during the fail screen. A search bar with 'Rise of Kingd_' appears at 00:05.",
+        "overlaying_text": "'FAILED' and 'RESTART' appear at 00:01. 'CROSSPLAY NOW AVAILABLE' appears at 00:04.",
+        "branding_elements": [
+          "Rise of Kingdoms Logo"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "00:00 - 00:02. Longest continuous segment is 2 seconds.",
+        "core_gameplay_notes": "The gameplay shown is a fake puzzle/survival scenario where toxic gas kills the population, typical of 'bait' ads.",
+        "gameplay_moment_type": [
+          "Failure",
+          "Puzzle"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Video"
+        ],
+        "ad_structure_rationale": "The structure effectively uses a trendy, attention-grabbing hook (the fail) to buy time for the actual marketing message (crossplay), ensuring viewers see the core feature.",
+        "ad_structure_description": "The ad is split into two distinct parts: a 2-second gameplay fail hook, followed by a 4-second cinematic feature announcement.",
+        "ad_type": [
+          "Bait and Switch",
+          "Feature Announcement"
+        ],
+        "ad_type_description": "An ad that starts with a misleading gameplay scenario to grab attention, then switches to a cinematic announcing a new game feature."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:02",
+          "starttime_offset": "00:00",
+          "chapter_description": "Gameplay Failure Hook: A settlement is destroyed by toxic gas, leading to a 'FAILED' screen and a humorous voiceover."
+        },
+        {
+          "endtime_offset": "00:06",
+          "starttime_offset": "00:02",
+          "chapter_description": "Crossplay Announcement: A character escapes the mobile phone screen into a 3D cinematic world, revealing that the game is now available on PC, tablet, and mobile."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "royal-match-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Show Gameplay Immediately",
+          "Urgency/Time Pressure"
+        ],
+        "hook_description": "The ad begins instantly with a puzzle scenario where a king is trapped and rocks are piling up, creating immediate tension. A hand cursor starts interacting with a match-3 board below.",
+        "hook_emotion_tags": [
+          "Anxiety",
+          "Curiosity",
+          "Urgency"
+        ],
+        "hook_endtime_offset": "00:05",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Zeigarnik Effect",
+          "Loss Aversion"
+        ]
+      },
+      "audio": {
+        "music_mood": "Tense, urgent, fast-paced",
+        "music_impact": "The music heightens the sense of urgency and impending doom as the rocks pile up, making the viewer feel the pressure to solve the puzzle quickly.",
+        "audio_style_tags": [
+          "Sound Effects Heavy",
+          "Orchestral",
+          "Voiceover"
+        ],
+        "audio_style_notes": "Features satisfying popping sounds for the match-3 gameplay, rumbling sounds for the falling rocks, a dramatic fail sound, and a clear, enthusiastic voiceover at the end.",
+        "background_music_genre": "Action/Puzzle Game Soundtrack"
+      },
+      "content": {
+        "concept_tags": [
+          "Fail Ad",
+          "Save the Character",
+          "Puzzle Solving",
+          "Match-3"
+        ],
+        "scene_breakdown": "1. Introduction of the puzzle and trapped king. 2. Gameplay showing matches being made but failing to stop the rocks. 3. The rocks crush the king, resulting in a 'FAIL'. 4. End card showing multiple game modes and a call to action.",
+        "cultural_reference": "Relies on common mobile game advertising tropes rather than specific cultural references.",
+        "persuasion_tactics": [
+          "Frustration/Challenge",
+          "Demonstration"
+        ],
+        "concept_description": "The ad uses a 'fail' scenario where the player makes seemingly obvious but incorrect moves in a match-3 puzzle, leading to the demise of the main character. This is designed to frustrate the viewer into thinking they can do better.",
+        "positioning_strategy": [
+          "Problem/Solution",
+          "Variety of Gameplay"
+        ],
+        "narrative_description": "A king is in danger. The player tries to save him by playing a match-3 game but fails, leading to the king's 'death'. The ad then invites the viewer to try and succeed where the ad failed.",
+        "player_motivation_tags": [
+          "Challenge",
+          "Mastery",
+          "Escapism"
+        ],
+        "ad_psychological_tactics": [
+          "The 'Idiot' Player",
+          "Bait and Switch"
+        ],
+        "player_motivation_explained": "The ad appeals to the player's desire for challenge and mastery by showing a failed attempt, prompting the thought 'I can do that better'. It also offers escapism through puzzle-solving.",
+        "persuasion_tactics_rationale": "Showing a failure is highly effective because it triggers a cognitive itch; viewers want to correct the mistake they just witnessed.",
+        "positioning_strategy_rationale": "Positioning the game as a series of varied, high-stakes puzzles makes it look exciting and diverse, appealing to a broader audience.",
+        "ad_psychological_tactics_rationale": "The 'idiot player' tactic frustrates the viewer, increasing their likelihood of downloading the game just to prove they are smarter and can solve the puzzle correctly."
+      },
+      "visuals": {
+        "primary_color": "Blue (#0000FF), Red (#FF0000), Yellow (#FFFF00), Grey (#808080)",
+        "notable_objects": "Match-3 blocks (crowns), rocks, spikes, wooden barriers, hand cursor.",
+        "overall_aesthetic": "Cartoonish, colorful, 2D/2.5D mobile game art style.",
+        "visual_style_tags": [
+          "Bright",
+          "Animated",
+          "Gameplay Capture"
+        ],
+        "notable_characters": "King Robert (the mascot character, wearing purple and a crown).",
+        "visual_style_notes": "The camera is static, focusing entirely on the puzzle board. The pacing is dictated by the hand cursor's moves and the falling rocks. The transition to the end card is a simple cut.",
+        "notable_object_display": "The match-3 board takes up the bottom half, while the 'danger' scenario takes up the top half, clearly linking the gameplay to the character's fate."
+      },
+      "emotions": {
+        "tone_of_voice": "Urgent, then promotional.",
+        "emotional_tone_description": "Starts with tension and urgency, builds to frustration/disappointment at the failure, and ends with an inviting, promotional tone.",
+        "overarching_emotional_tone": [
+          "Tense",
+          "Frustrating",
+          "Inviting"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A green 'Play Now!' button appears at 00:24 and pulses slightly.",
+        "overlaying_text": "'ROYAL MATCH!' logo at the top, 'Play Now!' on the button.",
+        "branding_elements": [
+          "Royal Match Logo",
+          "King Robert Character"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay is shown from 00:00 to 00:23. The longest continuous segment is the entire 23 seconds.",
+        "core_gameplay_notes": "The gameplay shown is a match-3 mechanic where swapping adjacent tiles to create lines of 3 or more clears them. However, the ad implies that clearing specific tiles affects the physics-based puzzle above.",
+        "gameplay_moment_type": [
+          "Fail State",
+          "Puzzle Solving"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "In-Feed Video",
+          "Rewarded Video"
+        ],
+        "ad_structure_rationale": "The structure of Hook -> Gameplay Failure -> CTA is a proven formula for mobile game user acquisition, as it quickly grabs attention, creates a desire to intervene, and provides a clear next step.",
+        "ad_structure_description": "The ad follows a linear structure: it introduces a problem, shows a failed attempt to solve it through gameplay, and concludes with an end card prompting the user to download and try themselves.",
+        "ad_type": [
+          "Gameplay Demonstration",
+          "Fail Ad"
+        ],
+        "ad_type_description": "This is a classic 'Fail Ad' where simulated gameplay is intentionally played poorly to provoke a reaction from the viewer."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:23",
+          "starttime_offset": "00:00",
+          "chapter_description": "Gameplay Failure: A hand cursor attempts to solve a match-3 puzzle to save a trapped king from falling rocks, but makes the wrong moves, resulting in the king being crushed and a 'FAIL' message."
+        },
+        {
+          "endtime_offset": "00:29",
+          "starttime_offset": "00:24",
+          "chapter_description": "End Card: A grid showcasing various other mini-game scenarios is displayed along with the game logo and a 'Play Now!' call to action button."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "toon-blast-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Showcase gameplay",
+          "Create a sense of urgency",
+          "Use of a character in distress"
+        ],
+        "hook_description": "The ad begins with a character holding a shield to block a massive influx of silver balls. A hand cursor starts rapidly tapping on colored blocks below to clear a path, creating immediate tension and a clear objective.",
+        "hook_emotion_tags": [
+          "Anxiety",
+          "Urgency",
+          "Curiosity"
+        ],
+        "hook_endtime_offset": "00:05",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Loss Aversion",
+          "Zeigarnik Effect"
+        ]
+      },
+      "audio": {
+        "music_mood": "Tense and fast-paced",
+        "music_impact": "The music heightens the sense of urgency and panic, aligning perfectly with the character's distress and the rapid gameplay.",
+        "audio_style_tags": [
+          "Sound Effects Heavy",
+          "Fast Tempo",
+          "Dramatic"
+        ],
+        "audio_style_notes": "The audio relies heavily on sound effects like the clinking of the silver balls, the popping of the blocks, and the character's panicked vocalizations. The background music is a fast, rhythmic track that builds tension.",
+        "background_music_genre": "Action/Suspense"
+      },
+      "content": {
+        "concept_tags": [
+          "Puzzle Solving",
+          "Rescue Mission",
+          "Time Pressure"
+        ],
+        "scene_breakdown": "The ad consists of two main gameplay attempts. The first attempt shows the player trying to clear blocks to save the character from the silver balls but failing. The second attempt features a similar scenario with a different block layout, again ending in failure. Finally, an end card displays the game's logo and multiple mini-game options.",
+        "cultural_reference": "The 'save the character' trope is common in mobile game advertising, often featuring exaggerated scenarios of impending doom.",
+        "persuasion_tactics": [
+          "Demonstration",
+          "Challenge the Viewer",
+          "Scarcity (Time)"
+        ],
+        "concept_description": "The central concept is a high-stakes puzzle where the player must quickly clear blocks to prevent a character from being crushed by an overwhelming number of silver balls.",
+        "positioning_strategy": [
+          "Action-Packed Puzzle",
+          "Brain Teaser",
+          "High Stakes"
+        ],
+        "narrative_description": "The narrative follows a character in imminent danger, relying on the player's quick thinking and reflexes to survive. The repeated failures create a narrative of a difficult challenge that the viewer might feel they can overcome.",
+        "player_motivation_tags": [
+          "Challenge",
+          "Achievement",
+          "Escapism"
+        ],
+        "ad_psychological_tactics": [
+          "Frustration",
+          "The 'I can do better' effect",
+          "Urgency"
+        ],
+        "player_motivation_explained": "The ad appeals to the player's desire for a challenge by showing a difficult scenario that ends in failure, prompting the viewer to think they could succeed where the ad failed.",
+        "persuasion_tactics_rationale": "Demonstrating the gameplay directly shows the mechanics, while the repeated failures challenge the viewer's competence, encouraging them to download the game to prove they can win.",
+        "positioning_strategy_rationale": "Positioning the game as a high-stakes puzzle differentiates it from relaxing match-3 games, appealing to players looking for excitement and quick thinking.",
+        "ad_psychological_tactics_rationale": "By showing a frustrating failure, the ad triggers the 'I can do better' effect, a powerful motivator for gamers who want to resolve the tension created by the unresolved puzzle."
+      },
+      "visuals": {
+        "primary_color": "Vibrant primary colors (Red #FF0000, Blue #0000FF, Yellow #FFFF00, Green #00FF00) against dark backgrounds.",
+        "notable_objects": "Silver balls, colored blocks with moon/drop symbols, a shield, spikes.",
+        "overall_aesthetic": "Cartoonish and colorful, with a stark contrast between the bright puzzle elements and the dark, dangerous environment.",
+        "visual_style_tags": [
+          "2D Animation",
+          "Bright Colors",
+          "High Contrast"
+        ],
+        "notable_characters": "A cartoon bear wearing blue overalls, exhibiting exaggerated expressions of panic and effort.",
+        "visual_style_notes": "The camera is static, focusing entirely on the puzzle grid and the character above. The pacing is frantic, matching the rapid tapping of the cursor and the falling balls.",
+        "notable_object_display": "The colored blocks are arranged in a grid, taking up the majority of the screen, while the silver balls pour in from the top left, creating a dynamic flow of movement."
+      },
+      "emotions": {
+        "tone_of_voice": "Frantic and urgent",
+        "emotional_tone_description": "The ad starts with immediate panic, maintains high tension throughout the gameplay attempts, and ends with a sense of frustration upon failure, followed by an invitation to try it oneself.",
+        "overarching_emotional_tone": [
+          "Tense",
+          "Frustrated",
+          "Determined"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "A 'PLAY!' button appears at the very end (00:56).",
+        "overlaying_text": "A large 'FAIL' stamp appears after each unsuccessful attempt (00:28, 00:54).",
+        "branding_elements": [
+          "Toon Blast Logo"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay is shown for approximately 54 seconds, with the longest continuous segment being the first attempt lasting 28 seconds.",
+        "core_gameplay_notes": "The core gameplay involves tapping groups of same-colored blocks to clear them from the grid, allowing objects (in this case, silver balls) to fall through the cleared space.",
+        "gameplay_moment_type": [
+          "Fail State",
+          "Frantic Tapping",
+          "Puzzle Solving"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Gameplay Video",
+          "Fail Ad"
+        ],
+        "ad_structure_rationale": "The structure of showing multiple failed attempts is highly effective at building frustration and a desire for closure, which drives downloads.",
+        "ad_structure_description": "The ad is structured as a series of two distinct gameplay attempts, both ending in failure, followed by an end card showcasing the game's variety and a call to action.",
+        "ad_type": [
+          "Misleading Gameplay (often used in mobile ads)",
+          "Problem/Solution (implied)"
+        ],
+        "ad_type_description": "This type of ad often features gameplay mechanics that differ from the core game (which is typically a standard match-3), using high-stakes scenarios to grab attention."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:28",
+          "starttime_offset": "00:00",
+          "chapter_description": "First gameplay attempt: The player frantically taps blocks to clear a path for the silver balls, but ultimately fails as the balls crush the character, resulting in a 'FAIL' stamp."
+        },
+        {
+          "endtime_offset": "00:55",
+          "starttime_offset": "00:29",
+          "chapter_description": "Second gameplay attempt: A new layout is presented. The player again tries to clear blocks quickly, but the balls overwhelm the character once more, leading to another 'FAIL' stamp."
+        },
+        {
+          "endtime_offset": "00:58",
+          "starttime_offset": "00:55",
+          "chapter_description": "End card: The Toon Blast logo is displayed along with a grid of six different mini-game scenarios and a 'PLAY!' button."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "whiteout-survival-1",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Urgency",
+          "Problem-Solution",
+          "Action-oriented"
+        ],
+        "hook_description": "A character on a snowmobile drives in a circle on a frozen lake to cut out a chunk of ice containing trapped people, dragging them to safety near a campfire.",
+        "hook_emotion_tags": [
+          "Urgency",
+          "Curiosity",
+          "Relief"
+        ],
+        "hook_endtime_offset": "00:05",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Empathy",
+          "Zeigarnik Effect"
+        ]
+      },
+      "audio": {
+        "music_mood": "Upbeat, adventurous, and slightly urgent.",
+        "music_impact": "Drives the pacing of the ad, making the rescue and building actions feel exciting and rewarding.",
+        "audio_style_tags": [
+          "Sound Effects",
+          "Upbeat Music",
+          "Action-oriented"
+        ],
+        "audio_style_notes": "Features engine noises from the snowmobile and drill, ice cracking sounds, building construction sounds, combat gunfire, and UI click sounds. The music is continuous and energetic.",
+        "background_music_genre": "Casual/Arcade Game BGM"
+      },
+      "content": {
+        "concept_tags": [
+          "Rescue",
+          "Base Building",
+          "Survival",
+          "Resource Management"
+        ],
+        "scene_breakdown": "1. Rescuing people with a snowmobile. 2. Upgrading the base campfire. 3. Expanding the base and defending against attackers. 4. Rescuing more people with a sled. 5. Upgrading to drill machines for massive rescues. 6. End card.",
+        "cultural_reference": "General winter survival and base-building tropes.",
+        "persuasion_tactics": [
+          "Demonstration",
+          "Progression",
+          "Reward"
+        ],
+        "concept_description": "The ad showcases a core loop of rescuing frozen survivors, bringing them to a heat source, and using them to expand and defend a winter settlement.",
+        "positioning_strategy": [
+          "Gameplay Demonstration",
+          "Problem-Solving"
+        ],
+        "narrative_description": "The narrative follows a progression from a single survivor rescuing a few people to a thriving, defended settlement, and then scales up the rescue methods from a sled to advanced drill machines.",
+        "player_motivation_tags": [
+          "Progression",
+          "Achievement",
+          "Power",
+          "Nurturing"
+        ],
+        "ad_psychological_tactics": [
+          "Endowment Effect",
+          "Escapism",
+          "Instant Gratification"
+        ],
+        "player_motivation_explained": "Players are motivated by the clear visual progression of the base, the satisfaction of rescuing people, and the increasing power of the rescue vehicles.",
+        "persuasion_tactics_rationale": "Demonstrating the gameplay loop clearly shows the player what to expect. The rapid progression and rewards make the game look satisfying.",
+        "positioning_strategy_rationale": "Positions the game as an engaging mix of puzzle-like rescue mechanics and satisfying base-building/survival.",
+        "ad_psychological_tactics_rationale": "Instant gratification is provided through quick building and upgrading. The constant action keeps the viewer engaged."
+      },
+      "visuals": {
+        "primary_color": "Ice Blue (#A5F2F3), White (#FFFFFF), Fire Orange (#FFA500)",
+        "notable_objects": "Snowmobile, campfire, large furnace, ice blocks, buildings, sled, purple drill machines, coal piles.",
+        "overall_aesthetic": "Stylized 3D, cartoonish, bright and colorful despite the winter setting.",
+        "visual_style_tags": [
+          "Stylized 3D",
+          "Top-down perspective",
+          "Colorful"
+        ],
+        "notable_characters": "Main survivor character, frozen people, blue settlement workers, red enemy attackers.",
+        "visual_style_notes": "The camera follows the action smoothly from a top-down isometric perspective. Pacing is fast, with quick transitions between different stages of progression.",
+        "notable_object_display": "Objects are clearly visible against the white/blue snow background. UI elements like upgrade buttons and resource icons pop up clearly."
+      },
+      "emotions": {
+        "tone_of_voice": "Exciting, urgent, rewarding.",
+        "emotional_tone_description": "Starts with a sense of urgency to rescue people, transitions to satisfaction as the base grows, introduces brief tension during the attack, and ends with a feeling of power and achievement with the massive upgrades.",
+        "overarching_emotional_tone": [
+          "Excitement",
+          "Satisfaction",
+          "Tension"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "App Store and Google Play badges appear at 01:21.",
+        "overlaying_text": "'Help!' appears at 00:00, 00:40, and 01:05. 'NEEDS UPGRADE' appears at 01:13. 'WHITEOUT SURVIVAL' and 'PLAY FREE NOW' appear at 01:21.",
+        "branding_elements": [
+          "Game Logo",
+          "App Store Badge",
+          "Google Play Badge"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "01:21 total gameplay shown. Longest continuous segment is 39 seconds.",
+        "core_gameplay_notes": "Drawing lines/paths to cut ice and rescue people, clicking UI buttons to upgrade buildings, automatic combat, resource collection.",
+        "gameplay_moment_type": [
+          "Core Loop",
+          "Progression",
+          "Combat"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Gameplay Video"
+        ],
+        "ad_structure_rationale": "The structure effectively hooks the viewer with a simple problem, shows the immediate reward, introduces a challenge, and then escalates the scale to show late-game potential.",
+        "ad_structure_description": "Hook -> Core Loop Demonstration -> Escalation/Combat -> Scene Reset with New Mechanics -> Massive Escalation -> End Card.",
+        "ad_type": [
+          "Exaggerated Gameplay"
+        ],
+        "ad_type_description": "The ad likely exaggerates the actual gameplay mechanics to make it look more dynamic and puzzle-like for the advertisement."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:19",
+          "starttime_offset": "00:00",
+          "chapter_description": "A character uses a snowmobile to rescue frozen people and brings them to a campfire, which is then upgraded."
+        },
+        {
+          "endtime_offset": "00:39",
+          "starttime_offset": "00:19",
+          "chapter_description": "The settlement expands with more buildings. Red enemies attack but are defeated by the blue workers, turning into resources."
+        },
+        {
+          "endtime_offset": "01:05",
+          "starttime_offset": "00:39",
+          "chapter_description": "A new scene shows a character using a sled to pull a large chunk of ice with people to a furnace, further expanding the base."
+        },
+        {
+          "endtime_offset": "01:21",
+          "starttime_offset": "01:05",
+          "chapter_description": "The rescue vehicle is upgraded to multiple purple drill machines that pull a massive chunk of ice containing a building and people."
+        },
+        {
+          "endtime_offset": "01:26",
+          "starttime_offset": "01:21",
+          "chapter_description": "The end card displays the game logo, a call to action, and app store badges over a 3D background."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "whiteout-survival-2",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Satisfying visuals",
+          "Resource generation",
+          "Exaggerated scale"
+        ],
+        "hook_description": "A giant log is continuously sliced by a circular saw machine, creating a satisfying, growing pile of wood logs on the snowy ground.",
+        "hook_emotion_tags": [
+          "Satisfied",
+          "Curious"
+        ],
+        "hook_endtime_offset": "00:04",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "ASMR/Oddly satisfying",
+          "Instant gratification"
+        ]
+      },
+      "audio": {
+        "music_mood": "Upbeat, casual, rhythmic",
+        "music_impact": "Keeps the pace moving and creates a lighthearted, engaging atmosphere that contrasts with the harsh winter setting.",
+        "audio_style_tags": [
+          "Sound effects heavy",
+          "Upbeat background music"
+        ],
+        "audio_style_notes": "Features satisfying sound effects for wood cutting, collecting resources, building, cooking, and collecting money (cash register sounds). The sound design emphasizes the reward loop.",
+        "background_music_genre": "Casual gaming instrumental"
+      },
+      "content": {
+        "concept_tags": [
+          "Resource management",
+          "Base building",
+          "Idle progression",
+          "Arcade idle"
+        ],
+        "scene_breakdown": "1. Wood cutting and collection. 2. Building a kitchen and cooking food. 3. Serving workers and collecting money. 4. Upgrading the kitchen and buying new resources. 5. Unlocking a new area.",
+        "cultural_reference": "None specific, general winter survival and camp management theme.",
+        "persuasion_tactics": [
+          "Demonstration of progression",
+          "Visualizing success",
+          "Clear cause and effect"
+        ],
+        "concept_description": "The ad demonstrates a core gameplay loop of gathering resources (wood), processing them (cooking food), serving customers (workers) to earn currency, and using that currency to upgrade and expand the base.",
+        "positioning_strategy": [
+          "Easy to play",
+          "Satisfying progression",
+          "Constant reward"
+        ],
+        "narrative_description": "A lone worker gathers wood to start a food stall in a snowy wasteland. As they serve more survivors, they earn money to upgrade their stall, buy better ingredients, and eventually expand their camp to include new attractions.",
+        "player_motivation_tags": [
+          "Progression",
+          "Resource Management",
+          "Completion",
+          "Power/Growth"
+        ],
+        "ad_psychological_tactics": [
+          "Zeigarnik effect",
+          "Reward loop",
+          "Visual escalation"
+        ],
+        "player_motivation_explained": "Appeals to players who enjoy seeing numbers go up, managing resources efficiently, and visually upgrading a base from nothing to a bustling camp.",
+        "persuasion_tactics_rationale": "Showing the rapid growth of the money stack and the immediate visual upgrades of the base provides a strong sense of reward and progression, enticing viewers to experience it themselves.",
+        "positioning_strategy_rationale": "Positions the game as a casual, satisfying idle/management game rather than a hardcore survival game, broadening its appeal to a wider audience.",
+        "ad_psychological_tactics_rationale": "The continuous loop of gather -> upgrade -> earn more creates a compelling cycle that viewers want to participate in, while the towering stack of money provides a strong visual dopamine hit."
+      },
+      "visuals": {
+        "primary_color": "White (#FFFFFF), Light Blue (#ADD8E6), Brown (#A52A2A), Green (#00FF00)",
+        "notable_objects": "Giant log, circular saw, wood piles, cooking station, giant fish, stacks of money, giant penguin.",
+        "overall_aesthetic": "Cartoonish, isometric 3D, bright and colorful despite the winter setting.",
+        "visual_style_tags": [
+          "Isometric",
+          "Stylized 3D",
+          "Bright",
+          "Exaggerated proportions"
+        ],
+        "notable_characters": "Main worker character (blue coat), Chef character, generic survivor characters in a line, giant penguin.",
+        "visual_style_notes": "Fixed isometric camera angle. Fast-paced animations for collecting and building. Exaggerated visual elements like the giant fish and towering money stacks emphasize the arcade nature of the ad.",
+        "notable_object_display": "Objects are clearly highlighted with UI elements (arrows, cost indicators, progress bars) to show interaction points and game mechanics."
+      },
+      "emotions": {
+        "tone_of_voice": "Playful, encouraging, rewarding",
+        "emotional_tone_description": "Starts with satisfying resource generation, moves into a busy but rewarding management phase, and ends with a sense of accomplishment and expansion.",
+        "overarching_emotional_tone": [
+          "Satisfied",
+          "Accomplished",
+          "Amused"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "App Store and Google Play badges appear at the end.",
+        "overlaying_text": "Game logo 'WHITEOUT SURVIVAL' and 'PLAY FREE NOW' appear at 00:51.",
+        "branding_elements": [
+          "Whiteout Survival Logo",
+          "App Store Badge",
+          "Google Play Badge"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay is shown for about 50 seconds. The longest continuous segment is the entire 00:00-00:50 sequence.",
+        "core_gameplay_notes": "Resource gathering, base building, upgrading stations, managing a queue of workers, collecting currency, unlocking new areas.",
+        "gameplay_moment_type": [
+          "Resource Gathering",
+          "Base Building",
+          "Idle Mechanics",
+          "Upgrading"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Gameplay Video"
+        ],
+        "ad_structure_rationale": "The structure effectively demonstrates the core gameplay loop from start to finish, showing the satisfying progression and expansion that players can expect, ending on a high note of unlocking something new.",
+        "ad_structure_description": "Hook (satisfying wood cutting) -> Core Loop (gather, build, earn) -> Escalation (upgrading, earning more) -> Expansion (unlocking new area) -> Outro (Logo and CTA).",
+        "ad_type": [
+          "Misleading Gameplay",
+          "Arcade Idle representation"
+        ],
+        "ad_type_description": "While it represents the game's themes (survival, base building), the specific mechanics shown (like the giant log saw or the exact arcade-idle restaurant style) are simplified and exaggerated for the ad format compared to the actual 4X strategy gameplay of Whiteout Survival."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:04",
+          "starttime_offset": "00:00",
+          "chapter_description": "A giant log is sliced into pieces, creating a satisfying pile of wood."
+        },
+        {
+          "endtime_offset": "00:22",
+          "starttime_offset": "00:04",
+          "chapter_description": "The player collects wood, builds a kitchen, and starts serving food to workers to earn money."
+        },
+        {
+          "endtime_offset": "00:37",
+          "starttime_offset": "00:22",
+          "chapter_description": "The player upgrades the kitchen, serves more workers, and collects a massive, towering stack of money."
+        },
+        {
+          "endtime_offset": "00:50",
+          "starttime_offset": "00:37",
+          "chapter_description": "The player buys a new giant fish for the kitchen and uses remaining funds to unlock a new area featuring a giant penguin."
+        },
+        {
+          "endtime_offset": "00:55",
+          "starttime_offset": "00:50",
+          "chapter_description": "The scene transitions to a snowy landscape with the game logo, a 'PLAY FREE NOW' call to action, and app store badges."
+        }
+      ]
+    }
+  },
+  {
+    "creative_group_id": "wildlife_tennis_clash",
+    "label": {
+      "hook": {
+        "hook_ad_tactics": [
+          "Showcase gameplay action immediately",
+          "Use dynamic camera angles"
+        ],
+        "hook_description": "The ad opens with a cinematic, top-down view of a tennis match in a large stadium, quickly transitioning to a broadcast angle to establish the competitive sports setting.",
+        "hook_emotion_tags": [
+          "Excitement",
+          "Anticipation"
+        ],
+        "hook_endtime_offset": "00:07",
+        "hook_starttime_offset": "00:00",
+        "hook_psychological_tactics": [
+          "Visual spectacle",
+          "Familiarity (sports broadcast style)"
+        ]
+      },
+      "audio": {
+        "music_mood": "Energetic and competitive",
+        "music_impact": "The audio immerses the viewer in the stadium atmosphere, heightening the tension during the rally and emphasizing the disappointment of the fail.",
+        "audio_style_tags": [
+          "Realistic sound effects",
+          "Crowd ambiance",
+          "Upbeat electronic (end card)"
+        ],
+        "audio_style_notes": "Features realistic sounds of the racket hitting the ball, player grunts, and dynamic crowd reactions that swell during the rally and groan at the missed shot. Upbeat music kicks in for the end card.",
+        "background_music_genre": "Sports/Action Ambiance, Electronic"
+      },
+      "content": {
+        "concept_tags": [
+          "Gameplay Showcase",
+          "Fail State",
+          "Celebrity Endorsement"
+        ],
+        "scene_breakdown": "Cinematic stadium intro -> Intense gameplay rally from a third-person perspective -> Player misses the ball resulting in a 'FAIL' -> End card revealing real-life tennis player Tommy Paul as a playable character.",
+        "cultural_reference": "Features real-world professional tennis player Tommy Paul.",
+        "persuasion_tactics": [
+          "Challenge the viewer (Fail ad tactic)",
+          "Authority/Social Proof (Real athlete)"
+        ],
+        "concept_description": "The ad draws viewers in with an intense, realistic tennis rally that ends in a frustrating failure, prompting the viewer to think they could do better. It then reveals a real-world tennis star to add legitimacy and appeal.",
+        "positioning_strategy": [
+          "Competitive multiplayer sports game",
+          "Authentic tennis experience with real stars"
+        ],
+        "narrative_description": "You are engaged in a high-stakes tennis match, battling back and forth. Despite your efforts, you miss a crucial shot and fail. The ad then offers you the chance to step up and play as a real tennis legend.",
+        "player_motivation_tags": [
+          "Competition",
+          "Mastery",
+          "Achievement"
+        ],
+        "ad_psychological_tactics": [
+          "Zeigarnik Effect (unfinished/failed task creates a desire to complete it)",
+          "Halo Effect (associating the game with a successful real-world athlete)"
+        ],
+        "player_motivation_explained": "The fail state targets the motivation for mastery and competition by challenging the viewer's ego. The inclusion of a real athlete appeals to the desire for achievement and playing at a high level.",
+        "persuasion_tactics_rationale": "Showing a failure is a proven tactic to drive downloads as viewers want to prove they can succeed where the ad failed. The celebrity endorsement builds trust and attracts fans of the sport.",
+        "positioning_strategy_rationale": "By showing realistic gameplay and featuring a known athlete, the game positions itself as the premier, authentic tennis experience on mobile.",
+        "ad_psychological_tactics_rationale": "The frustration of the 'FAIL' creates a psychological itch that the viewer wants to scratch by downloading and winning. The real athlete adds a layer of aspiration."
+      },
+      "visuals": {
+        "primary_color": "Blue (#4A90E2) and Green (#7ED321)",
+        "notable_objects": "Tennis rackets, tennis ball, tennis court, stadium seating, virtual joystick UI.",
+        "overall_aesthetic": "Vibrant, stylized 3D realism.",
+        "visual_style_tags": [
+          "3D Graphics",
+          "Sports Simulation",
+          "Bright and Colorful"
+        ],
+        "notable_characters": "Two 3D animated tennis players, with one specifically modeled after Tommy Paul.",
+        "visual_style_notes": "Smooth camera tracking follows the ball and player movement during gameplay. The transition to the end card is sharp, moving from realistic stadium colors to a stylized, vibrant purple gradient.",
+        "notable_object_display": "The tennis ball is highlighted to ensure visibility. The UI elements (joystick) are semi-transparent to not obscure the action but clearly indicate mobile controls."
+      },
+      "emotions": {
+        "tone_of_voice": "Intense, competitive, and ultimately promotional.",
+        "emotional_tone_description": "The ad builds tension and excitement during the long rally, drops into sudden disappointment with the 'FAIL', and quickly pivots to an exciting, hype-driven reveal of the new character.",
+        "overarching_emotional_tone": [
+          "Competitive",
+          "Tense",
+          "Exciting"
+        ]
+      },
+      "end_card": {
+        "cta_buttons": "'Download on the App Store' and 'Get it on Google Play' buttons appear at 00:27 and remain until the end.",
+        "overlaying_text": "Large 'FAIL' text appears at 00:26. The end card features 'Tennis Clash', 'Legends Champions', 'Tommy Paul', and 'New Legend Available' from 00:27 to 00:32.",
+        "branding_elements": [
+          "Tennis Clash Logo",
+          "Winners Alliance Logo",
+          "Tommy Paul Likeness and Name"
+        ]
+      },
+      "gameplay": {
+        "gameplay_duration": "Gameplay is shown for approximately 20 seconds, with the longest continuous segment being the rally from 00:07 to 00:26.",
+        "core_gameplay_notes": "The gameplay shows a third-person perspective where the player controls movement and shot direction/power to rally against an opponent, managing court positioning.",
+        "gameplay_moment_type": [
+          "Intense Rally",
+          "Fail State"
+        ]
+      },
+      "ad_format": {
+        "ad_format": [
+          "Gameplay Video",
+          "End Card"
+        ],
+        "ad_structure_rationale": "Starting with action grabs attention, showing a long rally demonstrates the core loop, ending in a fail creates a call to action, and the end card provides the necessary download links and feature highlights.",
+        "ad_structure_description": "Hook (Cinematic Intro) -> Core Loop (Gameplay Rally) -> Climax/Conflict (Fail) -> Resolution/CTA (End Card with Character Reveal).",
+        "ad_type": [
+          "Fail Ad",
+          "Feature Reveal"
+        ],
+        "ad_type_description": "An ad that utilizes a deliberate failure in gameplay to provoke viewer engagement, combined with an announcement of a new, real-world celebrity character."
+      },
+      "creative_url": "",
+      "chapterization": [
+        {
+          "endtime_offset": "00:07",
+          "starttime_offset": "00:00",
+          "chapter_description": "Cinematic introduction showing a top-down and broadcast view of a tennis match in a stadium."
+        },
+        {
+          "endtime_offset": "00:26",
+          "starttime_offset": "00:07",
+          "chapter_description": "Continuous gameplay footage from a third-person perspective showing a long, intense rally between two players."
+        },
+        {
+          "endtime_offset": "00:27",
+          "starttime_offset": "00:26",
+          "chapter_description": "The player misses the ball, and a large 'FAIL' graphic appears on screen."
+        },
+        {
+          "endtime_offset": "00:32",
+          "starttime_offset": "00:27",
+          "chapter_description": "End card revealing Tommy Paul as a new playable legend, along with game branding and app store download buttons."
+        }
+      ]
+    }
+  }
+]

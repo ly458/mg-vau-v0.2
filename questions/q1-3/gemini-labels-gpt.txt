@@ -1,0 +1,26 @@
+The video is a mobile game ad for **Toon Blast** built around a **fail-style puzzle rescue scenario**.
+
+### What happens, in order:
+
+- **At the start (0:00–0:05)**, a cartoon **bear in blue overalls** is in danger, holding up a **shield** while a huge stream of **silver balls** pours down toward him.  
+- Beneath him is a grid of **brightly colored blocks**. A **hand cursor** rapidly taps matching block groups to remove them and try to create a path for the balls.
+- The idea is to clear blocks fast enough so the falling balls move through the board instead of crushing the character.
+
+### First attempt
+- The player keeps tapping blocks frantically while the balls continue flooding in.
+- The situation stays tense and chaotic, with the bear visibly panicked.
+- The attempt ends in failure: the bear gets overwhelmed/crushed by the silver balls.
+- A large **“FAIL”** stamp appears around **0:28**.
+
+### Second attempt
+- A **new puzzle layout** appears.
+- Again, the hand cursor taps groups of colored blocks as the silver balls pour down.
+- Despite the effort, this attempt also fails.
+- Another **“FAIL”** stamp appears around **0:54**.
+
+### End card
+- After the second failure, the ad cuts to a branded **Toon Blast** end card.
+- It shows the **Toon Blast logo**, a set of **mini-game/puzzle thumbnails**, and a **“PLAY!”** button at the end.
+
+### Overall feel
+The whole ad is **fast, frantic, and stressful**, using repeated failure to make the viewer think: **“I can do better than that.”**

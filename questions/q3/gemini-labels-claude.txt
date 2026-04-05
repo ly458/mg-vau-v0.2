@@ -1,0 +1,19 @@
+# Gameplay Duration Across Ads
+
+| Ad Creative | Gameplay Duration | Details |
+|---|---|---|
+| **Happy Color** | ~27 seconds | 00:00 – 00:27 (nearly the entire ad) |
+| **Match Factory** | ~45 seconds | 00:03–00:27 (24s) + 00:32–00:53 (21s), across two segments |
+| **Royal Match** | ~23 seconds | 00:00 – 00:23 (one continuous segment) |
+
+## Summary
+
+- **Total combined gameplay shown:** ~95 seconds across all three ads
+- **Longest single continuous gameplay segment:** 24 seconds (Match Factory, first segment)
+- **Most gameplay-heavy ad:** **Match Factory** at ~45 seconds of gameplay
+- **Highest gameplay-to-ad ratio:** **Happy Color**, which shows gameplay for nearly its entire 30-second runtime (~90% of the ad)
+
+All three ads lead with gameplay immediately or within the first few seconds, reflecting a common mobile UA strategy of **showing the core loop as early as possible** to capture attention. However, the purpose differs:
+
+- **Happy Color** uses gameplay to showcase a **relaxing, satisfying experience**
+- **Match Factory** and **Royal Match** both use gameplay in a **"fail ad" format**, deliberately showing poor play to provoke the viewer's desire to do better

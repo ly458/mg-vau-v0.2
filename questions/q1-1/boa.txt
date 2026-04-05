@@ -1,0 +1,62 @@
+# Detailed Description of the Gardenscapes Video Ad
+
+## Opening Scene (0:00–0:10): A Family Freezing in the Snow
+
+The ad opens with a dramatic extreme close-up of an animated young girl's face. She is lying in the snow, clearly very sick — her lips are severely chapped and blistered, her skin is pink from prolonged cold exposure, and her eyes are closed. Snow clings to her body and hair; she is barely covered. A hand enters the frame and squeezes yellow ointment from a purple tube onto her cracked lips.
+
+The camera then slowly zooms out, revealing the full tragic scene: a desolate, snowy city setting. A mother in a tattered green dress kneels in the snow with a heartbroken expression, trying to warm a single tomato over a tiny fire. The sick girl lies on a piece of cardboard under a thin blanket, and nearby, a baby cries from inside a shopping cart.
+
+Then the wind picks up. The blanket is blown off the girl, causing the mother to cry out and rush over to cover her. But while tending to the girl, the shopping cart starts rolling away in the wind, forcing the mother to turn back and grab it to save the baby. As she catches the cart, nearby ruins of a structure collapse — the debris doesn't hit the family directly, but it knocks the cart off-screen, dumps the baby onto the snowy ground, and extinguishes the fire. The mother quickly scoops up the baby and rushes back to hold both children close, trying to provide what little warmth she can. All three characters wear expressions of deep sadness. Slow, melancholic orchestral music plays alongside the sounds of crying and whimpering.
+
+## The Choice Interface (0:11–0:16): Choosing Shelter
+
+The mother bursts into tears while holding her children. Two icons pop up beside her: an orange puffer jacket on the left and a house icon on the right. An animated hand appears and taps the house icon, triggering a transition.
+
+The scene shifts to a choice-based interface. The mother and children stand in the center of the screen, with an empty glass jar with a gold rim appearing next to them. In the background, two options are presented: on the left, a large, warm, luxurious mansion costing 1,000 coins; on the right, a small, dilapidated shack costing 230 coins. The mother cries out **"HELP!"** (displayed as on-screen text). The animated hand hovers as if about to tap the shack, but instead taps on the mansion.
+
+## Pin-Pull Puzzle (0:17–0:21): Earning Coins
+
+The scene transitions to a pin-pull puzzle mini-game. The mother and daughter are positioned in the bottom-left corner, holding the empty jar and watching anxiously. A funnel-like mechanism with pins and gold coins is displayed. The animated hand pulls pins to release coins, which funnel down into the jar. However, only a small number of coins are collected — the counter reaches 270 coins in a pill-shaped icon.
+
+## Back to the Choice Screen (0:22–0:25): Settling for the Shack
+
+The scene returns to the choice screen. The hand taps on the mansion again, but this time the mansion and its 1,000-coin price tag flash red with an alert/blaring sound — indicating insufficient funds. The hand then moves to the shack, which highlights in green along with its 230-coin price. The hand moves away, and coins visibly flow from the jar to the shack. The 230-coin counter counts down to zero, the lock on the shack breaks loose, and the coin icon is replaced by a glowing green checkmark — the shack is purchased.
+
+## Inside the Shack (0:26–0:28): A Dire Situation
+
+The family is now shown inside the shack. It's dark, decrepit, and dangerous. A storm rages outside a broken window, and a faulty ceiling fan sparks overhead. The mother sits on a broken bed holding the crying baby, while the daughter stands nearby looking sad.
+
+## Second Pin-Pull Puzzle (0:29–0:37): Earning More Coins
+
+The scene transitions to a second, more complex pin-pull puzzle. The girl holds up the empty jar next to an A-shaped board containing four stoppers, a rock in the middle, and coins piled at the top. The pill-shaped counter shows 0 coins.
+
+The animated hand removes the stoppers one at a time:
+- **First stopper:** The rock slides to a corner; nothing happens to the coins.
+- **Second stopper:** Half the coins drop, but they're blocked by another stopper and end up flowing toward the side blocked by the rock.
+- **Third stopper:** Nothing happens.
+- **Fourth stopper:** The remaining accessible coins are released into the jar.
+
+The counter climbs from 0 to 55, with the background bar filling to about the middle in red. The girl's expression shifts from sad to a soft, hopeful smile.
+
+## Room Renovation Sequence (0:38–0:54): Fixing the Room — Successes and Failure
+
+### Fixing the Bed (0:38–0:41)
+Back in the broken room, the girl holds the jar (55 coins). The hand taps a 25-coin icon next to the broken bed. A golden glow effect shows coins transferring from the jar to pay for the repair. The icon fills green — the bed is fully paid for. The broken, gray bed transforms into a warm, comfortable bed. The entire room's vibe shifts — the floor changes color, objects look shinier and more vibrant. A heart-face emoji appears above the girl's head as she claps and exclaims a happy "Aha!" However, the mother and baby still have crying expressions. The counter now reads 30 coins.
+
+### Fixing the Fireplace (0:42–0:45)
+A freezing emoji appears above the girl's head and she shivers as wind blows through. The hand taps a 25-coin icon next to the broken fireplace. The same golden glow payment animation plays, the icon fills green, and the broken fireplace is replaced with a shiny, functional one. The room's overall color transforms from gray to a bright, warm, glowing yellow. The girl claps again with a heart emoji, though the mother and baby remain distressed. The counter drops to 5 coins.
+
+### Attempting to Fix the Window — Failure (0:46–0:54)
+Wind blows again, the girl shivers with a freezing emoji. The hand taps a 25-coin icon next to the broken window. The golden glow effect plays and coins transfer from the jar — but the counter drops to 0, and the 25-coin icon only partially fills, outlined in red — there aren't enough coins. The window is covered with a green cloth, but it's outlined in red, signaling an incomplete fix. The girl initially claps with a heart emoji.
+
+But then the wind intensifies. The green cloth is blown away from the window. A blinding white light flashes through the exposed opening, and the room reverts to its previous cold, gray tone. The ceiling fan crashes to the floor. A large red **"X"** appears over the entire failed scene. The girl is crying and shivering again. The baby's crying is heard once more. The rescue has failed.
+
+## End Card (0:55–0:58): Call to Action
+
+The video cuts to the end card. The **Gardenscapes** logo sits at the top of the screen. Below it is a level selection screen displaying six different gameplay scenarios (Levels 79–84) with the text **"Choose the next level."** An animated hand icon swipes across the screen, scrolling to show Levels 71–78, suggesting a wealth of content. At the bottom of the screen, a large, bright green, pulsating **"Play Now!"** button is prominently displayed. A male voiceover announces: *"Gardenscapes. Play now."*
+
+---
+
+## Summary of the Ad's Strategy
+
+The entire ad is structured as an emotional rollercoaster designed to make the viewer feel personally responsible for the family's fate. It opens with gut-wrenching imagery of a freezing, homeless family to hook attention through shock and pity. It then introduces simple puzzle mechanics as the "solution" to the family's suffering, creating a direct link between gameplay and emotional rescue. By deliberately showing the player failing at the end — the window can't be properly fixed, the room reverts to its broken state — the ad uses **loss aversion** and the **fail/win loop** to leave the viewer with an unresolved emotional tension, implicitly inviting them to download the game and "do it right" themselves.

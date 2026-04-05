@@ -1,0 +1,11 @@
+Based on the provided labels, here is a detailed, chronological description of exactly what happens in the video ad:
+
+**00:00 - 00:23: The Gameplay and Fail State**
+*   **The Setup:** The video immediately opens with a bright, cartoonish 2D/2.5D split-screen scenario. The top half of the screen shows the game's mascot, King Robert (dressed in purple with a crown), trapped in a perilous situation involving wooden barriers, spikes, and falling rocks. The bottom half of the screen displays a match-3 puzzle board filled with blocks, including crowns. 
+*   **The Action:** Tense, fast-paced music plays along with the rumbling sounds of rocks piling up, creating immediate urgency. A hand cursor appears and begins interacting with the match-3 board, making swapping moves that trigger satisfying popping sound effects. 
+*   **The Failure:** The ad utilizes an "idiot player" tactic, where the hand cursor makes seemingly obvious, incorrect moves. Because the player fails to clear the right tiles to solve the physics puzzle above, the rocks ultimately crush King Robert. A dramatic fail sound effect plays, and a large "FAIL" message appears on the screen, concluding the gameplay portion. 
+
+**00:24 - 00:29: The End Card**
+*   **The Transition:** Following the failure, the video cuts to a promotional end card.
+*   **The Visuals & Audio:** The screen displays a grid showcasing a variety of other high-stakes mini-game scenarios featuring the King Robert character. An enthusiastic voiceover plays over the visuals. 
+*   **The Call to Action:** The "ROYAL MATCH!" logo sits at the top of the screen, and a green "Play Now!" button appears and pulses slightly, prompting the viewer to download the game and try to succeed where the ad failed.

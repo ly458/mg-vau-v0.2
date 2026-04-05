@@ -1,0 +1,42 @@
+# Best-Performing Gameplay Moment Types in Strategy Game Hooks
+
+Based on the analysis of these strategy game ad creatives, **failure/problem-oriented gameplay moments** emerge as the strongest hook mechanic, but the data reveals a nuanced picture across three distinct approaches:
+
+## 1. **Failure Moments** (Rise of Kingdoms)
+- The hook opens with an immediate, dramatic **gameplay failure** — a settlement destroyed, population dropping to zero, and a bold "FAILED" screen
+- This leverages the **Zeigarnik Effect** (the brain's need to see unresolved situations completed) and **Shock Value**
+- Emotional triggers: **Amusement + Frustration** — a potent combination that compels viewers to keep watching for resolution
+- Hook duration: Just **2 seconds** — extremely efficient at capturing attention
+
+## 2. **Urgency/Rescue Moments** (Whiteout Survival 1)
+- Opens with an **action-oriented problem** — people trapped in ice, a snowmobile racing to save them
+- Leverages **Empathy** and **Urgency** to create immediate emotional investment
+- The hook poses an implicit question: *"Will they be saved?"*
+- Hook duration: **5 seconds**
+
+## 3. **Satisfying/Oddly-Satisfying Moments** (Whiteout Survival 2)
+- Opens with a purely **visual, ASMR-style** resource generation moment (log being sliced)
+- Relies on **instant gratification** and sensory satisfaction rather than narrative tension
+- Hook duration: **4 seconds**
+
+---
+
+## Key Takeaway
+
+**Failure and problem-state moments outperform other hook types for Strategy games** for several reasons:
+
+| Factor | Failure Hook | Urgency/Rescue Hook | Satisfying Hook |
+|--------|-------------|---------------------|-----------------|
+| **Attention Speed** | Instant (2s) | Fast (5s) | Moderate (4s) |
+| **Emotional Intensity** | High | High | Medium |
+| **Curiosity Generation** | Very High | High | Moderate |
+| **Zeigarnik Effect** | ✅ Strong | ✅ Strong | ❌ Weak |
+| **Genre Alignment** | Strategic thinking | Problem-solving | Resource management |
+
+The **failure moment** is the most efficient because it:
+- **Creates an information gap** — viewers want to know *how* to succeed where the ad showed failure
+- **Triggers loss aversion** — seeing a settlement destroyed activates the desire to prevent that outcome
+- **Subverts expectations** — in a genre known for empire-building and conquest, showing defeat first is inherently surprising
+- **Enables bait-and-switch transitions** — the failure naturally sets up a pivot to feature announcements or "correct" gameplay
+
+> **Recommendation:** Strategy game hooks should lead with a **visible, dramatic failure state** — ideally under 3 seconds — that implicitly challenges the viewer's competence and triggers their desire to solve the problem. This outperforms both pure action/urgency hooks and satisfying/idle visual hooks in generating the curiosity needed to retain viewers past the first few seconds.

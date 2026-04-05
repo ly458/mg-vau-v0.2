@@ -1,0 +1,9 @@
+Here’s the gameplay display duration for each ad:
+
+- **happy-color-1:** gameplay is shown for **00:00–00:27** → **27 seconds**
+- **match-factory-1:** gameplay is shown for **00:03–00:27** and **00:32–00:53** → **45 seconds total**
+- **royal-match-1:** gameplay is shown for **00:00–00:23** → **23 seconds**
+
+### Summary
+- **Longest gameplay shown:** **match-factory-1** with **45 seconds**
+- **Shortest gameplay shown:** **royal-match-1** with **23 seconds**

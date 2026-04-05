@@ -1,0 +1,29 @@
+# Gardenscapes Ad Creative — Full Description
+
+## Opening Hook (0:00–0:04)
+The ad opens with a jarring, tight close-up of a woman's face. Her lips are covered in severe frostbite or sores, and someone is applying ointment to them. The camera then zooms out to reveal the full scene: a red-haired woman in a green dress and a baby wrapped in pink are huddled together, freezing in the snow beside a ruined wall. The baby is crying, wind is howling, and the entire moment is designed to provoke disgust, pity, and shock — immediately grabbing the viewer's attention through a combination of gross-out visuals and emotional distress.
+
+## Choosing Shelter (0:04–0:12)
+The viewer is now positioned as the "player." A choice appears on screen: a jacket or a house. The player selects the house, implying they will take the freezing mother and baby to shelter. This introduces a simple interactive decision that frames the ad as a rescue/survival scenario.
+
+## First Pin-Pulling Puzzle (0:12–0:25)
+The scene transitions to a pin-pulling mini-game. The player must pull pins in the correct order to guide gold coins downward into a collection bowl while avoiding obstacles. Coins clink satisfyingly as they're collected. Once enough coins are gathered, they are used to "unlock" a mansion — establishing the resource-earning loop. The audio shifts from melancholic urgency to a more playful, satisfying tone during this segment.
+
+## Second Pin-Pulling Puzzle Inside the Mansion (0:25–0:38)
+The mother and baby arrive at the mansion, but it's in ruins — broken furniture, crumbling walls. Another pin-pulling puzzle appears, and the player solves it to collect more coins. The pacing remains engaging, with smooth transitions between the narrative context and the puzzle overlay.
+
+## Fixing the Room — Then Failing (0:38–0:55)
+This is the longest gameplay segment. The player begins spending their hard-earned coins to repair the ruined room. They fix the window (blocking the cold), then light the fireplace (providing warmth) — each upgrade has a coin cost displayed next to it. Things seem to be going well. But then the player makes a disastrously wrong choice trying to fix the ceiling fan. The room falls apart or something goes catastrophically wrong, accompanied by a loud, dramatic buzzer sound. The screen flashes a failure/game-over state. The mother and baby are left in a worse situation, and the viewer is left feeling frustrated and incomplete — the classic "I could have done better" reaction.
+
+## End Card (0:55–0:59)
+The Gardenscapes logo appears along with a grid of level thumbnails (Level 79, Level 80, etc.) and the text "Choose the next level." A prominent green **"Play Now!"** button sits at the bottom of the screen, urging the viewer to download the game.
+
+---
+
+## Key Takeaways
+
+- **Emotional manipulation arc**: Disgust/pity → hope/satisfaction → shock/frustration. The unresolved failure at the end exploits the **Zeigarnik effect** — the viewer feels compelled to download the game to "finish" what was left incomplete.
+- **Misleading content**: The ad showcases pin-pulling puzzles and save-the-character mechanics, but Gardenscapes is actually a **match-3 puzzle game** — none of what's shown reflects the real gameplay.
+- **Visual style**: 3D cartoon animation with exaggerated character expressions, cool blue/white tones for the snow scenes contrasted with warm gold for the coins.
+- **Audio design**: Layered with crying baby sounds, howling wind, satisfying coin sound effects, a playful puzzle soundtrack, and a jarring failure buzzer — each carefully calibrated to the emotional beat of the moment.
+- **Target psychology**: Appeals to altruism (save the helpless), the savior complex, and the viewer's confidence that they're smarter than the "player" shown failing in the ad.

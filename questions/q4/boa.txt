@@ -1,0 +1,38 @@
+# Common Emotions Targeted Across the Three Ads
+
+After analyzing the emotional strategies of all three creatives, several common emotional threads emerge:
+
+## 1. **Satisfaction / Accomplishment**
+All three ads tap into the viewer's desire for completion and achievement. *Happy Color* does this through the calming, progressive filling of color. *Match Factory* and *Royal Match* do it inversely — by showing **failure**, they create an unresolved need for accomplishment that motivates the viewer to download and "get it right."
+
+## 2. **Urgency**
+While expressed differently, all three ads create a sense of temporal pressure:
+- **Happy Color** uses a subtler version — the steady, methodical progression implies momentum and keeps the viewer engaged.
+- **Match Factory** and **Royal Match** use explicit urgency through characters in imminent danger, depleting strength meters, and tense music.
+
+## 3. **Curiosity**
+Each ad provokes the viewer to wonder "what happens next?" or "can I do this?":
+- *Happy Color* invites curiosity about what the finished artwork will look like.
+- *Match Factory* and *Royal Match* provoke curiosity about the correct solution after showing failure.
+
+## 4. **Frustration (Intentional)**
+All three ads strategically use frustration as a motivator:
+- *Happy Color* creates mild frustration by cutting away before a drawing is fully completed, leaving the viewer wanting more.
+- *Match Factory* and *Royal Match* explicitly show failed attempts, generating frustration that the viewer wants to resolve personally.
+
+## 5. **Tension**
+A through-line across all ads is the creation of tension between an incomplete/unresolved state and a desired outcome:
+- In *Happy Color*, it's the tension between the black-and-white drawing and the colorful finished piece.
+- In *Match Factory* and *Royal Match*, it's the tension between the character's peril and their potential rescue.
+
+## Summary Table
+
+| Emotion | Happy Color | Match Factory | Royal Match |
+|---|---|---|---|
+| Satisfaction/Accomplishment | ✅ (direct) | ✅ (denied) | ✅ (denied) |
+| Urgency | ✅ (subtle) | ✅ (explicit) | ✅ (explicit) |
+| Curiosity | ✅ | ✅ | ✅ |
+| Frustration | ✅ (mild) | ✅ (strong) | ✅ (strong) |
+| Tension | ✅ (creative) | ✅ (narrative) | ✅ (narrative) |
+
+The key insight is that while *Happy Color* approaches these emotions through a **positive, calming lens** (relaxation → satisfaction), *Match Factory* and *Royal Match* approach them through a **negative, high-stakes lens** (panic → frustration → unresolved challenge). Both strategies ultimately serve the same purpose: creating an emotional gap that only downloading and playing the game can close.

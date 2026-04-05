@@ -1,0 +1,27 @@
+# Royal Match Ad – Detailed Description
+
+## Opening Gameplay Scene (00:00–00:21)
+
+The ad opens immediately on a vertically split screen. The top portion shows **King Robert**, a 3D cartoon character wearing a purple and gold royal robe, trapped inside a brick dungeon chamber. He is desperately bracing himself against a metal door, trying to hold back a massive pile of grey rocks that are cascading in from the left side. The rocks are being pushed downward by a brown block from a level above. To the king's right, a row of sharp, deadly silver spikes awaits — if he gets pushed far enough, he'll be impaled.
+
+The bottom two-thirds of the screen display a **match-3 puzzle grid** filled with brightly colored glossy blocks — red squares, blue shields, and yellow crowns. A large animated hand icon taps clusters of two or more adjacent same-colored blocks, causing them to pop and disappear with satisfying chiming sounds. Each time blocks are cleared, some rocks fall down into the grid area, theoretically relieving pressure on the king.
+
+However, the **pace of the puzzle-solving is too slow**. The rocks keep piling in faster than the player can clear them. There are noticeable pauses between moves, and the matching patterns — a row of 3 red squares here, a 2×2 cluster of yellow crowns there — aren't enough to keep up. The brown block keeps pushing rocks downward relentlessly.
+
+As a result, King Robert is **gradually forced closer and closer to the spikes**. His animations grow increasingly frantic — he grunts and strains with effort, his facial expression shifts from determination to visible panic. His feet slide across the floor as the weight of the rocks overwhelms him. When he's nearly touching the spikes, he lets out a terrified cry — **"Ahhhh!"** — in a low, scared pitch, eyes wide with fear.
+
+Throughout this entire sequence, **tense, dramatic orchestral music** plays, building urgency with its driving rhythm. The combination of the king's desperate sound effects and the cinematic score makes the simple act of tapping colored blocks feel like a life-or-death situation.
+
+## The Failure (00:22–00:23)
+
+The player makes one final move, but it's clearly **too little, too late**. The rocks push King Robert's back directly into the spikes. He lets out a pained groan — **"Uh ahh"** — as he makes contact. The screen immediately blurs, and a large circular red stamp slams into the center of the screen bearing the word **"FAIL"** in bold white 3D letters, accompanied by a heavy stamping sound effect. The music cuts abruptly, punctuating the moment of defeat.
+
+## End Card (00:24–00:29)
+
+The scene hard-cuts to the **end card**. At the top sits the **"Royal Match!"** game logo. Below it, a grid of **six small video thumbnails** displays other similar fail scenarios from the game — the king drowning, freezing, and facing other perilous traps — suggesting there are many more challenges to attempt. At the bottom of the screen is a large, bright **green "Play Now!" button**.
+
+A calm **male voiceover** speaks for the first and only time in the ad, saying: *"Royal Match. Play now."* This measured tone contrasts sharply with all the preceding chaos. An **animated hand icon** appears and taps the "Play Now!" button with an audible click, modeling the desired viewer action.
+
+## Overall Effect
+
+The ad works as a **"fail-to-win" challenge format** — by showing a player making suboptimal choices and ultimately failing to save the king, it implicitly asks the viewer: *"Could YOU do better?"* The combination of the king's exaggerated peril, the deliberately imperfect gameplay, the abrupt failure, and the gallery of unsolved challenges all work together to provoke curiosity and a desire to download the game and prove one can succeed where this player could not.

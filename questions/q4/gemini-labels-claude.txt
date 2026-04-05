@@ -1,0 +1,41 @@
+# Common Emotions Targeted Across All Three Ads
+
+After analyzing the emotional strategies of **Happy Color**, **Match Factory**, and **Royal Match**, several common emotional threads emerge:
+
+## 1. **Curiosity**
+All three ads are designed to make viewers wonder "what happens next?" Happy Color sparks curiosity about seeing the completed artwork, while Match Factory and Royal Match make viewers curious whether the character can be saved and how the puzzle resolves.
+
+## 2. **Urgency / Anxiety**
+While the intensity varies, all three ads create a sense of wanting to act:
+- **Happy Color** uses the **Zeigarnik Effect** — the incomplete drawings create a subtle tension to see them finished
+- **Match Factory** and **Royal Match** use explicit time pressure with characters in peril and objects piling up
+
+## 3. **Satisfaction (and its Denial)**
+This is the most interesting shared thread. All three ads leverage the desire for completion and resolution:
+- **Happy Color** *delivers* satisfaction through the visual transformation from black-and-white to color
+- **Match Factory** and **Royal Match** deliberately *withhold* satisfaction by showing failure, creating frustration that motivates downloads
+
+## 4. **Frustration / The Desire for Mastery**
+Each ad makes the viewer feel they could do it themselves:
+- **Happy Color** makes coloring look so easy and appealing that viewers want to try
+- **Match Factory** and **Royal Match** show intentionally poor gameplay, triggering the reaction *"I can do better than that"*
+
+## 5. **Empathy**
+- **Happy Color** evokes empathy with the creative process itself
+- **Match Factory** and **Royal Match** evoke empathy for a **character in distress** — viewers feel compelled to help
+
+---
+
+## Summary Matrix
+
+| Emotion | Happy Color | Match Factory | Royal Match |
+|---|:---:|:---:|:---:|
+| Curiosity | ✅ | ✅ | ✅ |
+| Urgency/Anxiety | ✅ (mild) | ✅ (strong) | ✅ (strong) |
+| Satisfaction/Completion desire | ✅ | ✅ | ✅ |
+| Frustration → "I can do better" | ✅ (subtle) | ✅ (overt) | ✅ (overt) |
+| Empathy | ✅ | ✅ | ✅ |
+
+## Key Takeaway
+
+The fundamental emotional mechanic shared across all three ads is the **completion impulse** — whether fulfilled (Happy Color) or deliberately denied (Match Factory, Royal Match). Every ad exploits the psychological tension between an **incomplete state** and a **desired resolution**, driving the viewer toward the same action: downloading the app to experience that resolution themselves.

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boa Video Understanding Benchmark Report</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAFAF7;
+    --surface: #FFFFFF;
+    --text: #1A1A18;
+    --text-muted: #6B6B66;
+    --text-light: #9B9B95;
+    --accent: #1D9E75;
+    --accent-light: #E1F5EE;
+    --accent-dark: #0F6E56;
+    --border: #E8E8E3;
+    --boa: #1D9E75;
+    --gemini-multi: #D85A30;
+    --gemini: #378ADD;
+    --openai: #534AB7;
+    --claude: #D4537E;
+    --red-bg: #FCEBEB;
+    --red-text: #A32D2D;
+    --amber-bg: #FAEEDA;
+    --amber-text: #854F0B;
+    --green-bg: #E1F5EE;
+    --green-text: #0F6E56;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+  }
+
+  /* Header */
+  .hero {
+    text-align: center;
+    padding: 4rem 0 3rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 3rem;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+    color: var(--text);
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero .subtitle {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  .hero-meta {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    color: var(--text-light);
+  }
+
+  /* Section headings */
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.7rem;
+    font-weight: 400;
+    margin: 3rem 0 1rem;
+    color: var(--text);
+  }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 2rem 0 0.75rem;
+    color: var(--text);
+  }
+
+  p { margin-bottom: 1rem; color: var(--text); font-size: 1rem; }
+  p.muted { color: var(--text-muted); }
+
+  /* Overall scores */
+  .scores-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin: 2rem 0;
+  }
+  .score-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .score-card.highlight {
+    border-color: var(--accent);
+    border-width: 2px;
+  }
+  .score-card.highlight::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--accent);
+  }
+  .score-card .model-name {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+  .score-card .score-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .score-card .score-fraction {
+    font-size: 0.8rem;
+    color: var(--text-light);
+    margin-top: 4px;
+  }
+
+  /* Bar chart section */
+  .bar-section { margin: 2.5rem 0; }
+  .bar-group {
+    margin-bottom: 1.5rem;
+  }
+  .bar-group-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+  .bar-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+  }
+  .bar-label {
+    width: 140px;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .bar-track {
+    flex: 1;
+    height: 22px;
+    background: #F0F0EB;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+  }
+  .bar-val {
+    width: 42px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--text);
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  /* Results table */
+  .results-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.88rem;
+  }
+  .results-table thead th {
+    background: #F5F5F0;
+    padding: 10px 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    border-bottom: 2px solid var(--border);
+  }
+  .results-table thead th:first-child {
+    text-align: left;
+    width: 280px;
+  }
+  .results-table tbody td {
+    padding: 10px 12px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+  }
+  .results-table tbody td:first-child {
+    text-align: left;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    font-size: 0.88rem;
+  }
+  .results-table .cell-perfect {
+    background: var(--green-bg);
+    color: var(--green-text);
+    font-weight: 600;
+  }
+  .results-table .cell-good {
+    color: var(--text);
+  }
+  .results-table .cell-mid {
+    color: var(--amber-text);
+  }
+  .results-table .cell-low {
+    color: var(--red-text);
+  }
+  .results-table tfoot td {
+    padding: 12px;
+    font-weight: 700;
+    border-top: 2px solid var(--text);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.88rem;
+    text-align: center;
+  }
+  .results-table tfoot td:first-child {
+    text-align: left;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  /* Category breakdown */
+  .category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 2rem 0;
+  }
+  .category-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+  .category-card.full-width {
+    grid-column: 1 / -1;
+  }
+  .category-card h4 {
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--text);
+  }
+  .cat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid #F0F0EB;
+  }
+  .cat-row:last-child { border: none; }
+  .cat-model {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+  .cat-score {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  /* Callout */
+  .callout {
+    background: var(--accent-light);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1.25rem 1.5rem;
+    margin: 2rem 0;
+  }
+  .callout p {
+    color: var(--accent-dark);
+    margin: 0;
+    font-size: 0.95rem;
+  }
+  .callout strong { color: #085041; }
+
+  /* Methodology */
+  .method-list {
+    list-style: none;
+    margin: 1rem 0;
+    padding: 0;
+  }
+  .method-list li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+    font-size: 0.95rem;
+    color: var(--text);
+    border-bottom: 1px solid #F0F0EB;
+  }
+  .method-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 16px;
+    width: 10px;
+    height: 10px;
+    background: var(--accent-light);
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+  }
+
+  /* Legend */
+  .legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+    padding: 12px 16px;
+    background: #F5F5F0;
+    border-radius: 8px;
+    font-size: 0.78rem;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-muted);
+  }
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 3rem 0;
+  }
+
+  @media (max-width: 700px) {
+    .scores-grid { grid-template-columns: repeat(2, 1fr); }
+    .category-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2rem; }
+    .bar-label { width: 100px; font-size: 0.7rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-badge">Benchmark Report</div>
+    <h1>Video Understanding for<br>Creative Strategy: <span>Boa</span> vs.<br>Leading Multimodal Models</h1>
+    <p class="subtitle">Evaluating how well AI systems understand video game advertisements — from hook identification to creative strategy extraction — across 65 human-graded criteria.</p>
+    <div class="hero-meta">April 2026 &nbsp;·&nbsp; 13 evaluation tasks &nbsp;·&nbsp; 5 systems compared &nbsp;·&nbsp; 65 binary criteria</div>
+  </div>
+
+  <!-- EXECUTIVE SUMMARY -->
+  <h2>Executive summary</h2>
+  <p>We evaluated five AI systems on their ability to understand video game ad creatives — the kind of analysis that creative strategists perform daily when optimizing ad performance. The benchmark covers video description, multi-ad comparison, creative strategy extraction, cultural reference identification, and player motivation analysis.</p>
+  <p>To simulate what an in-house team would build, we gave the leading foundation models from Google, OpenAI, and Anthropic the best possible setup: AI-generated structured labels extracted from each video, paired with the same evaluation questions. This is the approach most teams attempt when they try to build video understanding themselves.</p>
+  <p>Boa achieved a <strong>98.5% overall accuracy</strong>, outperforming every competitor by a significant margin. The next-best result, Claude Opus 4.6 with AI-generated labels, scored 76.9% — a 22-point gap. Gemini 3.1 Pro and GPT-5.4 tied at 72.3%, and Gemini 3.1 Pro processing raw video directly scored just 46.2%.</p>
+
+  <!-- OVERALL SCORES -->
+  <h2>Overall scores</h2>
+  <div class="scores-grid">
+    <div class="score-card highlight">
+      <div class="model-name">Boa</div>
+      <div class="score-value" style="color: var(--boa);">98.5%</div>
+      <div class="score-fraction">64 / 65</div>
+    </div>
+    <div class="score-card">
+      <div class="model-name">Claude 4.6</div>
+      <div class="score-value" style="color: var(--claude);">76.9%</div>
+      <div class="score-fraction">50 / 65</div>
+    </div>
+    <div class="score-card">
+      <div class="model-name">Gemini 3.1 Pro</div>
+      <div class="score-value" style="color: var(--gemini);">72.3%</div>
+      <div class="score-fraction">47 / 65</div>
+    </div>
+    <div class="score-card">
+      <div class="model-name">GPT-5.4</div>
+      <div class="score-value" style="color: var(--openai);">72.3%</div>
+      <div class="score-fraction">47 / 65</div>
+    </div>
+    <div class="score-card">
+      <div class="model-name">Gemini 3.1 Multi.</div>
+      <div class="score-value" style="color: var(--gemini-multi);">46.2%</div>
+      <div class="score-fraction">30 / 65</div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p><strong>Key finding:</strong> Boa missed only 1 criterion out of 65 — referencing supporting scenes in emotional analysis. Every competing system missed at least 15 criteria, with the largest gaps appearing in video description accuracy and strategic understanding tasks.</p>
+  </div>
+
+  <!-- CATEGORY BREAKDOWN -->
+  <h2>Performance by category</h2>
+  <p class="muted">Criteria are grouped into five capability domains. Scores shown as percentage of criteria passed within each category.</p>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background: var(--boa);"></div>Boa</div>
+    <div class="legend-item"><div class="legend-dot" style="background: var(--claude);"></div>Claude 4.6</div>
+    <div class="legend-item"><div class="legend-dot" style="background: var(--gemini);"></div>Gemini 3.1 Pro</div>
+    <div class="legend-item"><div class="legend-dot" style="background: var(--openai);"></div>GPT-5.4</div>
+    <div class="legend-item"><div class="legend-dot" style="background: var(--gemini-multi);"></div>Gemini 3.1 Multimodal</div>
+  </div>
+
+  <div class="bar-section">
+    <!-- Video Description -->
+    <div class="bar-group">
+      <div class="bar-group-title">Video description accuracy (20 criteria)</div>
+      <div class="bar-row"><div class="bar-label">Boa</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:var(--boa);"></div></div><div class="bar-val">100%</div></div>
+      <div class="bar-row"><div class="bar-label">Claude 4.6</div><div class="bar-track"><div class="bar-fill" style="width:55%; background:var(--claude);"></div></div><div class="bar-val">55%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Pro</div><div class="bar-track"><div class="bar-fill" style="width:55%; background:var(--gemini);"></div></div><div class="bar-val">55%</div></div>
+      <div class="bar-row"><div class="bar-label">GPT-5.4</div><div class="bar-track"><div class="bar-fill" style="width:55%; background:var(--openai);"></div></div><div class="bar-val">55%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Multi.</div><div class="bar-track"><div class="bar-fill" style="width:45%; background:var(--gemini-multi);"></div></div><div class="bar-val">45%</div></div>
+    </div>
+
+    <!-- Multi-Ad Analysis -->
+    <div class="bar-group">
+      <div class="bar-group-title">Multi-ad analysis (15 criteria)</div>
+      <div class="bar-row"><div class="bar-label">Boa</div><div class="bar-track"><div class="bar-fill" style="width:93.3%; background:var(--boa);"></div></div><div class="bar-val">93%</div></div>
+      <div class="bar-row"><div class="bar-label">Claude 4.6</div><div class="bar-track"><div class="bar-fill" style="width:86.7%; background:var(--claude);"></div></div><div class="bar-val">87%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Pro</div><div class="bar-track"><div class="bar-fill" style="width:86.7%; background:var(--gemini);"></div></div><div class="bar-val">87%</div></div>
+      <div class="bar-row"><div class="bar-label">GPT-5.4</div><div class="bar-track"><div class="bar-fill" style="width:86.7%; background:var(--openai);"></div></div><div class="bar-val">87%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Multi.</div><div class="bar-track"><div class="bar-fill" style="width:66.7%; background:var(--gemini-multi);"></div></div><div class="bar-val">67%</div></div>
+    </div>
+
+    <!-- Comparative -->
+    <div class="bar-group">
+      <div class="bar-group-title">Comparative analysis (10 criteria)</div>
+      <div class="bar-row"><div class="bar-label">Boa</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:var(--boa);"></div></div><div class="bar-val">100%</div></div>
+      <div class="bar-row"><div class="bar-label">Claude 4.6</div><div class="bar-track"><div class="bar-fill" style="width:90%; background:var(--claude);"></div></div><div class="bar-val">90%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Pro</div><div class="bar-track"><div class="bar-fill" style="width:90%; background:var(--gemini);"></div></div><div class="bar-val">90%</div></div>
+      <div class="bar-row"><div class="bar-label">GPT-5.4</div><div class="bar-track"><div class="bar-fill" style="width:80%; background:var(--openai);"></div></div><div class="bar-val">80%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Multi.</div><div class="bar-track"><div class="bar-fill" style="width:60%; background:var(--gemini-multi);"></div></div><div class="bar-val">60%</div></div>
+    </div>
+
+    <!-- Strategic -->
+    <div class="bar-group">
+      <div class="bar-group-title">Strategic understanding (10 criteria)</div>
+      <div class="bar-row"><div class="bar-label">Boa</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:var(--boa);"></div></div><div class="bar-val">100%</div></div>
+      <div class="bar-row"><div class="bar-label">Claude 4.6</div><div class="bar-track"><div class="bar-fill" style="width:70%; background:var(--claude);"></div></div><div class="bar-val">70%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Pro</div><div class="bar-track"><div class="bar-fill" style="width:60%; background:var(--gemini);"></div></div><div class="bar-val">60%</div></div>
+      <div class="bar-row"><div class="bar-label">GPT-5.4</div><div class="bar-track"><div class="bar-fill" style="width:60%; background:var(--openai);"></div></div><div class="bar-val">60%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Multi.</div><div class="bar-track"><div class="bar-fill" style="width:40%; background:var(--gemini-multi);"></div></div><div class="bar-val">40%</div></div>
+    </div>
+
+    <!-- Cultural & Motivational -->
+    <div class="bar-group">
+      <div class="bar-group-title">Cultural &amp; motivational insight (10 criteria)</div>
+      <div class="bar-row"><div class="bar-label">Boa</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:var(--boa);"></div></div><div class="bar-val">100%</div></div>
+      <div class="bar-row"><div class="bar-label">Claude 4.6</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:var(--claude);"></div></div><div class="bar-val">100%</div></div>
+      <div class="bar-row"><div class="bar-label">GPT-5.4</div><div class="bar-track"><div class="bar-fill" style="width:90%; background:var(--openai);"></div></div><div class="bar-val">90%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Pro</div><div class="bar-track"><div class="bar-fill" style="width:80%; background:var(--gemini);"></div></div><div class="bar-val">80%</div></div>
+      <div class="bar-row"><div class="bar-label">Gemini 3.1 Multi.</div><div class="bar-track"><div class="bar-fill" style="width:10%; background:var(--gemini-multi);"></div></div><div class="bar-val">10%</div></div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- DETAILED RESULTS TABLE -->
+  <h2>Full results by evaluation task</h2>
+  <p class="muted">Each task was scored on 5 binary criteria (pass/fail). Cells show the number of criteria passed out of 5, with the percentage equivalent.</p>
+
+  <table class="results-table">
+    <thead>
+      <tr>
+        <th>Evaluation task</th>
+        <th>Boa</th>
+        <th>Gemini 3.1 Multi.</th>
+        <th>Gemini 3.1 Pro</th>
+        <th>GPT-5.4</th>
+        <th>Claude 4.6</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Q1.1 – Describe video (ad 1)</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+      </tr>
+      <tr>
+        <td>Q1.2 – Describe video (ad 2)</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-low">1/5&nbsp;20%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+      </tr>
+      <tr>
+        <td>Q1.3 – Describe video (ad 3)</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+      </tr>
+      <tr>
+        <td>Q1.4 – Describe video (ad 4)</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-low">1/5&nbsp;20%</td>
+        <td class="cell-low">1/5&nbsp;20%</td>
+        <td class="cell-low">1/5&nbsp;20%</td>
+        <td class="cell-low">1/5&nbsp;20%</td>
+      </tr>
+      <tr>
+        <td>Q2 – Best gameplay moment in hooks</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+      </tr>
+      <tr>
+        <td>Q3 – Duration patterns in gameplay</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+      </tr>
+      <tr>
+        <td>Q4 – Common emotions targeted</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+      </tr>
+      <tr>
+        <td>Q5 – Compare key differences</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+      </tr>
+      <tr>
+        <td>Q6 – Compare ad variances</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+      </tr>
+      <tr>
+        <td>Q7 – Creative strategy</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+      </tr>
+      <tr>
+        <td>Q8 – Shared concepts across videos</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-mid">2/5&nbsp;40%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+        <td class="cell-mid">3/5&nbsp;60%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+      </tr>
+      <tr>
+        <td>Q9 – Pop culture references</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-low">1/5&nbsp;20%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+      </tr>
+      <tr>
+        <td>Q10 – Player motivation</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-low">0/5&nbsp;0%</td>
+        <td class="cell-good">4/5&nbsp;80%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+        <td class="cell-perfect">5/5&nbsp;100%</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td>Total</td>
+        <td style="color: var(--boa);">64/65&nbsp;98.5%</td>
+        <td>30/65&nbsp;46.2%</td>
+        <td>47/65&nbsp;72.3%</td>
+        <td>47/65&nbsp;72.3%</td>
+        <td>50/65&nbsp;76.9%</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <hr class="divider">
+
+  <!-- KEY INSIGHTS -->
+  <h2>Key insights</h2>
+
+  <h3>Boa dominates video description tasks</h3>
+  <p>The largest performance gap appeared in video description (Questions 1.1–1.4), where Boa scored 100% while all competitors averaged around 50–55%. This category tests whether a system can correctly identify hooks, gameplay mechanics, event sequences, creative elements, and specific moments within an ad. Competing systems consistently failed to capture the correct sequence of events and to reference specific moments — the two criteria most important for actionable creative analysis.</p>
+
+  <h3>Strategic understanding is Boa's sharpest edge</h3>
+  <p>In strategic understanding tasks (Questions 7–8), Boa scored a perfect 100% while the next-best competitor, Claude 4.6, reached only 70%. These tasks required systems to identify hook strategies, emotional angles, narrative structure, and shared concepts across multiple videos — precisely the skills a creative strategist needs. Competing systems frequently failed to ground their claims in actual scenes or to cover the full duration of an ad's strategy.</p>
+
+  <h3>All competitors struggled with the same hard ad</h3>
+  <p>Question 1.4 was the hardest single task: every system except Boa scored just 1/5 (20%). This ad contained visual complexity and unconventional structure that tripped up general-purpose models, which defaulted to describing only surface-level creative elements. Boa's purpose-built video understanding correctly parsed the full ad.</p>
+
+  <h3>Raw multimodal is the weakest approach</h3>
+  <p>The simplest build-it-yourself approach — feeding raw video directly into Gemini 3.1 Pro — scored the lowest at 46.2%. Its weakest areas were player motivation (0%), pop culture references (20%), and several video description tasks (20%). Even adding AI-generated labels as an intermediate step (the approach used by the other three competitors) only brought scores up to the 72–77% range. Neither approach comes close to Boa's 98.5%.</p>
+
+  <h3>Competitors close the gap on simpler tasks</h3>
+  <p>On tasks with clearer structure — such as comparing two videos (Q5), identifying emotion patterns (Q4), or analyzing gameplay duration (Q3) — the gap between Boa and competitors narrowed significantly, with several systems matching Boa's performance. General-purpose models handle well-structured analytical tasks competently, but falter when tasks require deep, scene-level video understanding — exactly the tasks that drive real creative decisions.</p>
+
+  <hr class="divider">
+
+  <!-- METHODOLOGY -->
+  <h2>Methodology</h2>
+
+  <h3>Systems evaluated</h3>
+  <p>We tested the most common way teams try to build video understanding in-house: feeding video content into a leading foundation model and prompting it to analyze the creative. To give these models every advantage, we used <strong>Gemini 3.1 Pro</strong> to first generate structured labels from each video — extracting hooks, scenes, gameplay, emotions, and more — then fed those labels into each model as context alongside the evaluation question.</p>
+  <p>This produced four competitor configurations, plus Boa:</p>
+  <ul class="method-list">
+    <li><strong>Gemini 3.1 Pro Multimodal</strong> — raw video fed directly into Gemini, the best-case scenario for a pure multimodal approach</li>
+    <li><strong>Gemini 3.1 Pro</strong> — Gemini-generated labels fed back into Gemini as text</li>
+    <li><strong>GPT-5.4</strong> — Gemini-generated labels fed into OpenAI's latest model</li>
+    <li><strong>Claude Opus 4.6</strong> — Gemini-generated labels fed into Anthropic's latest model</li>
+    <li><strong>Boa</strong> — Reforged's purpose-built video understanding system for ad creatives</li>
+  </ul>
+  <p>All five systems received the same evaluation questions and were scored against identical criteria. The competitor setup mirrors what an internal team would realistically build: use the best available model to extract video information, then use the best available model to reason over it.</p>
+
+  <h3>Evaluation structure</h3>
+  <p>The benchmark comprises 13 evaluation tasks spanning 10 distinct question types. Four of the tasks (Q1.1–1.4) test the same prompt across different video ads to measure consistency. Each task is scored against 5 binary criteria (pass = 1, fail = 0), producing 65 total criteria across all tasks.</p>
+
+  <h3>Evaluation criteria</h3>
+  <p>Criteria were designed to capture the skills a creative strategist uses when analyzing video game ads:</p>
+  <ul class="method-list">
+    <li><strong>Accuracy</strong> — correctly identifying hooks, gameplay mechanics, event sequences, and creative elements</li>
+    <li><strong>Completeness</strong> — covering all ads, all major elements, and the full duration of each video</li>
+    <li><strong>Evidence grounding</strong> — referencing specific scenes, moments, or timestamps to support claims</li>
+    <li><strong>Strategic depth</strong> — identifying emotional strategies, narrative structures, player motivations, and cultural references</li>
+    <li><strong>Comparative reasoning</strong> — analyzing similarities and differences across multiple ad creatives</li>
+  </ul>
+
+  <h3>Scoring process</h3>
+  <p>Each criterion was evaluated as a binary pass/fail by a human evaluator using a standardized evaluator question (e.g., "Did the system correctly describe what happens in the first 1–3 seconds?"). Scores were recorded independently for each system, with no knowledge of other systems' responses during evaluation.</p>
+
+  <hr class="divider">
+
+  <!-- CONCLUSION -->
+  <h2>Conclusion</h2>
+  <p>This benchmark demonstrates that Boa delivers near-perfect accuracy (98.5%) on video understanding tasks designed for creative strategy in video game advertising. The best DIY approach — using a leading foundation model with AI-generated video labels — tops out at 76.9%, leaving a 22-point accuracy gap that no amount of prompt engineering can close.</p>
+  <p>Boa's advantage is most pronounced in the areas that matter most for production creative workflows: accurately describing what actually happens in an ad, identifying the strategic choices behind creative decisions, and grounding analysis in specific video evidence rather than surface-level generalizations.</p>
+
+  <div class="callout">
+    <p><strong>Bottom line:</strong> Building video understanding in-house with general-purpose models means accepting 23–54% error rates on the tasks that drive creative decisions. Boa delivers 98.5% accuracy out of the box — purpose-built for the work your creative strategists do every day.</p>
+  </div>
+
+</div>
+</body>
+</html>

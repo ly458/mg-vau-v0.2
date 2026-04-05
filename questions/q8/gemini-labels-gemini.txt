@@ -1,0 +1,21 @@
+Based on the provided Gemini-generated labels, here are the shared elements across the two Whiteout Survival video ads, broken down by your requested categories:
+
+### 1. Shared Concepts
+*   **Core Game Pillars:** Both ads share the primary concept tags of **"Base Building"** and **"Resource Management"**.
+*   **Player Motivations:** Both videos target players motivated by **"Progression"** and **"Power"** (or "Power/Growth"), showing a clear visual evolution from a small starting point to a bustling, upgraded settlement.
+*   **Psychological Tactics:** Both rely heavily on the **"Zeigarnik Effect"** (the psychological urge to see an incomplete task finished) and **"Instant Gratification"** (providing immediate rewards for simple actions).
+*   **Narrative Strategy:** Both ads demonstrate a core loop that involves starting alone in a snowy wasteland, gathering/rescuing, and using those assets to continuously expand and upgrade a base.
+
+### 2. Shared Hook Elements
+*   **Hook Emotion:** Both hooks are designed to evoke **"Curiosity"** ("Curiosity" in Video 1; "Curious" in Video 2).
+*   **Visual Action:** Both hooks feature a machine cutting into the winter environment's raw materials to generate an immediate result (Video 1 features a snowmobile cutting a chunk of ice; Video 2 features a circular saw cutting a giant log).
+*   **Instant Result:** Both immediately establish a problem-solution or cause-and-effect dynamic within the first 5 seconds to grab attention.
+
+### 3. Shared Emotional Themes
+*   **Core Emotion:** Both videos heavily lean into **"Satisfaction"** (Video 1 lists "Satisfaction" as an overarching tone; Video 2 lists "Satisfied").
+*   **Tone of Voice:** The tone of voice for both ads is explicitly described as **"Rewarding"**. They are designed to make the viewer feel a constant sense of accomplishment as numbers go up and bases expand.
+
+### 4. Shared Gameplay Themes
+*   **Core Gameplay Loop:** Both ads feature **"Progression"**, resource collection/gathering, and UI-driven base building/upgrading.
+*   **Ad Format & Style:** Both are formatted as a **"Gameplay Video"** that utilizes an isometric/top-down, stylized 3D aesthetic. 
+*   **Exaggerated Mechanics:** Both ads explicitly feature **"Exaggerated"** or "Misleading" gameplay. They take the game's actual 4X strategy/survival themes and simplify them into highly dynamic, rapid-fire, arcade-like puzzle or idle mechanics specifically designed to look satisfying for an advertisement.

@@ -1,0 +1,22 @@
+Based on these strategy ad examples, the best-performing hook gameplay moments appear to be:
+
+1. **Immediate failure / danger**
+   - Example: *Rise of Kingdoms* opens with a settlement instantly dying to toxic gas.
+   - Why it works: fast tension, surprise, and curiosity in the first 1–2 seconds.
+
+2. **Urgent rescue scenarios**
+   - Example: *Whiteout Survival-1* starts with trapped people needing to be saved from ice.
+   - Why it works: clear problem + immediate action + emotional stakes.
+
+3. **Satisfying resource generation**
+   - Example: *Whiteout Survival-2* opens with a giant log being sliced into wood.
+   - Why it works: visually rewarding, easy to understand, and “oddly satisfying.”
+
+### Overall takeaway
+For **Strategy games**, hooks seem to work best when they show a **simple, highly visual gameplay moment with immediate stakes or reward**. The strongest types are:
+
+- **Fail moments**
+- **Rescue/problem-solving moments**
+- **Satisfying resource/progression moments**
+
+If I had to pick one broad winner: **urgent problem-solution gameplay moments** perform best, because they combine tension, clarity, and payoff very quickly.

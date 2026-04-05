@@ -1,0 +1,23 @@
+The creative strategy is a **high-friction fail-ad designed to trigger “I can do better” downloads**.
+
+### Core strategy
+- **Lead with instant danger:** The ad opens on a character in distress and a flood of silver balls, creating urgency in the first seconds.
+- **Show exaggerated gameplay challenge:** It demonstrates a simple, visual puzzle mechanic that’s easy to understand immediately.
+- **Use repeated failure as the hook:** Both gameplay attempts end in **FAIL**, intentionally creating frustration and unresolved tension.
+- **Exploit viewer competence:** The ad is built to make viewers think **“that was dumb—I could solve that”**, which is a classic mobile-game conversion tactic.
+- **Frame the game as high-stakes and action-heavy:** Even though Toon Blast is generally a match-style puzzle game, the ad positions it as a dramatic rescue/brain teaser challenge.
+
+### Psychological tactics
+- **Loss aversion:** The viewer wants to prevent the character from being crushed.
+- **Zeigarnik effect / unresolved tension:** The unsolved puzzle keeps attention high.
+- **Frustration bait:** The failures are meant to annoy the viewer into engaging.
+- **Urgency and time pressure:** Rapid tapping, falling objects, and tense audio push quick emotional involvement.
+
+### Format strategy
+- **Gameplay-first mobile ad**
+- **Fail ad structure**
+- **Problem/challenge setup → failed attempts → CTA end card**
+- Likely **misleading or stylized gameplay positioning** to maximize clicks rather than accurately represent core gameplay
+
+### In one sentence
+This creative uses a **dramatic, fast-paced fail-gameplay format** to provoke **urgency, frustration, and viewer overconfidence**, motivating downloads through the feeling that **the player can succeed where the ad fails**.

@@ -1,0 +1,17 @@
+Here's a comparison of the key differences between the two videos:
+
+**1. Core Theme and Gameplay Loop**
+*   **Video 1 (Rescue & Survival):** The main objective is rescuing people trapped in icy water. Gameplay involves pulling survivors to a central heat source, upgrading that heat source, expanding the safe zone by cutting ice, and defending the base from attackers.
+*   **Video 2 (Management & Tycoon):** The focus is on resource gathering and commerce. Gameplay revolves around collecting processed wood to fuel a cooking station, preparing food from a giant fish, serving a line of customers, collecting cash, and using that money to build new enclosures and expand the settlement.
+
+**2. Key Actions and Mechanics**
+*   **Video 1:** Features mechanics like throwing ropes to pull in survivors, using vehicles with drills to cut ice, and managing a central fire to keep the rescued population alive.
+*   **Video 2:** Features a production chain: a machine cuts a giant log into wood, the player character transports the wood to a chef, the chef cooks food, and customers pay for the food with visible stacks of green cash.
+
+**3. Presence of Conflict**
+*   **Video 1:** Includes a combat sequence where the player's settlement is attacked by enemy characters, requiring the player's group to fight back with weapons.
+*   **Video 2:** Is entirely peaceful, focusing only on the economic loop of producing goods and serving customers without any hostile encounters.
+
+**4. Progression System**
+*   **Video 1:** Progression is shown through the number of people saved (indicated by a counter at the top left) and visual upgrades to the central fire, turning it from a small campfire into a large furnace.
+*   **Video 2:** Progression is driven by a visible monetary system. The player collects stacks of cash to unlock new areas, such as purchasing a fenced enclosure for a penguin.
