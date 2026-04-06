@@ -121,7 +121,7 @@ Systems 2–5 represent the approach most teams attempt when building video unde
 | Q10 – Player motivation | 5/5 | 0/5 | 4/5 | 5/5 | 5/5 |
 | **Total** | **64/65** | **30/65** | **47/65** | **47/65** | **50/65** |
 
-For the full interactive report with charts and detailed analysis, open [`benchmark_report.html`](benchmark_report.html).
+For the full interactive report with charts and detailed analysis, open [`benchmark_report.html`](benchmark_report.html) or go to our [blog post](https://reforgedlabs.com/blog/boa-benchmark-video-understanding-creative-strategy).
 
 ## Methodology
 
