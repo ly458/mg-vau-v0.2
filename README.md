@@ -8,7 +8,7 @@ A benchmark for evaluating how well AI systems understand mobile game video adve
 
 Creative strategists in mobile gaming analyze video ads daily: identifying hooks, comparing ad variations, extracting emotional strategies, and spotting cultural references. MG-VAU tests whether AI systems can perform these tasks at the level required for production creative workflows.
 
-The benchmark includes **13 evaluation tasks** across **10 question types**, scored against **65 binary criteria** designed by experienced creative strategists. Five systems were evaluated, including [Boa](https://www.reforged.com/) (Reforged's purpose-built video understanding system) and four configurations using leading foundation models.
+The benchmark includes **13 evaluation tasks** across **10 question types**, scored against **65 binary criteria** designed by experienced creative strategists. Five systems were evaluated, including [Boa](https://www.reforgedlabs.com/) (Reforged's purpose-built video understanding system) and four configurations using leading foundation models.
 
 ## What's included
 
