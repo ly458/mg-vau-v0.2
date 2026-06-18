@@ -117,7 +117,7 @@ Each task is scored against **5 binary criteria** (110 total). Criteria test acc
 
 Each system extracts structured labels from the raw video; those labels are then reasoned over by **Claude Opus 4.6** to produce the final answer for each task. This mirrors the approach most teams attempt when building video understanding in-house: use a multimodal model to extract structured information from video, then use a strong reasoning model to analyze it. Holding the reasoning layer constant isolates the quality of each system's video understanding.
 
-> v0.1 evaluated five systems (Boa, Gemini 3.1 Pro multimodal, Gemini 3.1 Pro label-based, GPT-5.4 label-based, and Claude Opus 4.6 label-based). Those results are preserved in [`benchmark_report.html`](benchmark_report.html).
+> v0.1 evaluated five systems (Boa, Gemini 3.1 Pro multimodal, Gemini 3.1 Pro label-based, GPT-5.4 label-based, and Claude Opus 4.6 label-based).
 
 ## Results
 
@@ -158,7 +158,7 @@ Boa passed 109 of 110 criteria; Dola-Seed passed 89 of 110 — an 18-point gap. 
 | Q15.2 – Character motivation (ad 2) | 5/5 | 4/5 |
 | **Total** | **109/110** | **89/110** |
 
-For the full interactive report with charts and detailed analysis, open [`benchmark_report_v0.2.html`](benchmark_report_v0.2.html). The v0.1 report is preserved at [`benchmark_report.html`](benchmark_report.html). See also our [blog post](https://reforgedlabs.com/blog/boa-benchmark-video-understanding-creative-strategy).
+For the full interactive report with charts and detailed analysis, open [`benchmark_report_v0.2.html`](benchmark_report_v0.2.html). See also our [blog post](https://reforgedlabs.com/blog/boa-benchmark-video-understanding-creative-strategy).
 
 ## Methodology
 
@@ -277,7 +277,6 @@ The benchmark scripts match videos to labels using the filename stem (e.g., `roy
 mg-vau/
 ├── README.md                          # This file
 ├── benchmark_report_v0.2.html         # v0.2 interactive HTML report (Boa vs Dola-Seed)
-├── benchmark_report.html              # v0.1 interactive HTML report (5 systems)
 ├── scoring-app.html                   # Interactive side-by-side scoring app
 ├── LICENSE
 ├── results/
