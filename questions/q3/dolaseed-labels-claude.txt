@@ -1,0 +1,17 @@
+Here's how long gameplay is displayed in each ad:
+
+| Ad | Gameplay Duration |
+|---|---|
+| **Happy Color-1** | ~28 seconds (00:00 to 00:28, continuous across 3 illustration segments) |
+| **Match Factory-1** | ~55 seconds (two consecutive gameplay segments: ~27s sorting challenge + ~26s metal ball challenge) |
+| **Royal Match-1** | ~24 seconds (single continuous failed level attempt) |
+
+**Total gameplay displayed across all three ads: ~107 seconds (~1 minute 47 seconds)**
+
+**Key observations:**
+
+- **Match Factory-1** dedicates the most time to gameplay by far (~55 seconds), using two distinct failure montage segments to showcase different challenge types.
+- **Happy Color-1** shows gameplay for ~28 seconds, demonstrating three different coloring scenes in a calm, tutorial-style format.
+- **Royal Match-1** shows the least gameplay (~24 seconds), using a single intense failed run before quickly transitioning to a promotional end card with level previews.
+
+All three ads use gameplay as the primary content vehicle, but they differ in strategy: Happy Color uses relaxed demo progression, Match Factory uses extended failure montages, and Royal Match uses a single tight high-stakes sequence to hook viewers quickly.

@@ -24,4 +24,20 @@ After downloading, place each `.mp4` file in the question folders that reference
 | `monopoly-go-3.mp4` | `q9/`, `q10/` |
 | `kingshot-1.mp4` | `q9/` |
 
+### v0.2 expansion (Q11–Q15)
+
+These five question types are scored **per video** — each video is its own task folder and answered independently.
+
+| Video | Folders |
+|-------|---------|
+| `raid-shadow-legends-1.mp4` | `q11-1/` |
+| `call-of-duty-mobile-1.mp4` | `q11-2/` |
+| `quick-hit-slots-1.mp4` | `q12-1/` |
+| `legendary-turvold-1.mp4` | `q12-2/` |
+| `merge-mansion-1.mp4` | `q13/` |
+| `roblox-1.mp4` | `q14-1/` |
+| `last-war-1.mp4` | `q14-2/` |
+| `merge-dragons-1.mp4` | `q15-1/` |
+| `raid-shadow-legends-2.mp4` | `q15-2/` |
+
 The benchmark scripts match videos to labels using the filename stem (e.g., `royal-match-1.mp4` matches `"creative_group_id": "royal-match-1"` in the label JSON files).

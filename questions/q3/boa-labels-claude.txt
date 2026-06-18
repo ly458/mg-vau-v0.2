@@ -1,0 +1,20 @@
+## Gameplay Duration Across the Three Ads
+
+| Ad | Gameplay Duration | Ad Length | Percentage |
+|---|---|---|---|
+| **Happy Color 1** | ~22 seconds | 29 seconds | ~76% |
+| **Match Factory 1** | ~42 seconds | 59 seconds | ~71% |
+| **Royal Match 1** | ~23 seconds | 29 seconds | ~79% |
+
+### Key Observations
+
+- **All three ads dedicate more than 70% of their total runtime to gameplay footage**, making gameplay the dominant content in each creative.
+- **Match Factory 1** has the longest absolute gameplay duration at ~42 seconds, owing to its longer overall ad length (59 seconds) and its two back-to-back fail scenarios.
+- **Royal Match 1** has the highest proportion of gameplay (~79%), showing a single continuous gameplay scene for nearly the entire ad before cutting to the end card.
+- **Happy Color 1** splits its gameplay across two separate segments (0:00–0:11 and 0:14–0:25), showcasing two different drawings to demonstrate variety.
+
+### Combined Total
+
+Across all three ads, approximately **87 seconds** of gameplay are shown out of a combined **117 seconds** of total ad time (~74% overall).
+
+This heavy emphasis on gameplay is a deliberate strategy: each ad uses direct demonstration of the core mechanic as its primary persuasion tool — whether that's the satisfying color-fill of Happy Color, the frantic match-three sorting of Match Factory, or the high-stakes puzzle-solving of Royal Match.

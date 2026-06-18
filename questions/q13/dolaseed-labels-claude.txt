@@ -1,0 +1,28 @@
+# Visual Portrayal of Main Characters in Merge Mansion Ad
+
+## The Two Central Characters
+
+### **Maddie (Red-Haired Protagonist)**
+- **Appearance:** Red curly hair, wearing a warm **golden-yellow sweater** (#f9d342), which makes her immediately eye-catching and visually distinct against the muted graveyard backdrop.
+- **Design Style:** Rendered in a **warm, whimsical 3D cartoon animation** style with soft, rounded character designs — conveying approachability and charm rather than realism.
+- **Emotional Portrayal:** She is initially positioned as the emotionally vulnerable, grieving character in the graveyard scene, which creates an immediate empathetic connection with the viewer. Her expressiveness is emphasized through **tight close-up camera shots** that focus on her facial reactions, allowing viewers to read her emotions clearly even on small mobile screens.
+- **Role Signaling:** As the game's main protagonist, Maddie bridges the narrative cutscene and the gameplay segment — she's the character the viewer is meant to identify with and whose story they're invited to continue.
+
+### **Bearded Man (Supporting Character)**
+- **Appearance:** Wearing a **forest-green button-up shirt** (#50a14f), with a full beard — visually grounding him as a warm, paternal or companion figure.
+- **Emotional Portrayal:** He's the comedic agent of the scene — first appearing to cry sympathetically alongside Maddie, then revealed to be faking his tears with an **eye drop bottle**, flipping the emotional tone from sadness to amusement. This fake-out positions him as playful and endearing rather than deceptive.
+- **Interaction Dynamic:** The warm hug shared between the two characters signals a caring, affectionate relationship, deepening emotional investment in their story.
+
+## How the Visual Portrayal Serves the Ad
+
+| Technique | Purpose |
+|---|---|
+| **Tight close-up shots** on faces | Maximizes emotional readability on mobile; draws immediate visual focus |
+| **Rounded, soft 3D cartoon designs** | Creates a cozy, non-threatening aesthetic that matches the game's casual puzzle tone |
+| **High-contrast character color coding** (yellow vs. green) | Makes each character instantly distinguishable and visually memorable |
+| **Expressive facial animation** | Sells the comedic twist (fake crying → reveal → hug) without needing dialogue or text |
+| **Emotional contrast arc** (grief → surprise → warmth) | Hooks the viewer through unexpected tonal shifts, building curiosity about the characters' relationship |
+
+## The Bigger Picture
+
+The characters are intentionally portrayed with **exaggerated charm and emotional expressiveness** — not just to tell a story, but to serve as a **key differentiator** for Merge Mansion against generic merge puzzle competitors. By making Maddie and the bearded man feel like characters you *want to know more about*, the ad creates a **curiosity gap** that motivates the viewer to click through to the game, not just for the merge mechanics, but to find out what happens next in their story.

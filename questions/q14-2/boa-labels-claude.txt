@@ -1,0 +1,32 @@
+# Narrative Structure of the Last War Ad
+
+## The Hero's Journey in Miniature
+
+This ad tells a tightly compressed **rise-and-fall story** in roughly 32 seconds, structured as a classic escalation arc that deliberately ends in defeat.
+
+---
+
+### Act 1 — The Underdog Introduction (00:00–00:04)
+The story opens with a **David vs. Goliath setup**: a single, small soldier in a blue helmet faces an enormous, approaching horde of red zombies — including giant muscular zombie bosses — on a narrow bridge. The odds are visually overwhelming and immediately establish tension. The viewer instinctively wonders: *How can one character possibly survive this?*
+
+### Act 2 — The Rise / Power Accumulation (00:04–00:21)
+This is the longest and most satisfying phase. The lone soldier begins exploiting the environment — shooting red penalty gates to convert them into blue multiplier gates, passing through them, and **cloning into a growing squad** with bright flashes and rewarding chime sounds. The squad upgrades weapons (from small fire projectiles to larger blue energy bolts), destroys enemies, and defeats the first giant zombie boss. Each action compounds the feeling of **empowerment and momentum**. The viewer experiences the core fantasy: starting from nothing and building an unstoppable force.
+
+However, cracks begin to show — the squad fails to obtain a rocket launcher upgrade and **loses over half its members** when a barrel collides with them. This subtle setback foreshadows what's coming.
+
+### Act 3 — The Climactic Push (00:21–00:31)
+The squad recovers, acquires a powerful purple energy weapon upgrade, and faces the final giant zombie. They pass through multiplier gates but critically **swing left, missing key upgrades**. This is the pivotal "mistake" — a visible, relatable player error that the viewer can identify. Despite their impressive firepower and rapid damage output, the final boss performs a devastating ground-slam attack that **cracks the bridge and wipes out the entire army in one blow**.
+
+### The Reversal — Defeat (00:31–00:33)
+A large **"DEFEAT"** emblem slams onto the screen over the grayed-out, fallen squad. The emotional arc — which had been building satisfaction and empowerment for 30 seconds — is **abruptly severed**. This creates a jarring sense of frustration and unfinished business. The viewer, having mentally invested in the squad's success, is left thinking: *"If only they had grabbed those multiplier gates… I could have won that."*
+
+### The Resolution — Call to Action (00:33–00:35)
+Triumphant music (notably *not* defeat music) plays over a bright, inviting end card featuring the game logo, app store buttons, and imagery of the gate-runner mechanic. The tonal shift is deliberate — it reframes the defeat not as an ending but as an **invitation**. The message is implicit: *the victory is still out there, and you're the one who can claim it.*
+
+---
+
+## The Underlying Strategic Logic
+
+The structure follows a **"fail ad" paradigm**: build the viewer's emotional investment through a compelling power fantasy, then deny them the payoff. The deliberate player "mistake" (missing the upgrade gates) ensures the failure feels **avoidable rather than inevitable**, which is the key psychological trigger. The viewer doesn't feel the game is unfair — they feel *they* could do better. This transforms passive viewing into an active desire to download and prove it.
+
+In essence, the story is: **Hope → Growth → Power → Mistake → Defeat → "I could do better" → Download.**

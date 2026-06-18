@@ -1,0 +1,47 @@
+# Common Emotions Targeted Across the Three Ads
+
+After analyzing all three creatives, several emotional threads emerge that are shared across them — though they manifest in very different ways depending on the game and its positioning.
+
+---
+
+## 1. **Satisfaction / Accomplishment**
+All three ads are designed to evoke a sense of **completing something** — or the desire for it:
+
+- **Happy Color** delivers this directly through the visual and auditory reward of filling in color sections, culminating in a finished artwork.
+- **Match Factory** and **Royal Match** evoke this emotion *inversely* — by showing **failure**, they leave the viewer with an unresolved desire for accomplishment, motivating them to download and achieve the win themselves.
+
+## 2. **Urgency / Tension**
+While the intensity varies, all three ads create a pull that demands continued attention:
+
+- **Happy Color** uses a mild, positive form — the gentle momentum of watching an image progressively come to life creates a quiet tension of wanting to see it completed.
+- **Match Factory** and **Royal Match** use overt, high-stakes urgency — characters are in immediate physical danger, timers are implied, and the pace of the music and sound effects keeps the viewer on edge.
+
+## 3. **Frustration (Deliberate)**
+Each ad, in its own way, creates a gap between what the viewer *wants* to happen and what actually happens:
+
+- **Happy Color** teases the viewer with a partially completed artwork — the ad ends before the image is fully colored, leaving the viewer wanting to finish it.
+- **Match Factory** and **Royal Match** explicitly show **failure** (the "FAIL" screen), denying the viewer the resolution they were hoping for and provoking the thought "I could do better."
+
+## 4. **Curiosity**
+All three ads generate a desire to **explore further**:
+
+- **Happy Color** shows two different scenes (house, modern building) and a collage of finished art, hinting at a large library of content.
+- **Match Factory** presents two different peril scenarios, suggesting variety in challenges.
+- **Royal Match** ends with a grid of six other challenge thumbnails, explicitly teasing more content.
+
+---
+
+## Summary Table
+
+| Emotion | Happy Color | Match Factory | Royal Match |
+|---|---|---|---|
+| **Satisfaction / Accomplishment** | Delivered directly (filling color) | Withheld via failure | Withheld via failure |
+| **Urgency / Tension** | Gentle, forward momentum | High-stakes, frantic | High-stakes, dramatic |
+| **Frustration** | Incompleteness of artwork | Repeated "FAIL" outcomes | "FAIL" outcome |
+| **Curiosity** | Variety of scenes/art | Multiple scenarios | Gallery of challenges |
+
+---
+
+## Key Insight
+
+The most striking commonality is that all three ads **create an emotional gap** — between the viewer's desired outcome and what the ad delivers. Happy Color does this softly (incomplete beauty), while Match Factory and Royal Match do it aggressively (explicit failure). In every case, the implicit message is the same: **the only way to close this emotional gap is to download and play the game yourself.**

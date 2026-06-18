@@ -1,0 +1,38 @@
+# Narrative Structure of the Squid Game × Roblox Ad
+
+## Act 1: Atmospheric Setup (00:00–00:02)
+The ad opens with a **theatrical reveal** — the "SQUID GAME" title displayed on a curtained stage, flanked by two iconic masked guards. The Netflix and Roblox logos are immediately visible, anchoring the IP crossover. The slow, ominous choral chant from the Squid Game theme establishes an atmosphere of **dread and ceremony**, signaling to the viewer that something sinister is about to unfold.
+
+## Act 2: False Confidence — The Victims' Perspective (00:02–00:09)
+A deep, condescending male voiceover (the villain/Front Man) introduces the players with mocking observations: *"So confident… and hopeful… like they got it all figured out."* Visually, we see Roblox characters in green tracksuits navigating a colorful, carnival-themed environment — running, moving with apparent purpose. The juxtaposition of the **cheerful visuals** against the **menacing narration** creates dramatic irony: the audience senses the players are walking into a trap, even as the characters themselves seem oblivious. This builds **suspense through the gap between what the viewer knows and what the characters believe**.
+
+## Act 3: The Shocking Turn — Failure and Humiliation (00:09–00:12)
+The villain punctuates the buildup with a sharp *"Then BOOM!"* accompanied by a loud impact sound effect. The Front Man character (golden geometric mask, black suit) appears and makes a dismissive pushing gesture, sending players crashing to the ground. He **laughs maniacally**. This is the ad's **pivot point** — a sudden, visceral moment of shock that shatters the prior tension. The ominous music cuts out entirely, leaving the viewer momentarily disoriented. The purpose is to **demonstrate real consequence and stakes** while also showcasing the villain's total control.
+
+## Act 4: The Villain's Monologue — Establishing Dominance (00:12–00:18)
+The Front Man continues his taunting narration: *"I've seen NPCs with better survival instincts. But hey, I'm not here to help."* The camera cuts between the masked guards and the villain, reinforcing the **power hierarchy**. This section deepens the villain's characterization — he's not just threatening, he's **entertained by the suffering**. The tone is cruel, almost playful, which makes the threat feel more psychologically disturbing than a straightforward antagonist would.
+
+## Act 5: The Dark Invitation — Reframing the Stakes (00:18–00:24)
+The monologue concludes with: *"…Only to say, welcome to the final games."* The scene transitions from the villain to rows of players lining up, then to the iconic **"Red Light, Green Light" doll** with the text "THE FINAL GAMES" overlaid. The ominous chanting music **returns and swells**, signaling an escalation. This is a narrative **reframe**: the earlier failure wasn't the end — it was merely a taste. The real challenge is about to begin, and the viewer is now **emotionally invested** in seeing what comes next.
+
+## Act 6: The Escalating Montage — Scale and Variety (00:24–00:35)
+The ad shifts into a **rapid-fire montage** synchronized to the swelling choral music. Quick cuts showcase multiple game environments and scenarios: players being eliminated in "Red Light, Green Light," a giant transparent piggy bank filling with cash, a formal dining hall, bunk beds in a dormitory, the final squid game court from an overhead perspective. The editing accelerates dramatically. The Front Man returns briefly to declare *"This is peak entertainment"* — framing the entire spectacle through his sadistic lens. The purpose of this section is **pure spectacle and variety demonstration**: it proves the game has depth, multiple stages, and high production value, all while maintaining the adrenaline rush.
+
+## Act 7: The End Card — The Call to Action (00:35–00:38)
+The ad cuts cleanly to a **black end screen**. The Roblox logo appears with a Korean CTA button ("지금 가입하세요" / "Join Now"), flanked by App Store and Google Play badges alongside device mockups. The chanting music resolves to a conclusion. The transition from the villain's world to the clean, simple CTA creates a **psychological bridge**: the viewer has been emotionally charged by the narrative and is now given a clear, frictionless path to act.
+
+---
+
+## The Underlying Structural Logic
+
+The ad follows a classic **"hubris → fall → escalation → invitation"** arc, but told entirely from the **antagonist's perspective**, which is the key creative distinction. The structure works as follows:
+
+1. **Establish recognition** (IP logos, iconic imagery)
+2. **Build false security** (confident players, colorful environments)
+3. **Shatter it** (sudden failure, villain's dominance)
+4. **Deepen the threat** (mocking monologue, power display)
+5. **Reframe as opportunity** (the "real" games begin)
+6. **Overwhelm with possibility** (rapid montage of content)
+7. **Convert** (clean CTA)
+
+This structure ensures the viewer experiences a complete **emotional journey** — from curiosity to tension to shock to excitement — all within 38 seconds, making it far more memorable and compelling than a straightforward gameplay showcase.

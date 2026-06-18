@@ -1,0 +1,34 @@
+# Narrative Structure of the Roblox x Squid Game Ad
+
+## Act 1: The Hook — IP Recognition & Setup (00:00–00:08)
+
+The ad opens with an **immediately recognizable spectacle**: a theatrical stage flanked by the iconic red-masked Squid Game guards, with the official **Netflix Squid Game x Roblox** title card front and center. This is pure IP recognition — designed to stop scrollers in their tracks with a familiar, culturally loaded visual. The scene then cuts to player avatars dressed in the signature green tracksuits, strutting around the game hub with visible **overconfidence**. They look like they've seen the show, they know the games, and they think they've got this handled. This is a deliberate narrative setup — the audience is being primed for a reversal.
+
+## Act 2: The Twist — Subverted Expectations (00:08–00:22)
+
+The overconfident players rush through a door and **comically crash into each other** — the first signal that things won't go as planned. Then the golden-masked **Front Man** steps in, laughing and teasing that players "may not know all the rules." He reveals they've arrived at the **exclusive Final Games** — content that goes beyond what the original show offered. This is the narrative pivot point: the ad reframes the experience from "a game you already know" to **"a game that will surprise you."** It transforms viewer familiarity into curiosity.
+
+## Act 3: The Payoff — Chaotic Gameplay Montage (00:22–00:35)
+
+Now the ad delivers proof. A **rapid-fire montage** shows the actual gameplay: players freezing and failing during Red Light Green Light, competing in a soccer minigame, brawling on bunk beds, and chaotic multiplayer moments filled with funny fails and unexpected outcomes. Crucially, the **giant overflowing cash prize pig** is prominently displayed — anchoring all the chaos to a tangible reward. The pacing is fast, the cuts are quick, and the energy is high. The message: this game is unpredictable, social, funny, competitive, and rewarding.
+
+## Act 4: The Close — CTA End Card (00:35–00:38)
+
+The ad snaps to a clean **black end card** with the Roblox logo, a bold **"지금 가입하세요" (Sign up now)** button, App Store and Google Play badges, and cross-device previews showing the game on tablet and smartphone. It's a sharp, no-ambiguity conversion moment — the viewer has been entertained, intrigued, and now given a clear path to act.
+
+---
+
+## The Underlying Story Logic
+
+The entire ad follows a classic **"setup → subversion → proof → action"** narrative arc:
+
+| Beat | Narrative Function | Emotional Effect |
+|---|---|---|
+| **IP Reveal** | Earn instant attention via recognition | Nostalgia, excitement |
+| **Player Overconfidence** | Set up audience expectations | Familiarity, comfort |
+| **Front Man Twist** | Break those expectations | Surprise, curiosity |
+| **Gameplay Montage** | Prove the game delivers on the twist | Excitement, fun, FOMO |
+| **Prize Reveal** | Anchor the chaos to a reward | Desire, motivation |
+| **CTA End Card** | Convert attention into action | Urgency, clarity |
+
+The brilliance of this structure is that it **weaponizes the viewer's existing knowledge of Squid Game against them** — just like the Front Man does to the players in the ad. The audience thinks they know what this is, and then the ad says: *"You don't know everything. Come find out."* That gap between what viewers think they know and what the game actually offers is the core engine driving curiosity and, ultimately, installs.

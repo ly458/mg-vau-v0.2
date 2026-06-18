@@ -1,0 +1,17 @@
+# Secrets — never commit API keys
+.env
+scripts/.env
+*.key
+*secret*
+
+# Video files (large; distributed via Google Drive, placed locally)
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store

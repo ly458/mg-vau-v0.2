@@ -1,0 +1,42 @@
+# Visual Portrayal of Main Characters in Merge Mansion-1
+
+## **Maddie** (The Female Protagonist)
+
+Maddie is portrayed through two distinct visual registers across the ad:
+
+### In the CGI Cinematic (00:00–00:15)
+- She is depicted as a **red-haired woman** in a deeply emotional state — **kneeling and crying at a gravestone** in a sunny cemetery
+- Her visual portrayal emphasizes vulnerability and genuine grief: her **sad face** is given focus, and she is shown wiping tears with a tissue
+- When Pedro comforts her, her expression shifts — she **closes her eyes and smiles**, appearing touched and comforted, visually conveying warmth and trust
+- She is rendered in **high-quality 3D CGI**, giving her a polished, expressive, and cinematic appearance
+
+### In the Gameplay Section (00:15–00:25)
+- Maddie transitions to a **stylized isometric game character** standing before the locked greenhouse
+- She is also represented through a **portrait icon** in dialogue boxes, which serves as an emotional barometer — shifting from a **frustrated expression** (when encountering the locked door) to **overjoyed** (when the golden key is earned)
+- This dual portrayal (in-world character + expressive portrait) keeps her emotionally readable even in the simplified game art style
+
+---
+
+## **Pedro** (The Male Character / Antagonist Figure)
+
+Pedro is portrayed entirely within the CGI cinematic as a **bearded man** whose visual presentation is built around **deception and duality**:
+
+- He is first shown **hiding behind a tree** in the foreground, **smiling slyly** — his positioning and expression immediately frame him as scheming and secretive
+- He is then shown secretly applying **"EXTRA HOT" red sauce** to his eyes to fake tears, with his eyes visibly becoming **red and teary** — a visual gag that contrasts sharply with Maddie's authentic grief
+- He approaches Maddie with feigned empathy, offering a tissue — visually performing the role of a caring comforter
+- The critical visual reveal comes at the end of the cinematic: while Maddie hugs him with her eyes closed, Pedro **looks directly at the camera, scoffs deviously**, and holds up the bottle of hot sauce — breaking the fourth wall to expose his true nature to the viewer
+
+---
+
+## **The Contrast as a Visual Strategy**
+
+The two characters are deliberately portrayed as **visual and emotional opposites**:
+
+| Trait | Maddie | Pedro |
+|-------|--------|-------|
+| **Emotional authenticity** | Genuine grief and joy | Performed/faked sadness |
+| **Camera relationship** | Unaware of viewer | Breaks the fourth wall |
+| **Body language** | Open, vulnerable | Hidden, scheming |
+| **Narrative role** | Sympathetic protagonist | Darkly humorous trickster |
+
+This contrast serves the ad's **dark humor hook** — the viewer is drawn in by the visual dissonance between authentic and performed emotion, creating curiosity and memorability before the transition to gameplay where Maddie becomes the player's avatar and the emotional tone shifts to satisfaction and restoration.

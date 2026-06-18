@@ -1,0 +1,32 @@
+# Narrative Structure of the Last War Ad
+
+## Act 1: The Underdog Setup (00:00–00:08)
+
+The ad opens with a **deliberately lopsided scenario** — a single, tiny blue-helmet soldier standing alone on a bridge, facing an enormous advancing horde of red minions and giant mutant bosses. This immediate visual contrast establishes the stakes: you are hopelessly outgunned. The lone soldier begins running forward, navigating upgrade gates along the path. There's an early stumble (hitting a **-8 debuff gate**), but the player quickly course-corrects by picking up a **+4 gate**, growing the squad to 5 soldiers who begin automatically firing on approaching enemies. This opening chapter functions as both a **hook** (the David vs. Goliath spectacle) and a **tutorial** (showing the gate-selection mechanic).
+
+## Act 2: The Satisfying Power Climb (00:08–00:26)
+
+This is the longest and most rewarding section — the **rising action**. The squad steadily accumulates power through two parallel upgrade tracks:
+
+- **Squad size** grows as the player selects positive unit gates (+soldier buffs)
+- **Firepower escalates** as the squad collects glowing weapon barrels, upgrading from basic guns to heavy purple-firing weapons
+
+Waves of small red minions are mowed down with increasing ease, and the squad begins chipping away at giant mutant bosses (visible through floating health bars depleting). The emotional arc here is pure **progression satisfaction** — the viewer watches the squad transform from a handful of vulnerable soldiers into a formidable fighting force. Each upgrade pickup is punctuated with visual particle effects and audio stings that reinforce the dopamine loop.
+
+## Act 3: The Devastating Reversal (00:26–00:33)
+
+Just when the squad appears to be at peak power — having just received a final heavy weapon upgrade — the narrative takes a **sharp, deliberate turn**. The giant boss closes the distance and overwhelms the entire squad. A **"DEFEAT" screen** fills the frame. This is the critical storytelling beat: the ad *intentionally shows failure*. After investing the viewer emotionally in the squad's growth, it yanks the victory away. This reversal is carefully engineered to trigger **loss aversion** and **competitive instinct** — the viewer thinks, *"I could have done that better. I would have picked different gates. I would have won."*
+
+## Act 4: The Call to Action (00:33–00:36)
+
+The end card lands immediately after the sting of defeat, presenting the **LAST WAR** logo, a search bar with the game title, and download buttons for both app stores. The timing is precise: the viewer's competitive frustration is at its peak, and the path to resolution (downloading the game) is placed directly in front of them.
+
+---
+
+## The Underlying Narrative Logic
+
+The ad follows a classic **"near-win" structure** commonly used in hypercasual game advertising:
+
+> **Weakness → Growth → Near-Victory → Defeat → "You Can Do Better"**
+
+It never shows someone *winning*. That's intentional. A victory would provide emotional closure and reduce the viewer's motivation to act. Instead, the defeat creates an **open loop** — an unresolved tension that can only be closed by downloading the game and attempting the challenge yourself. The entire progression sequence exists to prove the game is *satisfying and winnable*, while the defeat exists to prove it hasn't been won *yet* — leaving that accomplishment available for the viewer to claim.

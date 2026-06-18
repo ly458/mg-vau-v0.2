@@ -5,9 +5,20 @@ Reproduces the 4 competitor benchmark pipelines from the MG-VAU benchmark.
 Boa results are pre-computed and included in the questions/ folder as boa.txt.
 
 Usage:
-    python run_benchmarks.py                              # Run all benchmarks
+    python run_benchmarks.py                              # Run all v0.1 benchmarks
     python run_benchmarks.py --questions=1,3              # Filter by question
     python run_benchmarks.py gemini-multimodal             # Run specific benchmark(s)
+
+Label-source comparison mode (v0.2) — run ONE reasoner over ONE label source,
+holding the reasoner constant so score differences reflect label quality:
+
+    python run_benchmarks.py --label-source=boa --reasoner=claude
+    python run_benchmarks.py --label-source=dolaseed --reasoner=claude
+    python run_benchmarks.py --label-source=dolaseed --reasoner=claude --questions=11,12
+
+    label sources: any labels/<name>-labels.json  (e.g. gemini, boa, dolaseed)
+    reasoners:     claude (default), gemini, gpt
+    output:        <question>/<label-source>-labels-<reasoner>.txt
 
 Requires a .env file with: GEMINI_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY
 Requires video files placed in ../questions/q*/ folders (see ../questions/videos.md)
@@ -36,27 +47,46 @@ BENCHMARKS = [
     ("gemini-labels-claude", "Claude Opus 4.6 (label-based)"),
 ]
 
+# Text-only reasoners available for the label-source comparison mode
+# (--label-source). Each reads structured labels as text and answers the question.
+REASONERS = {
+    "claude": "Claude Opus 4.6",
+    "gemini": "Gemini 3.1 Pro",
+    "gpt": "GPT-5.4",
+}
+
 
 def setup_clients():
+    """Build only the clients whose API keys are present.
+
+    Comparison mode uses a single reasoner, so only that reasoner's key is
+    required; a missing key yields a None client (errors only if actually used).
+    """
     load_dotenv()
-    gemini_client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    openai_client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
-    anthropic_client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
+    gemini_client = genai.Client(api_key=os.environ["GEMINI_API_KEY"]) if os.environ.get("GEMINI_API_KEY") else None
+    openai_client = OpenAI(api_key=os.environ["OPENAI_API_KEY"]) if os.environ.get("OPENAI_API_KEY") else None
+    anthropic_client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"]) if os.environ.get("ANTHROPIC_API_KEY") else None
     return gemini_client, openai_client, anthropic_client
 
 
-def load_labels(project_root: Path) -> dict:
-    """Load Gemini labels and return lookup dict: {creative_id: label_dict}."""
-    gemini_labels_path = project_root / "labels" / "gemini-labels.json"
-    if not gemini_labels_path.exists():
+def load_labels(project_root: Path, label_source: str = "gemini") -> dict:
+    """Load labels for a source and return lookup dict: {creative_id: label_dict}.
+
+    label_source picks the file labels/<source>-labels.json (e.g. "gemini",
+    "boa", "dolaseed"). All label files share the same shape:
+    a list of {"creative_group_id": ..., "label": {...}}.
+    """
+    labels_path = project_root / "labels" / f"{label_source}-labels.json"
+    if not labels_path.exists():
         raise FileNotFoundError(
-            "labels/gemini-labels.json not found. Ensure you're running from the mg-vau root."
+            f"{labels_path.relative_to(project_root)} not found. "
+            f"Ensure you're running from the mg-vau root and the '{label_source}' label file exists."
         )
-    with open(gemini_labels_path) as f:
-        gemini_raw = json.load(f)
+    with open(labels_path) as f:
+        raw = json.load(f)
     return {
         item["creative_group_id"]: item["label"]
-        for item in gemini_raw
+        for item in raw
         if item.get("label") is not None
     }
 
@@ -192,6 +222,63 @@ def run_labels_claude(anthropic_client, creative_ids, labels_dict, source_name, 
     return message.content[0].text
 
 
+def run_reasoner(reasoner, q_info, gemini_client, openai_client, anthropic_client, labels):
+    """Run one text-only reasoner over the given labels for one question.
+
+    Uses a neutral source_name ("structured") so the reasoner is NOT told which
+    system produced the labels — keeping a label-source comparison (e.g. Boa vs
+    Dola-Seed) unbiased.
+    """
+    creative_ids = q_info["creative_ids"]
+    question = q_info["question"]
+    if reasoner == "gemini":
+        return run_labels_gemini(gemini_client, creative_ids, labels, "structured", question)
+    elif reasoner == "gpt":
+        return run_labels_gpt(openai_client, creative_ids, labels, "structured", question)
+    elif reasoner == "claude":
+        return run_labels_claude(anthropic_client, creative_ids, labels, "structured", question)
+    raise ValueError(f"Unknown reasoner: {reasoner!r} (choose from {', '.join(REASONERS)})")
+
+
+def run_comparison(project_root, label_source, reasoner, filter_questions,
+                   gemini_client, openai_client, anthropic_client, questions):
+    """Label-source comparison mode: run ONE reasoner over ONE label source.
+
+    Writes <label_source>-labels-<reasoner>.txt into each question folder, so
+    e.g. boa-labels-claude.txt and dolaseed-labels-claude.txt sit side by side
+    for scoring against the same criteria.
+    """
+    labels = load_labels(project_root, label_source)
+    out_key = f"{label_source}-labels-{reasoner}"
+    print(f"\nComparison mode: source='{label_source}'  reasoner='{reasoner}' ({REASONERS[reasoner]})")
+    print(f"Output files: <question>/{out_key}.txt")
+
+    targets = [q for q in questions
+               if not filter_questions
+               or int(q["dir"].name[1:].split("-")[0]) in filter_questions]
+    failures = []
+    for i, q_info in enumerate(targets, 1):
+        q_name = q_info["dir"].name
+        output_file = q_info["dir"] / f"{out_key}.txt"
+        print(f"\n  [{i}/{len(targets)}] {q_name} ({', '.join(q_info['creative_ids'])})")
+        try:
+            result = run_reasoner(reasoner, q_info, gemini_client, openai_client,
+                                  anthropic_client, labels)
+            output_file.write_text(result)
+            print(f"    Saved to {output_file}")
+        except Exception as e:
+            print(f"    FAILED: {e}")
+            failures.append((q_name, str(e)))
+            output_file.write_text(f"ERROR: {e}")
+
+    print(f"\n{'=' * 60}")
+    print(f"Completed: {len(targets) - len(failures)}/{len(targets)} successful")
+    if failures:
+        print(f"Failures ({len(failures)}):")
+        for q, err in failures:
+            print(f"  - {q}: {err}")
+
+
 def run_single_benchmark(benchmark_key, q_info, gemini_client, openai_client,
                          anthropic_client, file_cache, gemini_labels):
     """Run one benchmark for one question. Returns the response text."""
@@ -214,20 +301,47 @@ def main():
 
     filter_questions = None
     filter_keys = None
+    label_source = None
+    reasoner = "claude"
+
     args = sys.argv[1:]
-    if args and args[0].startswith("--questions="):
-        filter_questions = {int(x) for x in args[0].split("=")[1].split(",")}
-        args = args[1:]
-    elif len(args) >= 2 and args[0] == "--questions":
-        filter_questions = {int(x) for x in args[1].split(",")}
-        args = args[2:]
-    if args:
-        filter_keys = set(args)
+    i = 0
+    rest = []
+    while i < len(args):
+        a = args[i]
+        if a.startswith("--questions="):
+            filter_questions = {int(x) for x in a.split("=", 1)[1].split(",")}
+        elif a == "--questions" and i + 1 < len(args):
+            filter_questions = {int(x) for x in args[i + 1].split(",")}; i += 1
+        elif a.startswith("--label-source="):
+            label_source = a.split("=", 1)[1]
+        elif a == "--label-source" and i + 1 < len(args):
+            label_source = args[i + 1]; i += 1
+        elif a.startswith("--reasoner="):
+            reasoner = a.split("=", 1)[1]
+        elif a == "--reasoner" and i + 1 < len(args):
+            reasoner = args[i + 1]; i += 1
+        else:
+            rest.append(a)
+        i += 1
+    if rest:
+        filter_keys = set(rest)
 
     gemini_client, openai_client, anthropic_client = setup_clients()
+    questions = discover_questions(project_root)
+
+    # Label-source comparison mode: run ONE reasoner over ONE label source
+    # (e.g. Boa vs Dola-Seed labels through Claude, held constant).
+    if label_source:
+        if reasoner not in REASONERS:
+            raise SystemExit(f"--reasoner must be one of: {', '.join(REASONERS)}")
+        run_comparison(project_root, label_source, reasoner, filter_questions,
+                       gemini_client, openai_client, anthropic_client, questions)
+        return
+
+    # Original v0.1 behavior: Gemini labels through the 4 competitor pipelines.
     gemini_labels = load_labels(project_root)
     file_cache = GeminiFileCache(gemini_client)
-    questions = discover_questions(project_root)
 
     total = len(questions) * len(BENCHMARKS)
     completed = 0

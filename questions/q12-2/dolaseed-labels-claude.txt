@@ -1,0 +1,21 @@
+# Visual Style of the Ad
+
+This ad employs a **polished, AAA-quality dark fantasy cinematic aesthetic** that is carefully engineered to feel premium and immersive. Here's a detailed breakdown:
+
+## Art Direction & Rendering
+The ad features **high-fidelity 3D cinematic animation** with detailed character models, rich textures, and sophisticated lighting. The overall look is consistent with top-tier mobile fantasy RPGs — it doesn't look cheap or casual, but rather evokes the production values of a console or PC game trailer.
+
+## Color Palette
+The palette is built around a **deep royal blue** backdrop contrasted with **bright gold** headline text, creating a regal, high-value feel. Combat sequences are punctuated by **electric blue, purple, and glowing magical particle effects**, while battle environments use **dark, muted earth tones** — grounding the fantasy spectacle in a gritty, atmospheric world.
+
+## Lighting & Effects
+Dramatic lighting is a defining feature. **Glowing light beams** erupt during character reveals, abilities cast with **explosive particle effects**, and transitions between scenes use **luminous, sweeping light bursts**. This creates a constant sense of visual spectacle and energy.
+
+## Editing & Motion
+The ad uses **fast, dynamic cuts** between sequences, interspersed with **slow-motion dramatic reveal shots** for key characters. Quick panning shots sweep over menus and rosters, and combat animations run at a **high frame rate** with per-ability particle flourishes, keeping the visual rhythm intense and engaging.
+
+## Structural Layout
+A distinctive element is the **fixed three-panel vertical layout**: permanent top and bottom banners (displaying the promo code and free legendary offer respectively) frame a middle section that **rotates through cinematic and gameplay clips**. This high-contrast UI design ensures the reward messaging is never out of sight, even as the visuals cycle through content.
+
+## Overall Impression
+The visual style is designed to communicate **premium quality, depth, and excitement** — making the game feel like a serious, content-rich RPG rather than a throwaway mobile title, which directly supports the ad's positioning strategy.

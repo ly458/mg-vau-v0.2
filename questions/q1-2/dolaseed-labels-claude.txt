@@ -1,0 +1,31 @@
+# Royal Match – Video Ad Breakdown
+
+## Opening Gameplay Sequence (0:00 – 0:24)
+
+The ad drops the viewer directly into the middle of an active **match-3 puzzle level** with no preamble or title screen. Here is exactly what unfolds:
+
+1. **The Setup:** The screen shows a vertical match-3 tile grid filled with colorful game pieces — crowns, blue shields, and red gems. At the top of the grid, a **chubby, friendly king character** wearing purple royal robes and a gold crown is visible, crouching behind a metal shield. Above him, **piles of rocks** are positioned, threatening to fall downward. Below the grid, **spike traps** line the bottom of the play area, establishing a clear danger zone.
+
+2. **Simulated Play:** An **animated hand cursor** appears overlaid on the tile grid, mimicking a real player's finger. It begins tapping and swiping to match adjacent tiles of the same type. Each successful match produces **crisp popping sound effects**, and the matched tiles disappear from the grid. The hand cursor guides the viewer's attention, making it look and feel like someone is actively playing the game in real time — creating the illusion of a playable or interactive ad.
+
+3. **Escalating Tension:** As tiles are cleared, the **falling rocks begin advancing downward** toward the king, accompanied by low rumbling sound effects. The objective becomes visually obvious: the player needs to clear enough tiles to create a safe path for the king to escape before the rocks crush him against the spike traps below. The background music is **energetic and fast-paced**, amplifying the sense of urgency.
+
+4. **The Failure:** Despite the hand cursor's efforts to match tiles and clear a path, the player **runs out of viable moves**. The rocks overwhelm the king's shield, pushing him toward the spikes. The rescue attempt fails. A large, red circular **"FAIL"** icon pops up front and center on the screen, accompanied by a **playful negative sound stinger**. The fail state is unmistakable and deliberately unsatisfying — designed to make the viewer think, *"I could have done that better."*
+
+## End Card / Promotional Screen (0:24 – 0:30)
+
+The screen transitions smoothly away from the failed gameplay into a **promotional end card**:
+
+1. **Logo:** The official **"ROYAL MATCH!"** logo appears at the top of the screen, rendered in bold gold and blue lettering, immediately establishing the game's brand.
+
+2. **Level Previews:** A **2×3 grid of six thumbnail preview images** is displayed, each showing a different level from the game. These previews feature **varied environmental hazards and scenarios** — including water, lava, snakes, and other creative trap designs — all featuring the same king character in different perilous situations. This grid is designed to communicate that the game offers a **wide variety of unique, creative levels** beyond what was just shown, countering any perception that it's a repetitive or generic match-3 game. The thumbnails include subtle **looping animations** to catch the eye.
+
+3. **Call-to-Action:** At the bottom of the screen sits a **large, bright green "Play Now!" button** that is impossible to miss. The same animated hand cursor from the gameplay segment reappears and **taps the CTA button**, simulating the action of clicking it — subtly encouraging the viewer to do the same and install the game.
+
+4. **Audio Shift:** The music transitions from the tense gameplay track to a **bright, cheerful, upbeat jingle**, shifting the emotional tone from frustration to excitement and invitation.
+
+---
+
+## Summary of the Ad's Strategy
+
+The entire 30-second ad follows a tight two-part structure: **hook with a tense, failed gameplay attempt → reward with a showcase of game variety and a clear install prompt.** The failure is intentional — it leverages **loss aversion and the desire for mastery**, making viewers feel compelled to download the game and succeed where the demo failed. The animated hand cursor throughout creates a **"playable ad" illusion**, lowering the psychological barrier between watching and actually playing. The end card then seals the deal by proving there's substantial content variety waiting, capped with a frictionless green install button.

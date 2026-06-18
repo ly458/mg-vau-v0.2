@@ -1,0 +1,49 @@
+# Gameplay Moments That Perform Best in Hooks for Strategy Games
+
+Based on the analysis of these strategy game ad creatives, **failure/crisis moments** consistently emerge as the most effective gameplay hook type.
+
+---
+
+## The Dominant Pattern: "Fail-First" Hooks
+
+Across all three ads, the hook gameplay moment that appears most consistently and deliberately is the **immediate presentation of a failure state or crisis scenario**:
+
+| Ad | Hook Gameplay Moment | Duration | Core Mechanic |
+|---|---|---|---|
+| **Rise of Kingdoms** | City population plummeting to 13, ending in a giant "FAILED" banner | ~3 seconds | Catastrophic loss |
+| **Whiteout Survival 1** | Frozen survivors crying "Help!" + failed attempt to pull ice block through an opening that's too small | ~5 seconds | Failed rescue puzzle |
+| **Whiteout Survival 2** | Bridge collapses under the character, logs lost into the river | ~5 seconds | Resource loss/setback |
+
+---
+
+## Why Failure Hooks Work in Strategy Games
+
+### 1. **They Activate Loss Aversion**
+Strategy games are fundamentally about managing resources, populations, and territory. Showing something going *wrong* — a dying population, freezing survivors, lost resources — triggers an instinctive desire to prevent loss, which is psychologically stronger than the desire to gain.
+
+### 2. **They Create an Implicit "Can You Solve This?" Challenge**
+The fail moment frames the ad as a **puzzle to be solved**, directly engaging the strategic thinking that the target audience values. Viewers don't just watch — they mentally start problem-solving, which creates cognitive investment before they've even downloaded the game.
+
+### 3. **They Establish Stakes Instantly**
+Unlike a "look how cool this is" approach, failure hooks communicate **consequences exist** in the game world within the first 2–3 seconds. This signals depth and meaningful decision-making — exactly what strategy players seek.
+
+### 4. **They Set Up a Satisfying Emotional Arc**
+The fail-first approach creates a natural **tension → resolution** narrative structure. The hook's negativity makes the subsequent success (rebuilding, rescuing, expanding) feel earned and emotionally amplified. This mirrors the core emotional loop of strategy games themselves.
+
+---
+
+## Key Characteristics of Effective Strategy Game Hooks
+
+The best-performing hooks share these specific attributes:
+
+- **Visual clarity**: The failure is shown from a **top-down/isometric perspective** with minimal UI clutter, making the problem immediately legible
+- **Speed**: The failure happens within **2–5 seconds** — there's no slow build-up
+- **Emotional punctuation**: Each failure is reinforced with **exaggerated audio cues** (a dramatic "Noooo!", a cry for "Help!", a cracking/breaking sound effect)
+- **Relatability of the problem**: The scenarios tap into universally understood crises — death, freezing, structural collapse — rather than abstract strategy concepts
+- **Implicit solvability**: The failures shown are clearly **not impossible** — viewers can intuit that a better decision would have led to success, which sparks the desire to try
+
+---
+
+## Summary
+
+For strategy game ads, the highest-performing hook gameplay moment is a **clearly visualized, immediate failure or crisis** — ideally one that feels like it resulted from a poor decision. This leverages loss aversion, triggers the viewer's problem-solving instinct, and creates the emotional runway for a satisfying progression arc in the remainder of the ad. The fail-to-win loop isn't just a tactic — it mirrors the core appeal of the strategy genre itself: **the thrill of overcoming challenges through smarter choices**.

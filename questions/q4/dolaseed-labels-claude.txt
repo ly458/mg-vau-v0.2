@@ -1,0 +1,25 @@
+# Common Emotions Targeted Across All Three Ads
+
+After analyzing the emotional strategies of **Happy Color**, **Match Factory**, and **Royal Match**, several common emotions emerge across all three:
+
+## 1. **Curiosity**
+All three ads are designed to pique the viewer's curiosity from the very first frame. Happy Color sparks curiosity about what the finished artwork will look like, Match Factory makes viewers wonder how the sorting challenge works, and Royal Match makes viewers curious whether the puzzle can actually be solved.
+
+## 2. **Satisfaction**
+Each ad showcases mechanics that deliver satisfying feedback loops — whether it's the color filling in with each tap (Happy Color), the clunk of objects dropping into matching boxes (Match Factory), or the pop of tiles being cleared (Royal Match). The promise of satisfying interaction is central to all three.
+
+## 3. **Urgency / Tension**
+While the intensity varies, all three ads create a sense of urgency. Happy Color does this subtly through progression (wanting to see the finished piece), while Match Factory and Royal Match use explicit high-pressure scenarios with failure stakes to amplify this feeling.
+
+## 4. **Desire to Succeed / Mastery**
+All three ads — particularly Match Factory and Royal Match — leverage the viewer's innate desire to succeed where the on-screen demonstration falls short or to complete what has been started. Even Happy Color taps into this through the drive to see the artwork completed.
+
+## 5. **Empathy / Emotional Investment**
+Match Factory uses a crying character, Royal Match uses a trapped king, and Happy Color uses the viewer's own creative investment. All three build an emotional connection that motivates action.
+
+## 6. **Invitation / Encouragement**
+All three ads conclude with a warm, inviting tone — encouraging viewers to try the experience themselves through clear CTAs, making the barrier to entry feel low and the reward feel immediate.
+
+---
+
+**In summary**, the shared emotional formula across these ads is: **hook with curiosity → build tension or anticipation → deliver (or promise) satisfaction → invite action through empathy and low-friction encouragement.** This pattern applies whether the game is a relaxing coloring app or a high-stakes puzzle challenge.

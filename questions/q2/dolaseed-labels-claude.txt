@@ -1,0 +1,36 @@
+# Best-Performing Gameplay Moments in Strategy Game Hooks
+
+Based on analysis of the strategy game ad creatives, **failure/disaster states** and **urgent rescue scenarios** emerge as the most effective gameplay moments for hooks in the strategy genre.
+
+## Top-Performing Hook Gameplay Moment Types
+
+### 1. **Immediate Failure/Game Over States** (Rise of Kingdoms)
+- Showing a settlement being completely destroyed with population dropping from 19 → 0
+- The "FAILED" screen with emotional text ("Noooo," "everyone's dead")
+- **Why it works:** Triggers **loss aversion** — viewers instinctively want to avoid or "fix" the failure, compelling them to keep watching for the solution
+
+### 2. **Urgent Rescue/Crisis Scenarios** (Whiteout Survival #1)
+- Frozen survivors with red "Help!" alerts demanding immediate action
+- Temperature meters establishing life-or-death stakes
+- First rescue completing within ~5 seconds for instant payoff
+- **Why it works:** Combines **problem-solution framing** with **instant reward preview**, giving viewers both urgency and satisfaction simultaneously
+
+### 3. **Satisfying Destruction + Humorous Fail** (Whiteout Survival #2)
+- Visually satisfying resource processing (log shredding) paired with a relatable small failure (bridge collapse)
+- **Why it works:** ASMR-style visual satisfaction grabs attention, then the comedic fail creates **emotional connection through relatability**
+
+## Key Pattern: The Common Thread
+
+Across all three creatives, the winning formula is:
+
+> **High-stakes negative moment → immediate emotional reaction → curiosity about resolution**
+
+| Element | Psychological Trigger | Viewer Response |
+|---|---|---|
+| Visible loss/disaster | Loss aversion | "I need to prevent that" |
+| Urgent problem on screen | Tension & curiosity | "How do you solve this?" |
+| Quick satisfying payoff | Reward anticipation | "I want to experience that" |
+
+## Strategic Takeaway
+
+For strategy games specifically, hooks that **show something going wrong first** consistently outperform hooks that lead with positive gameplay. The negative-to-positive emotional arc creates a stronger attention grab than showcasing features or progression alone, because strategy game players are inherently motivated by **problem-solving, control, and overcoming challenges** — and a failure state directly activates those motivations within the first 3 seconds.

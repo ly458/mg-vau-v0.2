@@ -1,0 +1,39 @@
+# Royal Match Ad — Full Description
+
+## Opening (0:00–0:04)
+
+The ad launches immediately into a high-stakes scenario with no preamble. The screen is split vertically: the top third shows a 3D animated character — **King Robert** — inside a brick dungeon chamber. He's wearing a purple and gold royal robe and is physically straining to hold back a metal door as a massive pile of grey rocks presses in from the left side. To his right, a row of sharp, deadly metal spikes threatens him. His face is contorted with effort, and he's grunting audibly. Tense, dramatic orchestral music kicks in instantly, establishing a feeling of urgency and panic.
+
+The bottom two-thirds of the screen displays a **match-3 puzzle grid** filled with glossy, brightly colored blocks — red squares, blue shields, and yellow crowns. A large animated hand icon begins tapping clusters of same-colored blocks, clearing them with satisfying chiming and popping sound effects.
+
+---
+
+## Main Gameplay Sequence (0:04–0:21)
+
+The core of the ad is a continuous, unbroken gameplay sequence where the player attempts to save King Robert by solving the puzzle. The mechanic is clear: **tapping clusters of two or more matching adjacent blocks removes them from the grid**, and this is directly linked to the king's predicament above — clearing blocks causes some rocks to fall down into the grid area, ostensibly relieving the pressure on the king.
+
+However, the execution is deliberately flawed. The **rocks are being pushed by a brown block faster than the player can clear the puzzle**. There are noticeable, exaggerated pauses between some of the player's taps, making the solving pace feel sluggish and inadequate. Various matching patterns are used — a row of three red squares here, a 2×2 cluster of yellow crowns there — but none are fast or strategic enough to keep up.
+
+As a result, with each passing second, the pile of rocks pushes King Robert **closer and closer to the spikes**. His animations grow increasingly desperate: he strains harder, his eyes widen with fear, and his grunts become more panicked. When his body is nearly touching the spikes, he lets out a frightened cry — **"Ahhhh!"** — in a low, scared pitch, his face showing genuine terror. The orchestral music intensifies throughout, mirroring the escalating danger.
+
+The split-screen layout ensures the viewer can see **both the cause (the puzzle moves) and the effect (the king's worsening situation)** at all times, making the connection between gameplay and narrative consequence unmistakable.
+
+---
+
+## The Failure (0:22–0:23)
+
+The final puzzle move is too little, too late. King Robert is shoved against the spikes. He lets out a last, pained groan — **"Uh ahh"** — as his back makes contact. The screen immediately **blurs**, and a large circular red button slams into the center of the screen with a stamping sound effect. It reads **"FAIL"** in bold, white 3D letters. The dramatic music cuts off abruptly, amplifying the sudden, deflating feeling of defeat. The moment is designed to feel jarring — an anticlimax after all that built-up tension.
+
+---
+
+## End Card (0:24–0:29)
+
+The scene hard-cuts to a clean end card. At the top sits the **"Royal Match!"** game logo. Below it is a grid of **six small video thumbnails**, each showing a different "fail" scenario from the game — the king drowning, freezing, and facing other deadly traps — hinting at a wide variety of similar puzzle challenges and outcomes.
+
+At the bottom of the screen is a large, bright **green "Play Now!" button**. A calm male voiceover — contrasting sharply with the preceding chaos — says: **"Royal Match. Play now."** An animated hand icon appears and taps the button at around 0:27, accompanied by a click sound, modeling the desired user action.
+
+---
+
+## Overall Effect
+
+The entire 29-second ad is engineered as a **"fail-to-win" challenge**. By showing an imperfect player making suboptimal choices and ultimately failing to save the beloved king, it implicitly asks the viewer: *"Could you do better?"* The combination of the king's expressive distress, the urgent music, the deliberately too-slow gameplay, and the abrupt failure screen all work together to provoke a sense of unfinished business — a psychological itch that can only be scratched by downloading the game and proving you can succeed where this player could not.
